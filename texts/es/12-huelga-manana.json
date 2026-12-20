@@ -1,0 +1,118 @@
+{
+  "id": "12-huelga-manana",
+  "title": "Huelga mañana",
+  "topic": "work",
+  "level": "A2",
+  "kind": "dialogue",
+  "minutes": 2,
+  "names": [
+    "España",
+    "Berlín",
+    "Sevilla"
+  ],
+  "lines": [
+    {
+      "speaker": "Lucía",
+      "es": "¿Has visto las noticias? Mañana hay huelga de metro y autobuses.",
+      "en": "Have you seen the news? There's an underground and bus strike tomorrow."
+    },
+    {
+      "speaker": "Jonas",
+      "es": "Sí, lo he leído esta mañana en el trabajo. Va a durar todo el día.",
+      "en": "Yes, I read it this morning at work. It's going to last all day."
+    },
+    {
+      "speaker": "Lucía",
+      "es": "¡Qué mal! Mañana tengo clase a las ocho.",
+      "en": "That's bad! Tomorrow I have class at eight."
+    },
+    {
+      "speaker": "Jonas",
+      "es": "Puedes ir en mi bici. Mañana trabajo desde casa y no la necesito.",
+      "en": "You can take my bike. Tomorrow I'm working from home and I don't need it."
+    },
+    {
+      "speaker": "Lucía",
+      "es": "¿De verdad? Muchas gracias. ¿Por qué hacen huelga?",
+      "en": "Really? Thanks a lot. Why are they striking?"
+    },
+    {
+      "speaker": "Jonas",
+      "es": "Los conductores quieren ganar más dinero y trabajar menos horas.",
+      "en": "The drivers want to earn more money and work fewer hours."
+    },
+    {
+      "speaker": "Lucía",
+      "es": "En España también las hay, pero aquí parece que hay más.",
+      "en": "There are some in Spain too, but here there seem to be more."
+    },
+    {
+      "speaker": "Jonas",
+      "es": "Este año ya es la tercera. Mucha gente está enfadada, pero yo los entiendo.",
+      "en": "This year it's already the third. Lots of people are angry, but I understand them."
+    },
+    {
+      "speaker": "Lucía",
+      "es": "Yo también. Su trabajo es muy duro.",
+      "en": "Me too. Their job is very hard."
+    },
+    {
+      "speaker": "Jonas",
+      "es": "Por cierto, en Berlín hay muchos coches. Ten cuidado, ¿vale?",
+      "en": "By the way, there are lots of cars in Berlin. Be careful, OK?"
+    },
+    {
+      "speaker": "Lucía",
+      "es": "Tranquilo, en Sevilla también iba así a clase.",
+      "en": "Don't worry, in Seville I went to class like that too."
+    },
+    {
+      "speaker": "Jonas",
+      "es": "Y lleva casco. Te lo dejo con la bici.",
+      "en": "And wear a helmet. I'll lend it to you with the bike."
+    }
+  ],
+  "glosses": {
+    "huelga": "strike",
+    "casco": "helmet",
+    "bici": "bike"
+  },
+  "questions": [
+    {
+      "q": "¿Qué pasa mañana?",
+      "options": [
+        "hay huelga de metro y autobuses",
+        "hay un examen",
+        "hace mucho frío"
+      ],
+      "answer": 0,
+      "line": 0
+    },
+    {
+      "q": "¿Por qué Jonas no necesita la bici mañana?",
+      "options": [
+        "porque trabaja desde casa",
+        "porque va en coche",
+        "porque está enfermo"
+      ],
+      "answer": 0,
+      "line": 3
+    },
+    {
+      "q": "¿Qué piden los conductores?",
+      "options": [
+        "más vacaciones",
+        "ganar más y trabajar menos",
+        "autobuses nuevos"
+      ],
+      "answer": 1,
+      "line": 5
+    }
+  ],
+  "scenario": {
+    "label": "Strike tomorrow",
+    "scene": "over coffee Lucía tells you there is a transport strike tomorrow and she has class at eight",
+    "goal": "talk about the news and help her find another way to get to class",
+    "register": "casual"
+  }
+}

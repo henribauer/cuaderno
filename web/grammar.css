@@ -1,0 +1,80 @@
+/* Grammar page. No motion (D1.7). Only ink and ink-muted on paper. */
+/* 44px tall: the one way back, sized for a thumb. */
+.back { margin-left: auto; display: inline-flex; align-items: center; min-height: 44px; }
+.reading { max-width: var(--measure); font-size: var(--text-2); line-height: var(--leading-read); font-family: var(--font-ui); }
+.reading p, .reading li { color: var(--ink); }
+.reading h1 { margin: 0 0 var(--space-5); font: 800 var(--text-6)/var(--leading-display) var(--font-read); }
+.reading h2 { margin: var(--space-7) 0 var(--space-3); font: 600 var(--text-1)/var(--leading-ui) var(--font-mono); text-transform: uppercase; letter-spacing: .08em; color: var(--ink); }
+.reading p { margin: 0 0 var(--space-4); }
+.reading ul { margin: 0; padding-left: var(--space-5); list-style: square; }
+.reading li { margin-bottom: var(--space-3); }
+.reading li::marker { color: var(--ink); }
+.reading code { font-family: var(--font-mono); font-size: .9em; overflow-wrap: anywhere; }
+.reading li > code:first-child { font-size: var(--text-1); color: var(--ink-muted); text-transform: uppercase; }
+.reading a, .back { color: var(--ink); text-decoration: underline; text-underline-offset: .15em; }
+.reading a:hover, .back:hover { text-decoration-thickness: 3px; }
+.reading { overflow-wrap: break-word; }
+/* A bold word carries its language for screen readers (ticket 55) but keeps the face of its line. */
+.reading strong { font-family: inherit; }
+/* Han may break between any two characters: a zh example stays on one line. */
+.reading i:lang(zh) { white-space: nowrap; }
+@media (max-width: 719px) { .reading h1 { font-size: var(--text-5); } .reading h2 { margin-top: var(--space-6); } }
+/* Guide pages (ticket 59): Henri's Obsidian notes. Tokens only; colour never carries meaning alone (each callout names itself). */
+.reading h3 { margin: var(--space-6) 0 var(--space-3); font: 700 var(--text-3)/1.25 var(--font-ui); }
+.reading ol { margin: 0 0 var(--space-4); padding-left: var(--space-6); }
+.reading ul { margin-bottom: var(--space-4); }
+.reading li > ul, .reading li > ol { margin: var(--space-2) 0 0; }
+.reading s { text-decoration-thickness: 2px; color: var(--ink-muted); }
+.reading s::before { content: "✗\00a0" / "wrong: "; text-decoration: none; display: inline-block; }
+.reading pre { margin: 0 0 var(--space-5); padding: var(--space-4); overflow-x: auto; border: var(--line-tile) solid var(--ink); border-radius: var(--radius-tile); }
+.reading pre code { font-size: var(--text-1); line-height: var(--leading-ui); overflow-wrap: normal; }
+.reading blockquote { margin: 0 0 var(--space-5); padding-left: var(--space-4); border-left: var(--line-control) solid var(--ink); }
+.callout { margin: 0 0 var(--space-5); padding: var(--space-4) var(--space-5); border: var(--line-tile) solid var(--ink); border-radius: var(--radius-tile); background: var(--tile-azulejo); }
+.callout--tip { background: var(--tile-olive); }
+.callout--warning, .callout--important { background: var(--tile-almagre); }
+.callout--important { border-left: calc(var(--space-2) + var(--line-tile)) solid var(--ink); }
+.callout > :last-child { margin-bottom: 0; }
+.reading .callout__h { margin: 0 0 var(--space-2); font-weight: 700; }
+.callout__k { display: block; font: 600 var(--text-1)/var(--leading-ui) var(--font-mono); text-transform: uppercase; letter-spacing: .08em; }
+/* A note's first line is its nav (index, level, source, previous, next): room between wrapped lines, link targets of 44px.
+   Only the line that opens with the link back to the index, so the index's own intro keeps the reading line height.
+   It also outranks the furigana line height below: a ja nav line with readings needs the same room for its targets. */
+.reading--notes > h1 + p:has(> a:first-child[href$="-grammar-index"]) { line-height: 2.6; }
+.reading--notes > h1 + p:has(> a:first-child[href$="-grammar-index"]) a { padding-block: var(--space-3); }
+.table { margin: 0 0 var(--space-5); overflow-x: auto; line-break: strict; border: var(--line-tile) solid var(--ink); border-radius: var(--radius-tile); }
+/* Scroll shadows, as on the Lessons words table: an edge darkens while more columns sit beyond it. */
+.table {
+  background:
+    linear-gradient(to right, var(--paper) 40%, transparent) left / 32px 100% no-repeat local,
+    linear-gradient(to left, var(--paper) 40%, transparent) right / 32px 100% no-repeat local,
+    linear-gradient(to right, color-mix(in srgb, var(--ink) 30%, transparent), transparent) left / 12px 100% no-repeat scroll,
+    linear-gradient(to left, color-mix(in srgb, var(--ink) 30%, transparent), transparent) right / 12px 100% no-repeat scroll,
+    var(--paper);
+}
+.table table { width: 100%; border-collapse: collapse; font-size: var(--text-1); line-height: var(--leading-ui); }
+/* Kana and kanji may break after any character: without a floor a column shrinks to one character instead of scrolling.
+   6em of content fits a six-kana reading (ごじゅうよん); strict line breaking never starts a line with a small kana. */
+.table th, .table td { min-width: calc(6em + var(--space-5)); padding: var(--space-2) var(--space-3); text-align: left; vertical-align: top; border-top: var(--line-tile) solid var(--ink); }
+.table thead th { border-top: 0; }
+.table td + td, .table th + th { border-left: 1px solid var(--ink); }
+@media (max-width: 719px) { .reading h3 { font-size: var(--text-2); } .callout { padding: var(--space-3) var(--space-4); } }
+/* Furigana on the ja guide (ticket 61): a paragraph with readings keeps even room for them (a table cell grows by
+   itself); a reading wider than its kanji is centred instead of spreading the word apart (勉 強). Readings never go
+   below 10px (design review 61: .55em of a 14px table cell was 7.7px), in the sans at 500 so they don't thin out. */
+.reading--notes :is(p, li):has(ruby) { line-height: 1.9; }
+.reading--notes :is(h1, h2, h3):has(ruby) { line-height: 1.3; }
+.reading--notes ruby { ruby-align: center; }
+.reading--notes rt { font: 500 max(.6em, .625rem)/1 var(--font-ui); font-feature-settings: "palt"; }
+/* The zh guide's pinyin (ticket 63): a whole sentence in italics, so it wraps on a phone; the drill page's short glosses keep nowrap. */
+.reading--notes i:lang(zh) { white-space: normal; }
+/* Design review 63. A zh heading's Han in the bold sans, not the thin serif beside the mono caps; balanced lines leave no word alone. */
+.reading h2 { text-wrap: balance; }
+.reading h2 [lang="zh"] { font-family: var(--font-ui); font-weight: 700; font-size: 1.2em; letter-spacing: 0; }
+/* In a cell a pinyin phrase wraps as a unit, and Han sits a step up from the cell's small text. */
+.table i[lang="zh-Latn"] { display: inline-block; }
+.table [lang="zh"] { font-size: 1.15em; }
+/* Three 6em columns fit 375pt: tighter cell padding on a phone. */
+@media (max-width: 719px) { .table th, .table td { padding-inline: var(--space-2); min-width: calc(6em + var(--space-4)); } }
+/* Ticket 69: the practice button that ends a guide page (the .reading link underline is for text links, not this button). */
+.reading .practise { margin-top: var(--space-7); }
+.reading .practise a { text-decoration: none; }

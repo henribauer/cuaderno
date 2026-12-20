@@ -1,0 +1,115 @@
+{
+  "id": "08-en-el-metro",
+  "title": "En el metro",
+  "topic": "berlin",
+  "level": "A2",
+  "kind": "dialogue",
+  "minutes": 2,
+  "names": [
+    "Jonas",
+    "Marta",
+    "Alemania",
+    "España"
+  ],
+  "lines": [
+    {
+      "speaker": "Lucía",
+      "es": "¡Jonas! ¡Qué suerte! ¿Sabes cómo llego a esta dirección?",
+      "en": "Jonas! What luck! Do you know how I get to this address?"
+    },
+    {
+      "speaker": "Jonas",
+      "es": "A ver… Es una oficina de la ciudad. ¿Qué necesitas allí?",
+      "en": "Let's see… It's a city office. What do you need there?"
+    },
+    {
+      "speaker": "Lucía",
+      "es": "Tengo que registrar mi nueva dirección. Marta y yo nos cambiamos de piso hace poco. ¡Ahora vivimos en tu barrio!",
+      "en": "I have to register my new address. Marta and I moved flats recently. Now we live in your neighbourhood!"
+    },
+    {
+      "speaker": "Jonas",
+      "es": "¡Qué bien! Tienes que bajar en la próxima estación y coger la línea ocho.",
+      "en": "Great! You have to get off at the next station and take line eight."
+    },
+    {
+      "speaker": "Lucía",
+      "es": "¿Y después?",
+      "en": "And then?"
+    },
+    {
+      "speaker": "Jonas",
+      "es": "Después son tres estaciones más. La oficina está al lado de la salida.",
+      "en": "Then it's three more stations. The office is next to the exit."
+    },
+    {
+      "speaker": "Lucía",
+      "es": "Gracias. ¿Siempre hay tantos papeles cuando cambias de piso?",
+      "en": "Thanks. Is there always so much paperwork when you move flats?"
+    },
+    {
+      "speaker": "Jonas",
+      "es": "Sí, bastantes. En Alemania hay papeles para todo.",
+      "en": "Yes, quite a lot. In Germany there's paperwork for everything."
+    },
+    {
+      "speaker": "Lucía",
+      "es": "Pues en España también, ¿eh?",
+      "en": "Well, in Spain too, you know."
+    },
+    {
+      "speaker": "Jonas",
+      "es": "¿A qué hora tienes la cita?",
+      "en": "What time is your appointment?"
+    },
+    {
+      "speaker": "Lucía",
+      "es": "A las 11. Llego un poco tarde, ¿verdad?",
+      "en": "At eleven. I'm going to be a bit late, aren't I?"
+    },
+    {
+      "speaker": "Jonas",
+      "es": "Si te das prisa, llegas a tiempo. ¡Corre, que es aquí!",
+      "en": "If you hurry, you'll make it. Run, this is the stop!"
+    }
+  ],
+  "glosses": {},
+  "questions": [
+    {
+      "q": "¿Qué tiene que hacer Lucía en la oficina?",
+      "options": [
+        "registrar su nueva dirección",
+        "comprar un billete",
+        "buscar trabajo"
+      ],
+      "answer": 0,
+      "line": 2
+    },
+    {
+      "q": "¿Qué línea tiene que coger?",
+      "options": [
+        "la línea tres",
+        "la línea ocho",
+        "la línea cinco"
+      ],
+      "answer": 1,
+      "line": 3
+    },
+    {
+      "q": "¿A qué hora es la cita?",
+      "options": [
+        "a las 10",
+        "a las 11",
+        "a las 12"
+      ],
+      "answer": 1,
+      "line": 10
+    }
+  ],
+  "scenario": {
+    "label": "On the U-Bahn",
+    "scene": "you meet Lucía on the U-Bahn; she has an appointment at a city office to register her new address",
+    "goal": "explain how she gets there and talk about paperwork in Germany and Spain",
+    "register": "casual"
+  }
+}

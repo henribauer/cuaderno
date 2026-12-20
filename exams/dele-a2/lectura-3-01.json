@@ -1,0 +1,117 @@
+{
+ "id": "lectura-3-01",
+ "part": "lectura-3",
+ "title": "Cómo voy al trabajo",
+ "texts": [
+  {
+   "title": "Marta",
+   "lines": [
+    {
+     "es": "Me llamo Marta y trabajo en una tienda de ropa en el centro de Sevilla."
+    },
+    {
+     "es": "Hace dos años iba al trabajo en coche, pero siempre había mucho tráfico y era muy difícil aparcar."
+    },
+    {
+     "es": "Por eso decidí comprarme una bicicleta."
+    },
+    {
+     "es": "Ahora tardo veinte minutos y, además, hago ejercicio todos los días sin ir al gimnasio."
+    },
+    {
+     "es": "Cuando llueve, que en Sevilla no pasa muy a menudo, cojo el autobús."
+    },
+    {
+     "es": "Lo único malo es que en verano hace mucho calor y llego a la tienda un poco cansada, así que siempre llevo otra camiseta para cambiarme."
+    },
+    {
+     "es": "Desde hace un mes, mi jefa también viene en bici."
+    }
+   ]
+  },
+  {
+   "title": "Jorge",
+   "lines": [
+    {
+     "es": "Soy Jorge, vivo en un pueblo pequeño y trabajo en un banco en Madrid."
+    },
+    {
+     "es": "Cada mañana voy en coche hasta la estación y después tomo el tren."
+    },
+    {
+     "es": "En total, el viaje dura una hora y cuarto, y otra hora y cuarto por la tarde para volver."
+    },
+    {
+     "es": "Mucha gente piensa que es horrible, pero a mí no me molesta."
+    },
+    {
+     "es": "En el tren siempre leo una novela o el periódico, y así el tiempo pasa rápido."
+    },
+    {
+     "es": "Prefiero vivir en el pueblo porque las casas son mucho más baratas que en la ciudad y mis hijos pueden jugar tranquilos en la calle."
+    },
+    {
+     "es": "Eso sí, los fines de semana no quiero ver ni un tren."
+    }
+   ]
+  },
+  {
+   "title": "Elena",
+   "lines": [
+    {
+     "es": "Me llamo Elena y soy diseñadora gráfica en una pequeña empresa de publicidad."
+    },
+    {
+     "es": "Mi oficina está a solo diez minutos de mi casa, así que voy andando."
+    },
+    {
+     "es": "Además, los lunes y los viernes no voy a la oficina: trabajo desde casa con mi ordenador."
+    },
+    {
+     "es": "Me gusta mucho porque puedo organizar mi tiempo y comer con mi familia."
+    },
+    {
+     "es": "Pero a veces echo de menos a mis compañeros, porque en casa estoy un poco sola."
+    },
+    {
+     "es": "Por eso, los miércoles salimos todos juntos a tomar algo después del trabajo y hablamos de todo menos de trabajo."
+    },
+    {
+     "es": "Mis compañeros dicen que soy la más puntual de la oficina."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Algunos días no va a la oficina.",
+   "answer": 2,
+   "line": 2
+  },
+  {
+   "q": "Antes usaba el coche para ir a trabajar.",
+   "answer": 0,
+   "line": 1
+  },
+  {
+   "q": "Lee durante el viaje.",
+   "answer": 1,
+   "line": 4
+  },
+  {
+   "q": "Hace deporte de camino al trabajo.",
+   "answer": 0,
+   "line": 3
+  },
+  {
+   "q": "Tarda menos de quince minutos en llegar.",
+   "answer": 2,
+   "line": 1
+  },
+  {
+   "q": "Eligió su casa por el precio.",
+   "answer": 1,
+   "line": 5
+  }
+ ]
+}

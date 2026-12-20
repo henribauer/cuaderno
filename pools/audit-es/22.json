@@ -1,0 +1,94 @@
+{
+ "tatoeba:4449100": {
+  "verdict": "keep"
+ },
+ "tatoeba:7726112": {
+  "verdict": "keep"
+ },
+ "tatoeba:860239": {
+  "verdict": "keep"
+ },
+ "tatoeba:7866353": {
+  "verdict": "off-usage",
+  "why": "'antes que' here is a comparison with a noun, not a time conjunction clause; the rule does not decide maduran."
+ },
+ "tatoeba:12850304": {
+  "verdict": "twin",
+  "why": "'while you can' fits both mientras puedes (fact) and puedas (as long as); en does not decide."
+ },
+ "claude:f6c71eebec93": {
+  "verdict": "keep"
+ },
+ "claude:f3ef28252518": {
+  "verdict": "keep"
+ },
+ "claude:272b653ed377": {
+  "verdict": "keep"
+ },
+ "claude:e8abeff5a745": {
+  "verdict": "keep"
+ },
+ "claude:4b69cffbf0f8": {
+  "verdict": "keep"
+ },
+ "claude:01f8f042805e": {
+  "verdict": "keep"
+ },
+ "claude:fca0158586d9": {
+  "verdict": "keep"
+ },
+ "claude:5a2b51f9a6a3": {
+  "verdict": "keep"
+ },
+ "claude:551dfe9f23c5": {
+  "verdict": "keep"
+ },
+ "claude:a8eb090a7867": {
+  "verdict": "keep"
+ },
+ "claude:439706e10427": {
+  "verdict": "keep"
+ },
+ "claude:f17f2e513be2": {
+  "verdict": "keep"
+ },
+ "claude:64a20153b6fa": {
+  "verdict": "keep"
+ },
+ "claude:8be5605ab36e": {
+  "verdict": "keep"
+ },
+ "claude:0a15969bdb39": {
+  "verdict": "keep"
+ },
+ "claude:5c9fb5e87648": {
+  "verdict": "keep"
+ },
+ "claude:4b6574c16433": {
+  "verdict": "keep"
+ },
+ "claude:de5fe9962796": {
+  "verdict": "keep"
+ },
+ "claude:5ca6e6ed152f": {
+  "verdict": "keep"
+ },
+ "claude:ecc3552561b9": {
+  "verdict": "keep"
+ },
+ "claude:574b53dd9d15": {
+  "verdict": "keep"
+ },
+ "claude:828f53f9cc2e": {
+  "verdict": "duplicate",
+  "why": "Same a lo mejor + subjunctive error as the kept 'A lo mejor venga mañana' item."
+ },
+ "claude:babb05150118": {
+  "verdict": "duplicate",
+  "why": "Same en cuanto + termina→termine fix as kept item claude:574b53dd9d15."
+ },
+ "claude:7b1d499b3eb1": {
+  "verdict": "duplicate",
+  "why": "Same a lo mejor + subjunctive→indicative fix as kept item claude:5a2b51f9a6a3."
+ }
+}

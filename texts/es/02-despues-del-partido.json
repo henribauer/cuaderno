@@ -1,0 +1,124 @@
+{
+  "id": "02-despues-del-partido",
+  "title": "Después del partido",
+  "topic": "sport",
+  "level": "A2",
+  "kind": "dialogue",
+  "minutes": 2,
+  "names": [
+    "Lucía",
+    "Jonas",
+    "Sevilla"
+  ],
+  "lines": [
+    {
+      "speaker": "Lucía",
+      "es": "¡Jonas! ¡Felicidades! Fue un partido increíble.",
+      "en": "Jonas! Congratulations! It was an amazing match."
+    },
+    {
+      "speaker": "Jonas",
+      "es": "¡Gracias por venir, Lucía! ¿Te gustó?",
+      "en": "Thanks for coming, Lucía! Did you like it?"
+    },
+    {
+      "speaker": "Lucía",
+      "es": "Me encantó. No sabía que el balonmano era tan rápido.",
+      "en": "I loved it. I didn't know handball was so fast."
+    },
+    {
+      "speaker": "Jonas",
+      "es": "Sí, es muy rápido. Pero en la primera parte jugamos muy mal.",
+      "en": "Yes, it's very fast. But in the first half we played really badly."
+    },
+    {
+      "speaker": "Lucía",
+      "es": "Es verdad, yo estaba un poco preocupada. ¿Qué pasó en el descanso?",
+      "en": "That's true, I was a bit worried. What happened at half-time?"
+    },
+    {
+      "speaker": "Jonas",
+      "es": "El entrenador nos habló. Nos dijo que teníamos que jugar con más calma.",
+      "en": "The coach talked to us. He told us we had to play more calmly."
+    },
+    {
+      "speaker": "Lucía",
+      "es": "Pues funcionó. ¡Marcaste tres goles!",
+      "en": "Well, it worked. You scored three goals!"
+    },
+    {
+      "speaker": "Jonas",
+      "es": "Bueno, tuve suerte. ¿Y tú? ¿Haces algún deporte?",
+      "en": "Well, I was lucky. And you? Do you do any sport?"
+    },
+    {
+      "speaker": "Lucía",
+      "es": "En Sevilla jugaba al voleibol, pero aquí todavía no tengo equipo.",
+      "en": "In Seville I played volleyball, but here I don't have a team yet."
+    },
+    {
+      "speaker": "Jonas",
+      "es": "En mi club también hay un equipo de voleibol. Entrenan los lunes.",
+      "en": "There's a volleyball team at my club too. They train on Mondays."
+    },
+    {
+      "speaker": "Lucía",
+      "es": "¿En serio? Entonces el próximo lunes voy contigo.",
+      "en": "Really? Then I'll come with you next Monday."
+    },
+    {
+      "speaker": "Jonas",
+      "es": "¡Genial! Yo te enseño el club y te presento a la entrenadora.",
+      "en": "Great! I'll show you the club and introduce you to the coach."
+    },
+    {
+      "speaker": "Lucía",
+      "es": "Perfecto. Y ahora vamos a celebrar la victoria, ¿no?",
+      "en": "Perfect. And now let's celebrate the win, shall we?"
+    }
+  ],
+  "glosses": {
+    "balonmano": "handball",
+    "goles": "goals",
+    "deporte": "sport",
+    "voleibol": "volleyball"
+  },
+  "questions": [
+    {
+      "q": "¿A qué jugaba Lucía en Sevilla?",
+      "options": [
+        "al voleibol",
+        "al balonmano",
+        "al fútbol"
+      ],
+      "answer": 0,
+      "line": 8
+    },
+    {
+      "q": "¿Qué día entrena el equipo de voleibol?",
+      "options": [
+        "los lunes",
+        "los viernes",
+        "los sábados"
+      ],
+      "answer": 0,
+      "line": 9
+    },
+    {
+      "q": "¿Cuántos goles marcó Jonas?",
+      "options": [
+        "uno",
+        "dos",
+        "tres"
+      ],
+      "answer": 2,
+      "line": 6
+    }
+  ],
+  "scenario": {
+    "label": "After the match",
+    "scene": "you have just played a handball match and you leave the sports hall with Lucía, who came to watch",
+    "goal": "talk about the match and agree to take her to your club's volleyball training",
+    "register": "casual"
+  }
+}

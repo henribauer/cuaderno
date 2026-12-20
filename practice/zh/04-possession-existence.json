@@ -1,0 +1,66 @@
+{
+  "lesson": 4,
+  "type": "contrast",
+  "usages": [
+    {
+      "id": "de-owner-thing",
+      "name": "的 between owner and thing",
+      "hint": "Which word links the owner to the thing owned, like English 's?",
+      "why": "的 sits between the owner and the owned thing, with the owner first, like English 's.",
+      "rule": "The owner comes first, the owned thing second, and 的 sits between them",
+      "words": [
+        "的"
+      ]
+    },
+    {
+      "id": "de-ends-sentence",
+      "name": "的 without second noun",
+      "hint": "The thing owned is already clear, so the sentence ends on the linking word.",
+      "why": "When the owned thing is clear, the second noun is left out and the sentence ends on 的.",
+      "rule": "If the thing is already clear, you can leave out the second noun and end on 的",
+      "words": [
+        "的"
+      ]
+    },
+    {
+      "id": "you-have",
+      "name": "有 to have",
+      "hint": "Which verb means 'have'? It needs no 是 beside it.",
+      "why": "有 is a verb on its own meaning 'to have', so no 是 or other verb is added.",
+      "rule": "有 is a verb on its own, so the sentence needs no 是 or other verb",
+      "words": [
+        "有"
+      ]
+    },
+    {
+      "id": "meiyou-dont-have",
+      "name": "没有 don't have",
+      "hint": "\"Don't have\" is not made with 不. Which word is it?",
+      "why": "有 is negated with 没, so \"don't have\" is 没有, never 不有.",
+      "rule": "For \"don't have\", use 没有 (méiyǒu), not 不有",
+      "words": [
+        "没有"
+      ]
+    },
+    {
+      "id": "place-you-there-is",
+      "name": "Place + 有 there is",
+      "hint": "After a place word, which verb says something new exists there?",
+      "why": "Place + 有 + thing introduces new information: there is something in that place.",
+      "rule": "When 有 follows a place, it means \"there is / there are\" in that place.",
+      "words": [
+        "有"
+      ]
+    },
+    {
+      "id": "zai-be-at",
+      "name": "在 to be at",
+      "hint": "Which verb says where a person or known thing is, with no 是?",
+      "why": "在 is the verb 'to be at' and already holds the meaning of the preposition, so 是 is not used.",
+      "rule": "在 is the verb \"to be at / to be in\".",
+      "words": [
+        "在"
+      ]
+    }
+  ]
+}

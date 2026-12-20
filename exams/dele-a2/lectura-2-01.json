@@ -1,0 +1,153 @@
+{
+ "id": "lectura-2-01",
+ "part": "lectura-2",
+ "title": "Anuncios de la ciudad",
+ "texts": [
+  {
+   "title": "Gimnasio Sportiva",
+   "lines": [
+    {
+     "es": "GIMNASIO SPORTIVA. ¡Nuevo horario de invierno! A partir del 1 de diciembre abrimos de lunes a viernes de 7:00 a 22:00 y los sábados de 9:00 a 14:00. Los domingos el gimnasio está cerrado. Las clases de yoga cambian al martes y al jueves a las 19:00. Si eres socio, puedes traer a un amigo gratis el primer sábado de cada mes."
+    }
+   ]
+  },
+  {
+   "title": "Biblioteca Municipal",
+   "lines": [
+    {
+     "es": "BIBLIOTECA MUNICIPAL CERVANTES. Durante el mes de enero, la sala de estudio de la segunda planta está en obras. Los estudiantes pueden usar la sala del primer piso, que estará abierta también los fines de semana, de 10:00 a 20:00. Para sacar libros es necesario el carné de la biblioteca. Si todavía no lo tienes, puedes pedirlo en la entrada con tu documento de identidad."
+    }
+   ]
+  },
+  {
+   "title": "Habitación en alquiler",
+   "lines": [
+    {
+     "es": "SE ALQUILA HABITACIÓN en piso compartido, en el centro, a cinco minutos del metro. La habitación es grande y tiene mucha luz. El piso tiene cocina completa, dos baños y una terraza. Ahora viven dos estudiantes de Medicina. Precio: 350 euros al mes, con agua e internet incluidos; la luz se paga aparte. No se permiten animales. Llamar a Pablo por las tardes."
+    }
+   ]
+  },
+  {
+   "title": "Escuela de cocina",
+   "lines": [
+    {
+     "es": "ESCUELA DE COCINA LA OLLA. Curso de cocina mexicana para principiantes: cuatro sábados de febrero, de 10:00 a 13:00. Aprenderás a preparar tacos, guacamole y otros platos típicos. Todos los ingredientes están incluidos y al final de cada clase comemos juntos lo que hemos preparado. Plazas limitadas: máximo doce personas. Precio: 120 euros. Inscripciones en nuestra página web hasta el 25 de enero."
+    }
+   ]
+  },
+  {
+   "title": "Supermercado",
+   "lines": [
+    {
+     "es": "SUPERMERCADOS FRESCOMAR INFORMA: desde el lunes, las bolsas de plástico ya no son gratis. Cada bolsa cuesta diez céntimos. Le recomendamos traer su propia bolsa de casa. Además, si compra más de cincuenta euros, le regalamos una bolsa de tela. Recuerde también que puede hacer su compra por internet y recibirla en casa sin gastos de envío los martes y los miércoles."
+    }
+   ]
+  },
+  {
+   "title": "Museo",
+   "lines": [
+    {
+     "es": "MUSEO DE ARTE MODERNO. La entrada general cuesta 8 euros. Los estudiantes y los mayores de 65 años pagan 4 euros. Los menores de 12 años entran gratis. Todos los miércoles por la tarde, de 17:00 a 20:00, la entrada es gratuita para todos. Hay visitas guiadas en español y en inglés los fines de semana a las 11:00. Las mochilas grandes se dejan en la entrada."
+    }
+   ]
+  },
+  {
+   "title": "Aviso a los viajeros",
+   "lines": [
+    {
+     "es": "AVISO A LOS VIAJEROS. Por las obras en la calle Mayor, desde el 3 hasta el 17 de marzo la línea 12 de autobús no para en la plaza de España. La parada más cercana está en la calle Goya, a unos doscientos metros. Los horarios de la línea no cambian. Perdonen las molestias. Más información en la página web de la empresa de transportes."
+    }
+   ]
+  },
+  {
+   "title": "Restaurante",
+   "lines": [
+    {
+     "es": "RESTAURANTE CASA MARTA. Menú del día de lunes a viernes: primer plato, segundo plato, postre, pan y bebida por 13 euros. Los fines de semana solo servimos a la carta. Tenemos platos vegetarianos todos los días. Para grupos de más de ocho personas es necesario reservar con dos días de antelación. Cerramos los lunes por la noche. ¡Le esperamos!"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Según el anuncio, el gimnasio…",
+   "options": [
+    "abre los domingos por la mañana.",
+    "tiene clases de yoga dos días por semana.",
+    "cierra a las 14:00 de lunes a viernes."
+   ],
+   "answer": 1,
+   "line": 0
+  },
+  {
+   "q": "En enero, los estudiantes…",
+   "options": [
+    "no pueden estudiar en la biblioteca.",
+    "pueden estudiar también el sábado y el domingo.",
+    "necesitan el carné para entrar en la sala."
+   ],
+   "answer": 1,
+   "line": 0
+  },
+  {
+   "q": "En el precio de la habitación…",
+   "options": [
+    "está todo incluido.",
+    "no está incluida la electricidad.",
+    "no está incluido internet."
+   ],
+   "answer": 1,
+   "line": 0
+  },
+  {
+   "q": "En este curso…",
+   "options": [
+    "los alumnos comen la comida que cocinan.",
+    "hay que llevar los ingredientes.",
+    "pueden participar quince personas."
+   ],
+   "answer": 0,
+   "line": 0
+  },
+  {
+   "q": "Los clientes del supermercado…",
+   "options": [
+    "reciben una bolsa de tela con cada compra.",
+    "pagan por las bolsas de plástico.",
+    "pueden recibir la compra gratis todos los días."
+   ],
+   "answer": 1,
+   "line": 0
+  },
+  {
+   "q": "Una estudiante que visita el museo un miércoles a las 18:00…",
+   "options": [
+    "paga 4 euros.",
+    "paga 8 euros.",
+    "no paga nada."
+   ],
+   "answer": 2,
+   "line": 0
+  },
+  {
+   "q": "Durante las obras, el autobús 12…",
+   "options": [
+    "cambia sus horarios.",
+    "no funciona.",
+    "para en otro lugar."
+   ],
+   "answer": 2,
+   "line": 0
+  },
+  {
+   "q": "En este restaurante…",
+   "options": [
+    "el menú del día también se sirve el sábado.",
+    "los grupos grandes tienen que reservar antes.",
+    "hay platos vegetarianos solo algunos días."
+   ],
+   "answer": 1,
+   "line": 0
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+  "id": "09-el-primer-dia",
+  "title": "El primer día",
+  "topic": "university",
+  "level": "A2",
+  "kind": "story",
+  "minutes": 2,
+  "names": [
+    "Lucía",
+    "Berlín",
+    "Sevilla",
+    "Jonas",
+    "Polonia"
+  ],
+  "lines": [
+    {
+      "es": "Lucía llegó a Berlín hace dos meses para estudiar un año aquí.",
+      "en": "Lucía came to Berlin two months ago to study here for a year."
+    },
+    {
+      "es": "En Sevilla estudia Economía, y en Berlín tiene clases en inglés.",
+      "en": "In Seville she studies economics, and in Berlin she has classes in English."
+    },
+    {
+      "es": "El primer día estaba muy nerviosa porque no conocía a nadie.",
+      "en": "On the first day she was very nervous because she didn't know anyone."
+    },
+    {
+      "es": "La universidad era enorme y no encontraba su clase.",
+      "en": "The university was huge and she couldn't find her classroom."
+    },
+    {
+      "es": "Un chico alto la vio con el mapa en la mano y le preguntó si necesitaba ayuda.",
+      "en": "A tall guy saw her with the map in her hand and asked her if she needed help."
+    },
+    {
+      "es": "Era Jonas, y también iba a la misma clase.",
+      "en": "It was Jonas, and he was going to the same class too."
+    },
+    {
+      "es": "Lucía le dio las gracias y caminaron juntos hasta la clase.",
+      "en": "Lucía thanked him and they walked to the classroom together."
+    },
+    {
+      "es": "La profesora explicó el programa y habló de los exámenes.",
+      "en": "The teacher explained the programme and talked about the exams."
+    },
+    {
+      "es": "Después tenían que trabajar en grupos de cuatro personas.",
+      "en": "Then they had to work in groups of four people."
+    },
+    {
+      "es": "Lucía y Jonas estaban en el mismo grupo, con una chica francesa y un chico de Polonia.",
+      "en": "Lucía and Jonas were in the same group, with a French girl and a guy from Poland."
+    },
+    {
+      "es": "Al principio, a Lucía le costaba hablar en inglés delante de todos.",
+      "en": "At first Lucía found it hard to speak English in front of everyone."
+    },
+    {
+      "es": "Pero sus compañeros eran muy amables y pronto se sintió mejor.",
+      "en": "But her classmates were very nice and she soon felt better."
+    },
+    {
+      "es": "Después de clase fueron todos a tomar un café, y así empezó su nueva vida en Berlín.",
+      "en": "After class they all went for a coffee, and that's how her new life in Berlin began."
+    }
+  ],
+  "glosses": {},
+  "questions": [
+    {
+      "q": "¿Qué estudia Lucía en Sevilla?",
+      "options": [
+        "Derecho",
+        "Economía",
+        "Historia"
+      ],
+      "answer": 1,
+      "line": 1
+    },
+    {
+      "q": "¿Por qué estaba nerviosa el primer día?",
+      "options": [
+        "porque no conocía a nadie",
+        "porque llegaba tarde",
+        "porque tenía un examen"
+      ],
+      "answer": 0,
+      "line": 2
+    },
+    {
+      "q": "¿Cuántas personas había en cada grupo?",
+      "options": [
+        "tres",
+        "cuatro",
+        "cinco"
+      ],
+      "answer": 1,
+      "line": 8
+    }
+  ]
+}

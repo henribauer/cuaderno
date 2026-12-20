@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml"><link rel="icon" href="/icons/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"><link rel="manifest" href="/manifest.webmanifest" crossorigin="use-credentials"><meta name="theme-color" content="#FF7A00"><meta name="apple-mobile-web-app-title" content="Cuaderno">
+<title>Sign in · Cuaderno</title>
+<link rel="stylesheet" href="/fonts.css"><link rel="stylesheet" href="/tokens.css"><link rel="stylesheet" href="/base.css"><link rel="stylesheet" href="/account.css">
+<script type="module" src="/login.js"></script>
+</head>
+<body>
+<div class="page">
+  <header class="top"><h1 class="brand">Cuaderno</h1></header>
+  <main class="account">
+    <form id="signin" novalidate>
+      <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="username" required></div>
+      <div class="field"><label for="password">Password</label><input id="password" name="password" type="password" autocomplete="current-password" required></div>
+      <div class="actions"><button class="btn btn--primary" type="submit"><span class="btn__face">Sign in</span></button><button class="flag" type="button" id="to-signup">New here? Create an account</button></div>
+      <p class="status" role="status" aria-live="polite"></p>
+    </form>
+    <form id="signup" novalidate hidden>
+      <h2>Create an account</h2>
+      <p class="muted">Free, for learning Spanish, Mandarin and Japanese. Your progress is yours alone; you can download or delete it any time in Settings. AI features need your own Anthropic key; everything else works without one. <a href="/sources.html">Sources and credits</a>.</p>
+      <div class="field"><label for="new-email">Email</label><input id="new-email" name="email" type="email" autocomplete="username" required></div>
+      <div class="field"><label for="new-password">Password (at least 10 characters)</label><input id="new-password" name="password" type="password" autocomplete="new-password" minlength="10" required></div>
+      <div class="actions"><button class="btn btn--primary" type="submit"><span class="btn__face">Create account</span></button><button class="flag" type="button" id="to-signin">I have an account</button></div>
+      <p class="status" role="status" aria-live="polite"></p>
+    </form>
+    <p class="muted" id="forgot">Forgot your password? Ask the site’s owner for a new one.</p>
+  </main>
+</div>
+</body>
+</html>

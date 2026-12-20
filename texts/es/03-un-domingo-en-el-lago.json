@@ -1,0 +1,106 @@
+{
+  "id": "03-un-domingo-en-el-lago",
+  "title": "Un domingo en el lago",
+  "topic": "leisure",
+  "level": "A2",
+  "kind": "story",
+  "minutes": 2,
+  "names": [
+    "Lucía",
+    "Marta",
+    "Berlín"
+  ],
+  "lines": [
+    {
+      "es": "El domingo hacía buen tiempo, así que Lucía y su compañera de piso, Marta, decidieron salir de la ciudad.",
+      "en": "On Sunday the weather was good, so Lucía and her flatmate, Marta, decided to get out of the city."
+    },
+    {
+      "es": "Cogieron el tren temprano y en media hora llegaron a un lago.",
+      "en": "They took the train early and in half an hour they reached a lake."
+    },
+    {
+      "es": "Había mucha gente, pero encontraron un sitio tranquilo debajo de un árbol.",
+      "en": "There were a lot of people, but they found a quiet spot under a tree."
+    },
+    {
+      "es": "Marta llevaba fruta, pan y queso.",
+      "en": "Marta had brought fruit, bread and cheese."
+    },
+    {
+      "es": "Lucía no quería nadar porque el agua estaba bastante fría.",
+      "en": "Lucía didn't want to swim because the water was quite cold."
+    },
+    {
+      "es": "Marta se echó a reír y se metió en el agua sin miedo.",
+      "en": "Marta burst out laughing and went into the water without fear."
+    },
+    {
+      "es": "Al final Lucía también se bañó, y le gustó mucho.",
+      "en": "In the end Lucía went in too, and she liked it a lot."
+    },
+    {
+      "es": "Después comieron y leyeron un rato al sol.",
+      "en": "Afterwards they ate and read for a while in the sun."
+    },
+    {
+      "es": "Marta habló de su trabajo y Lucía le contó cosas de su familia en Sevilla.",
+      "en": "Marta talked about her work and Lucía told her about her family in Seville."
+    },
+    {
+      "es": "Por la tarde, de repente, empezó a llover.",
+      "en": "In the afternoon it suddenly started to rain."
+    },
+    {
+      "es": "Recogieron sus cosas muy rápido y corrieron a la estación.",
+      "en": "They packed up their things very quickly and ran to the station."
+    },
+    {
+      "es": "En el tren tenían frío, pero no paraban de reír.",
+      "en": "On the train they were cold, but they couldn't stop laughing."
+    },
+    {
+      "es": "Cuando llegaron a casa, se cambiaron de ropa y prepararon un té caliente.",
+      "en": "When they got home, they changed their clothes and made some hot tea."
+    },
+    {
+      "es": "Lucía pensó que fue uno de sus mejores días en Berlín.",
+      "en": "Lucía thought it was one of her best days in Berlin."
+    }
+  ],
+  "glosses": {
+    "llover": "to rain"
+  },
+  "questions": [
+    {
+      "q": "¿Cómo llegaron al lago?",
+      "options": [
+        "en tren",
+        "en autobús",
+        "en coche"
+      ],
+      "answer": 0,
+      "line": 1
+    },
+    {
+      "q": "¿Por qué Lucía no quería nadar al principio?",
+      "options": [
+        "porque estaba cansada",
+        "porque el agua estaba fría",
+        "porque había mucha gente"
+      ],
+      "answer": 1,
+      "line": 4
+    },
+    {
+      "q": "¿Qué pasó por la tarde?",
+      "options": [
+        "empezó a llover",
+        "hizo mucho calor",
+        "perdieron el tren"
+      ],
+      "answer": 0,
+      "line": 9
+    }
+  ]
+}

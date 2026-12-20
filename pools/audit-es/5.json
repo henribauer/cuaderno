@@ -1,0 +1,243 @@
+{
+ "tatoeba:2510": {
+  "verdict": "keep"
+ },
+ "tatoeba:2555": {
+  "verdict": "keep"
+ },
+ "tatoeba:2570": {
+  "verdict": "keep"
+ },
+ "tatoeba:2586": {
+  "verdict": "keep"
+ },
+ "tatoeba:2598": {
+  "verdict": "keep"
+ },
+ "tatoeba:2834": {
+  "verdict": "keep"
+ },
+ "tatoeba:3010": {
+  "verdict": "keep"
+ },
+ "tatoeba:127398": {
+  "verdict": "keep"
+ },
+ "tatoeba:339053": {
+  "verdict": "keep"
+ },
+ "tatoeba:345507": {
+  "verdict": "keep"
+ },
+ "tatoeba:356815": {
+  "verdict": "keep"
+ },
+ "tatoeba:436494": {
+  "verdict": "keep"
+ },
+ "tatoeba:436706": {
+  "verdict": "keep"
+ },
+ "tatoeba:449921": {
+  "verdict": "twin",
+  "why": "English 'your' also fits tus (or sus) before hijos; en doesn't force vuestros."
+ },
+ "tatoeba:475541": {
+  "verdict": "keep"
+ },
+ "tatoeba:512399": {
+  "verdict": "twin",
+  "why": "'your' fits tu or su as well as vuestra; en doesn't decide."
+ },
+ "tatoeba:550500": {
+  "verdict": "keep"
+ },
+ "tatoeba:898408": {
+  "verdict": "keep"
+ },
+ "tatoeba:1351510": {
+  "verdict": "off-usage",
+  "why": "No body part or clothing in the sentence; duele stands alone, so the body-article rule isn't shown."
+ },
+ "tatoeba:1397070": {
+  "verdict": "twin",
+  "why": "'your' fits tu as well as su; en doesn't decide formal or informal."
+ },
+ "tatoeba:1426379": {
+  "verdict": "keep"
+ },
+ "tatoeba:1433605": {
+  "verdict": "keep"
+ },
+ "tatoeba:1441924": {
+  "verdict": "keep"
+ },
+ "tatoeba:1472637": {
+  "verdict": "keep"
+ },
+ "tatoeba:1504317": {
+  "verdict": "keep"
+ },
+ "tatoeba:1526382": {
+  "verdict": "keep"
+ },
+ "tatoeba:1530932": {
+  "verdict": "keep"
+ },
+ "tatoeba:1562998": {
+  "verdict": "keep"
+ },
+ "tatoeba:1614236": {
+  "verdict": "keep"
+ },
+ "tatoeba:1688042": {
+  "verdict": "keep"
+ },
+ "tatoeba:1701855": {
+  "verdict": "keep"
+ },
+ "tatoeba:1790322": {
+  "verdict": "keep"
+ },
+ "tatoeba:1832107": {
+  "verdict": "keep"
+ },
+ "tatoeba:2025483": {
+  "verdict": "twin",
+  "why": "'your' also fits sus or tus before padres; en doesn't force vuestros."
+ },
+ "tatoeba:2917430": {
+  "verdict": "keep"
+ },
+ "tatoeba:3836188": {
+  "verdict": "keep"
+ },
+ "tatoeba:4364082": {
+  "verdict": "keep"
+ },
+ "tatoeba:4384156": {
+  "verdict": "keep"
+ },
+ "tatoeba:4727842": {
+  "verdict": "keep"
+ },
+ "tatoeba:4769141": {
+  "verdict": "keep"
+ },
+ "tatoeba:5000485": {
+  "verdict": "keep"
+ },
+ "tatoeba:5051933": {
+  "verdict": "keep"
+ },
+ "tatoeba:5054422": {
+  "verdict": "keep"
+ },
+ "tatoeba:5687049": {
+  "verdict": "keep"
+ },
+ "tatoeba:5687058": {
+  "verdict": "keep"
+ },
+ "tatoeba:5854205": {
+  "verdict": "keep"
+ },
+ "tatoeba:7977510": {
+  "verdict": "twin",
+  "why": "English 'your' fits tus platos or sus platos just as well as vuestros; the person is left open."
+ },
+ "tatoeba:7994776": {
+  "verdict": "twin",
+  "why": "'your' is open: tu clave or su clave fits as well as vuestra; the singular noun makes tu a valid answer."
+ },
+ "claude:a29364a10e8e": {
+  "verdict": "gives-away",
+  "why": "Beat 3 prints 'lo mío' later in the same sentence, which gives away 'lo'."
+ },
+ "claude:11e7303ed5da": {
+  "verdict": "keep"
+ },
+ "claude:88b3a2ae7c80": {
+  "verdict": "off-usage",
+  "why": "Blanks test the meaning of place adverbs; 'de + pronoun' is already printed, so the rule doesn't explain the answer."
+ },
+ "claude:f06180179fe7": {
+  "verdict": "keep"
+ },
+ "claude:4a871ecffe3d": {
+  "verdict": "keep"
+ },
+ "claude:920daf352a12": {
+  "verdict": "keep"
+ },
+ "claude:ca51cf980799": {
+  "verdict": "keep"
+ },
+ "claude:95cb68842096": {
+  "verdict": "keep"
+ },
+ "claude:3fd6d1ccd79b": {
+  "verdict": "keep"
+ },
+ "claude:d23eec138094": {
+  "verdict": "keep"
+ },
+ "claude:6c84348d10eb": {
+  "verdict": "keep"
+ },
+ "claude:9c729a2cce25": {
+  "verdict": "keep"
+ },
+ "claude:1fb0f5369951": {
+  "verdict": "keep"
+ },
+ "claude:b2a0cd0eccef": {
+  "verdict": "keep"
+ },
+ "claude:026f934ec0f3": {
+  "verdict": "keep"
+ },
+ "claude:ced9f3cf8df0": {
+  "verdict": "keep"
+ },
+ "claude:e5d0f83e2b4a": {
+  "verdict": "keep"
+ },
+ "claude:89e5ec947ce2": {
+  "verdict": "keep"
+ },
+ "claude:80c43a2169d2": {
+  "verdict": "keep"
+ },
+ "claude:e0f40114f420": {
+  "verdict": "keep"
+ },
+ "claude:f5058ab0dc1f": {
+  "verdict": "keep"
+ },
+ "claude:c98931880e70": {
+  "verdict": "wrong",
+  "why": "Beat 1: 'esta' refers to la mochila (feminine), so the answer should be 'mía', not 'mío'."
+ },
+ "claude:d5ccdd29d96c": {
+  "verdict": "ambiguous",
+  "why": "Beat 2: nothing says whose suitcase stays at the hotel, so 'la mía' and 'la tuya' both fit."
+ },
+ "claude:1b655589c4ed": {
+  "verdict": "keep"
+ },
+ "claude:27f02e699802": {
+  "verdict": "off-usage",
+  "why": "Beat 3: delante/detrás is a vocabulary choice; the rule 'de + pronoun' doesn't explain it. Beat 4 also repeats a kept beat."
+ },
+ "claude:a9776449b7e8": {
+  "verdict": "keep"
+ },
+ "claude:344c45b23f76": {
+  "verdict": "keep"
+ },
+ "claude:158206fbad13": {
+  "verdict": "duplicate",
+  "why": "Last beat repeats kept 'Hace frío… ponte el abrigo antes de salir'; the duolo beat also repeats 'me duele la espalda'."
+ }
+}

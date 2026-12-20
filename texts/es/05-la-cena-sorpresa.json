@@ -1,0 +1,108 @@
+{
+  "id": "05-la-cena-sorpresa",
+  "title": "La cena sorpresa",
+  "topic": "friends",
+  "level": "A2",
+  "kind": "story",
+  "minutes": 2,
+  "names": [
+    "Marta",
+    "Lucía",
+    "Jonas",
+    "Sevilla"
+  ],
+  "lines": [
+    {
+      "es": "Marta, la compañera de piso de Lucía, cumplía 25 años el viernes.",
+      "en": "Marta, Lucía's flatmate, was turning twenty-five on Friday."
+    },
+    {
+      "es": "Lucía quería hacer algo especial, así que habló con Jonas y con otros amigos.",
+      "en": "Lucía wanted to do something special, so she talked to Jonas and some other friends."
+    },
+    {
+      "es": "Decidieron preparar una cena sorpresa en el piso.",
+      "en": "They decided to make a surprise dinner at the flat."
+    },
+    {
+      "es": "Marta no sabía nada, porque ese día trabajaba hasta las siete.",
+      "en": "Marta knew nothing, because that day she was working until seven."
+    },
+    {
+      "es": "Mientras Marta estaba en el trabajo, Lucía y Jonas fueron a comprar.",
+      "en": "While Marta was at work, Lucía and Jonas went shopping."
+    },
+    {
+      "es": "Compraron pollo, arroz y un pastel de chocolate.",
+      "en": "They bought chicken, rice and a chocolate cake."
+    },
+    {
+      "es": "Lucía cocinó una paella, como en Sevilla, y Jonas la ayudó.",
+      "en": "Lucía cooked a paella, like in Seville, and Jonas helped her."
+    },
+    {
+      "es": "Después Jonas puso la mesa y otra amiga trajo flores.",
+      "en": "Then Jonas set the table and another friend brought flowers."
+    },
+    {
+      "es": "A las ocho llegaron los invitados y apagaron todas las luces.",
+      "en": "At eight the guests arrived and turned off all the lights."
+    },
+    {
+      "es": "Cuando Marta abrió la puerta, todos gritaron: «¡Sorpresa!»",
+      "en": "When Marta opened the door, everyone shouted: 'Surprise!'"
+    },
+    {
+      "es": "Marta no podía creerlo y casi lloró de alegría.",
+      "en": "Marta couldn't believe it and almost cried with joy."
+    },
+    {
+      "es": "Primero le dieron su regalo: dos entradas para ver a su grupo favorito.",
+      "en": "First they gave her their present: two tickets to see her favourite band."
+    },
+    {
+      "es": "Cenaron juntos, hablaron mucho y escucharon música hasta muy tarde.",
+      "en": "They had dinner together, talked a lot and listened to music until very late."
+    },
+    {
+      "es": "Al final, Marta les dio las gracias a todos y dijo que fue el mejor cumpleaños de su vida.",
+      "en": "In the end, Marta thanked everyone and said it was the best birthday of her life."
+    }
+  ],
+  "glosses": {
+    "arroz": "rice",
+    "paella": "paella (a Spanish rice dish)"
+  },
+  "questions": [
+    {
+      "q": "¿Cuántos años cumplía Marta?",
+      "options": [
+        "22",
+        "25",
+        "30"
+      ],
+      "answer": 1,
+      "line": 0
+    },
+    {
+      "q": "¿Qué cocinó Lucía?",
+      "options": [
+        "un pastel",
+        "una paella",
+        "una pizza"
+      ],
+      "answer": 1,
+      "line": 6
+    },
+    {
+      "q": "¿Dónde estaba Marta mientras ellos compraban?",
+      "options": [
+        "en la universidad",
+        "en el trabajo",
+        "en casa"
+      ],
+      "answer": 1,
+      "line": 4
+    }
+  ]
+}

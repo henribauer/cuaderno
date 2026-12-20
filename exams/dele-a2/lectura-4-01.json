@@ -1,0 +1,145 @@
+{
+ "id": "lectura-4-01",
+ "part": "lectura-4",
+ "title": "El restaurante de mi abuela",
+ "texts": [
+  {
+   "lines": [
+    {
+     "es": "Mi abuela Carmen abrió su restaurante en 1975, en un pueblo de la costa de Asturias."
+    },
+    {
+     "es": "Al principio era solo un bar pequeño con cuatro mesas, donde servía café por las mañanas y bocadillos al mediodía."
+    },
+    {
+     "es": "Mi abuelo trabajaba como pescador y, cuando volvía del mar, le traía el pescado más fresco del puerto."
+    },
+    {
+     "es": "Así empezó a cocinar platos de pescado, y pronto la gente del pueblo empezó a venir a comer todos los días."
+    },
+    {
+     "es": "Cuando yo era pequeña, pasaba todos los veranos con ella."
+    },
+    {
+     "es": "Me levantaba temprano y la ayudaba a preparar las mesas y a limpiar las verduras."
+    },
+    {
+     "es": "Ella no tenía recetas escritas: lo hacía todo de memoria y nunca usaba una balanza."
+    },
+    {
+     "es": "Si yo le preguntaba cuánta sal necesitaba un plato, siempre me contestaba lo mismo: «La que pide»."
+    },
+    {
+     "es": "Entonces yo no entendía nada, pero me encantaba mirarla."
+    },
+    {
+     "es": "En los años noventa, el pueblo empezó a recibir muchos turistas y el restaurante se hizo famoso."
+    },
+    {
+     "es": "Un periodista escribió un artículo sobre su sopa de pescado en un periódico nacional y, después de eso, había colas en la puerta todos los fines de semana."
+    },
+    {
+     "es": "Mi abuela tuvo que contratar a tres camareros y comprar más mesas, pero nunca quiso cambiar los precios ni el menú."
+    },
+    {
+     "es": "Decía que el restaurante era para la gente del pueblo, no solo para los turistas."
+    },
+    {
+     "es": "Hace cinco años, cuando cumplió ochenta años, decidió jubilarse."
+    },
+    {
+     "es": "Nadie en la familia quería dejar su trabajo para continuar con el negocio, y durante unos meses el restaurante estuvo cerrado."
+    },
+    {
+     "es": "Yo trabajaba entonces en una oficina en Madrid y no era feliz."
+    },
+    {
+     "es": "Una noche llamé a mi abuela y le dije que quería aprender a cocinar como ella."
+    },
+    {
+     "es": "Se rio mucho, pero al día siguiente me dijo que sí."
+    },
+    {
+     "es": "Pasé un año entero en la cocina a su lado."
+    },
+    {
+     "es": "Escribí en un cuaderno todos sus platos, aunque ella seguía cocinando sin mirar nada."
+    },
+    {
+     "es": "Hoy el restaurante es mío."
+    },
+    {
+     "es": "He cambiado algunas cosas: ahora tenemos una página web y en verano abrimos también por la noche."
+    },
+    {
+     "es": "Pero la sopa de pescado es la misma de siempre, y los martes mi abuela todavía viene a la cocina para probarla."
+    },
+    {
+     "es": "Si le falta algo, no dice nada: solo me mira, y yo ya sé que tengo que añadir un poco más de sal."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Al principio, el negocio de Carmen…",
+   "options": [
+    "era un restaurante de pescado.",
+    "era un bar pequeño.",
+    "estaba en una ciudad grande."
+   ],
+   "answer": 1,
+   "line": 1
+  },
+  {
+   "q": "Cuando la narradora era niña, en verano…",
+   "options": [
+    "ayudaba a su abuela en el restaurante.",
+    "salía a pescar con su abuelo.",
+    "escribía las recetas de su abuela."
+   ],
+   "answer": 0,
+   "line": 5
+  },
+  {
+   "q": "El restaurante se hizo famoso gracias a…",
+   "options": [
+    "un artículo en un periódico.",
+    "sus precios bajos.",
+    "un programa de televisión."
+   ],
+   "answer": 0,
+   "line": 10
+  },
+  {
+   "q": "Cuando llegaron los turistas, la abuela…",
+   "options": [
+    "cambió el menú.",
+    "subió los precios.",
+    "necesitó más trabajadores."
+   ],
+   "answer": 2,
+   "line": 11
+  },
+  {
+   "q": "Después de la jubilación de la abuela…",
+   "options": [
+    "el restaurante cerró durante un tiempo.",
+    "un tío de la narradora llevó el negocio.",
+    "la familia vendió el restaurante."
+   ],
+   "answer": 0,
+   "line": 14
+  },
+  {
+   "q": "Ahora, la abuela…",
+   "options": [
+    "cocina en el restaurante todos los días.",
+    "va a la cocina una vez a la semana.",
+    "escribe sus recetas en un cuaderno."
+   ],
+   "answer": 1,
+   "line": 22
+  }
+ ]
+}

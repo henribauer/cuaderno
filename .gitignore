@@ -1,0 +1,19 @@
+node_modules
+dist
+.DS_Store
+
+# iCloud conflict copies
+* 2
+* 3
+* 2.*
+* 3.*
+* 2/
+* 3/
+
+# Claude Code worktrees (the rules in .claude/rules are tracked)
+.claude/worktrees/
+.claude/settings.local.json
+
+# a seed run's lock and store.js temp files beside the pools
+pools/**/*.lock
+pools/**/*.tmp

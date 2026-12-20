@@ -1,0 +1,19 @@
+<!doctype html>
+<!-- App icon for the Desktop launcher, rendered to PNG by make-launcher.sh (1024 px, transparent).
+     The site's primary button: an orange face on its ink plate, holding ñ. Colours from web/tokens.css.
+     The body stays in the macOS icon grid (824 px at 100 px, radius 185) so macOS adds no grey frame. -->
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: Literata; font-weight: 400 900; src: url('../web/fonts/Literata-roman.woff2'); }
+  :root { --paper: #F1EADB; --ink: #000; --accent: #FF7A00; }
+  html, body { margin: 0; width: 1024px; height: 1024px; background: transparent; overflow: hidden; }
+  .body { position: absolute; left: 100px; top: 100px; width: 824px; height: 824px; box-sizing: border-box;
+          border: 26px solid var(--ink); border-radius: 185px; background: var(--paper); }
+  /* face 480 + plate offset 52 = 532, centred in the 772 px inner box */
+  .plate, .face { position: absolute; left: 120px; top: 120px; width: 480px; height: 480px; box-sizing: border-box; border-radius: 64px; }
+  .plate { background: var(--ink); transform: translate(52px, 52px); }
+  .face { background: var(--accent); border: 28px solid var(--ink); padding-bottom: 40px;
+          display: flex; align-items: center; justify-content: center;
+          font: 900 450px/1 Literata, serif; color: var(--ink); }
+</style>
+<div class="body"><div class="plate"></div><div class="face">ñ</div></div>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml"><link rel="icon" href="/icons/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"><link rel="manifest" href="/manifest.webmanifest" crossorigin="use-credentials"><meta name="theme-color" content="#FF7A00"><meta name="apple-mobile-web-app-title" content="Cuaderno">
+<title>Reading · 中文</title>
+<link rel="stylesheet" href="/fonts.css"><link rel="stylesheet" href="/tokens.css"><link rel="stylesheet" href="/base.css"><link rel="stylesheet" href="/review.css"><link rel="stylesheet" href="/read.css">
+<script type="module" src="/auth.js"></script>
+<script type="module" src="/read.js"></script>
+</head>
+<body>
+<div class="page">
+  <header class="top"><h1 class="brand">Reading</h1><nav aria-label="Sections"><a href="/">Today</a><a href="/lessons.html">Lessons</a><a href="/university.html">University</a><a href="/stories.html">Stories</a><a href="/exams.html">Exams</a><a href="/chars.html">Characters</a><a href="/chat.html">Chat</a><a href="/words.html">Words</a></nav></header>
+  <main>
+    <section class="review" id="review" aria-label="Reading pile" hidden>
+      <div class="review__bar">
+        <p class="progress" id="progress"></p>
+        <a class="btn btn--small" href="/chars.html" id="back" aria-keyshortcuts="Escape"><span class="btn__face">Back to characters <kbd aria-hidden="true">Esc</kbd></span></a>
+      </div>
+      <div class="card" id="card">
+        <p class="new" id="new"></p>
+        <p class="sentence" id="sentence" lang="zh"></p>
+        <p class="faded" id="faded" hidden>Pinyin you know well is hidden. Tap a word to show it, tap again to look it up.</p>
+        <p class="en" id="en" hidden></p>
+        <div role="status"><p class="lookup" id="lookup" hidden></p></div>
+        <div class="actions">
+          <div class="actions__row">
+            <button class="btn btn--primary" type="button" id="next" aria-keyshortcuts="Enter"><span class="btn__face"><span id="next-label">Show the English</span> <kbd aria-hidden="true">Enter</kbd></span></button>
+          </div>
+        </div>
+      </div>
+      <p class="source" id="source"></p>
+    </section>
+    <section class="done" id="done" hidden>
+      <h2 id="done-title"></h2>
+      <p id="done-note"></p>
+      <a class="btn btn--primary" href="/chars.html" id="done-back"><span class="btn__face">Back to characters <kbd aria-hidden="true">Enter</kbd></span></a>
+    </section>
+  </main>
+</div>
+</body>
+</html>

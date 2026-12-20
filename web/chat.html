@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml"><link rel="icon" href="/icons/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"><link rel="manifest" href="/manifest.webmanifest" crossorigin="use-credentials"><meta name="theme-color" content="#FF7A00"><meta name="apple-mobile-web-app-title" content="Cuaderno">
+<title>Chat</title>
+<link rel="stylesheet" href="/fonts.css"><link rel="stylesheet" href="/tokens.css"><link rel="stylesheet" href="/base.css"><link rel="stylesheet" href="/chat.css">
+<script type="module" src="/auth.js"></script>
+<script type="module" src="/chat.js"></script>
+</head>
+<body>
+<div class="page">
+  <header class="top"><h1 class="brand">Chat</h1><nav aria-label="Sections"><a href="/">Today</a><a href="/lessons.html">Lessons</a><a href="/university.html">University</a><a href="/stories.html">Stories</a><a href="/exams.html">Exams</a><a href="/chars.html">Characters</a><a href="/chat.html" aria-current="page">Chat</a><a href="/words.html">Words</a></nav></header>
+  <main>
+    <p id="setup-note" role="alert" hidden></p>
+    <form id="setup" class="setup" autocomplete="off" hidden></form>
+    <section id="talk" class="talk" aria-label="Talk" hidden>
+      <div class="talk__bar">
+        <p class="timer" id="timer" role="timer" aria-label="Time left">10:00</p>
+        <progress id="bar" max="600" value="600" aria-hidden="true"></progress>
+        <p class="talk__who" id="who"></p>
+        <button class="btn btn--small" type="button" id="end"><span class="btn__face">End now</span></button>
+      </div>
+      <div class="log" id="log" role="log" aria-label="Conversation"></div>
+      <p class="over" id="over" role="status" hidden><strong>Talk over</strong><span id="over-note"></span></p>
+      <p class="quiet" id="recap-ready" role="status"></p>
+      <p class="quiet" id="word-said" role="status" lang="en"></p>
+      <section class="recap" id="recap" aria-labelledby="recap-title" hidden>
+        <h2 id="recap-title" tabindex="-1">Talk over</h2>
+        <h3>What went well</h3>
+        <p id="well"></p>
+        <h3>Mistakes</h3>
+        <p id="no-mistakes" hidden>No corrections found this time.</p>
+        <ol class="mistakes" id="mistakes"></ol>
+        <div id="rec-words" hidden>
+          <h3>Words to keep</h3>
+          <ul class="recwords" id="recwords"></ul>
+          <p class="can">Or tap any word in the talk above.</p>
+        </div>
+      </section>
+      <div class="strip" id="strip" role="alert" hidden><span id="strip-text"></span><button class="flag" type="button" id="retry" hidden>Retry</button></div>
+      <form class="composer" id="composer">
+        <textarea id="input" rows="2" maxlength="600" aria-label="Your message" autocomplete="off"></textarea>
+        <button class="btn btn--primary" id="send" type="submit"><span class="btn__face">Send</span></button>
+      </form>
+      <div class="again" id="again" hidden><button class="btn btn--primary" type="button" id="again-btn"><span class="btn__face">Start another</span></button></div>
+    </section>
+  </main>
+</div>
+</body>
+</html>

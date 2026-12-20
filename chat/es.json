@@ -1,0 +1,30 @@
+{
+  "registers": { "casual": "tú", "polite": "usted" },
+  "ruby": false,
+  "partners": [
+    {
+      "id": "lucia",
+      "name": "Lucía",
+      "job": "a café owner",
+      "region": "Madrid",
+      "style": "Warm, chatty and a little teasing.",
+      "fits": ["meetup", "shop"]
+    },
+    {
+      "id": "diego",
+      "name": "Diego",
+      "job": "a software tester",
+      "region": "Mexico City",
+      "style": "Relaxed and curious, and jokes about bugs.",
+      "fits": ["study"]
+    },
+    {
+      "id": "marta",
+      "name": "Marta",
+      "job": "a project lead",
+      "region": "Madrid",
+      "style": "Friendly but brisk, and likes clear answers.",
+      "fits": ["work"]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+ "id": "auditiva-4-01",
+ "part": "auditiva-4",
+ "title": "Mensajes y avisos",
+ "texts": [
+  {
+   "lines": [
+    {
+     "es": "Hola, Andrea, soy Carlos. Te llamo porque mañana no podemos vernos en la cafetería de siempre, porque está cerrada por vacaciones. ¿Quedamos en el bar de la plaza, a la misma hora? Hasta mañana."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "es": "Atención, señores pasajeros: el tren con destino a Barcelona, con salida prevista a las diez y cuarto, saldrá con veinte minutos de retraso. Les rogamos disculpen las molestias y les deseamos un buen viaje."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "es": "Buenos días, le llamamos de la clínica dental Sonrisa. Tiene una cita con la doctora Ruiz el jueves a las cinco de la tarde. Por favor, llámenos antes del miércoles para confirmarla. Gracias."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "es": "Estimados clientes: les informamos de que hoy, por ser víspera de festivo, la tienda cierra a las ocho de la tarde, dos horas antes de lo habitual. Gracias por su visita."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "es": "Hola, este es un mensaje de Correos para Lucía Martín. Tenemos un paquete a su nombre. Puede recogerlo en nuestra oficina de la calle Alcalá, de lunes a sábado, con su documento de identidad."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "es": "Atención, por favor: una clienta ha encontrado una cartera marrón en la sección de ropa de hombre. Su dueño puede recogerla en el punto de información de la planta baja."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "es": "Señores clientes: solo hoy, en la sección de frutas y verduras, todas las naranjas tienen un cincuenta por ciento de descuento. ¡Aprovechen esta oferta! Les esperamos en la planta baja."
+    }
+   ]
+  }
+ ],
+ "choices": [
+  "Cambia el lugar de una cita.",
+  "Un tren sale tarde.",
+  "Se puede recoger un envío.",
+  "Un comercio cierra antes de lo normal.",
+  "Alguien ha perdido algo.",
+  "Se cancela una reunión.",
+  "Hay un precio especial hoy.",
+  "Hay que confirmar una cita.",
+  "Se busca a un niño.",
+  "Un avión sale por otra puerta."
+ ],
+ "questions": [
+  {
+   "answer": 0,
+   "line": 0
+  },
+  {
+   "answer": 1,
+   "line": 0
+  },
+  {
+   "answer": 7,
+   "line": 0
+  },
+  {
+   "answer": 3,
+   "line": 0
+  },
+  {
+   "answer": 2,
+   "line": 0
+  },
+  {
+   "answer": 4,
+   "line": 0
+  },
+  {
+   "answer": 6,
+   "line": 0
+  }
+ ]
+}

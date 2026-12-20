@@ -1,0 +1,84 @@
+/* Words tab (ticket 92). Tokens only; flat tiles with ink rules. */
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.lang { margin: 0 0 var(--space-6); padding: var(--space-5); border: var(--line-tile) solid var(--ink); border-radius: var(--radius-tile); background: var(--tile-azulejo); }
+.lang__h { margin: 0 0 var(--space-2); font: 800 var(--text-4)/1.1 var(--font-read); }
+.lang__n { margin: 0 0 var(--space-4); }
+.fold { margin: var(--space-4) 0 0; }
+.fold > summary { padding: var(--space-3) 0; cursor: pointer; font-weight: 600; }
+.wl { margin: 0; padding: 0; list-style: none; }
+.wl__row { display: grid; grid-template-columns: minmax(6em, 1fr) 2fr auto; gap: var(--space-2) var(--space-4); align-items: baseline; padding: var(--space-3) 0; border-top: var(--line-tile) solid var(--ink); }
+.wl__w { font-weight: 600; }
+.wl__r, .wl__s, .wl__en { color: var(--ink-muted); font: 400 var(--text-1)/var(--leading-ui) var(--font-ui); }
+.wl__s { grid-column: 1 / -1; }
+.pill { padding: 2px var(--space-3); border: var(--line-tile) solid var(--ink); border-radius: 999px; background: var(--paper); font-size: var(--text-1); font-weight: 600; }
+@media (max-width: 719px) {
+  .wl__row { grid-template-columns: 1fr auto; }
+  .wl__row > .pill, .wl__row > .btn { grid-column: 2; grid-row: 1; }
+  .wl__m { grid-column: 1 / -1; }
+}
+
+.bar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); margin-bottom: var(--space-5); }
+.bar__n { margin: 0 auto 0 0; color: var(--ink-muted); }
+#mute[aria-pressed="true"] .btn__face { box-shadow: inset 0 0 0 var(--line-control) var(--ink); }   /* a ring, not a colour */
+.deck { display: grid; grid-template-columns: minmax(0, 1fr); perspective: 1200px; max-width: var(--measure); }
+.card { display: grid; grid-template-columns: minmax(0, 1fr); position: relative; }
+.face {
+  grid-area: 1 / 1; padding: var(--space-5); border: var(--line-tile) solid var(--ink); border-radius: var(--radius-tile);
+  background: var(--paper); min-height: 14em; display: flex; flex-direction: column; gap: var(--space-4); align-items: flex-start; overflow-wrap: anywhere;
+}
+.face--back { background: var(--tile-olive); }
+.face[inert] { position: absolute; inset: 0; min-height: 0; overflow: hidden; }   /* only the face you see sizes the card */
+.w-big { margin: 0; font: 800 var(--text-5)/1.1 var(--font-read); }
+.w-read { margin: 0; color: var(--ink-muted); font: 400 var(--text-3)/1.2 var(--font-read); }
+.gloss { margin: 0; font: 600 var(--text-4)/1.2 var(--font-ui); }
+.meaning { margin: 0; font-size: var(--text-3); }
+.sent { margin: 0; font: 400 var(--text-3)/var(--leading-read) var(--font-read); }
+.sent rt { font-size: .5em; }
+.sent:is(:lang(ja), :lang(zh)) { font-size: var(--text-4); line-height: 2.2; ruby-align: center; }   /* as in a review */
+.sent:is(:lang(ja), :lang(zh)) rt { font-size: var(--text-1); }   /* a tone mark has to read */
+.sent:lang(zh) > :is(ruby, mark) + :is(ruby, mark) { margin-inline-start: .25em; }   /* syllable by syllable: the pinyin would run together */
+/* Known words, as on the review page: the reading keeps its space and shows on a tap. */
+ruby[data-known] { cursor: pointer; text-decoration: underline dotted 1px; text-underline-offset: 4px; }
+ruby[role="button"] { padding-inline: 3px; margin-inline: -3px; border-radius: 4px; }
+ruby[role="button"]:focus-visible { outline-offset: 1px; }
+ruby[data-known] rt { visibility: hidden; }
+.trans { margin: 0; color: var(--ink-muted); }
+.src { margin: 0; color: var(--ink-muted); font-size: var(--text-1); }
+.src a { color: inherit; text-underline-offset: .15em; }
+.speak { display: flex; flex-wrap: wrap; gap: var(--space-3); }
+@media (prefers-reduced-motion: no-preference) {
+  .card { transform-style: preserve-3d; transition: transform var(--dur-card) var(--ease); }
+  .card.is-flipped { transform: rotateY(180deg); }
+  .face { backface-visibility: hidden; }
+  .face--back { transform: rotateY(180deg); }
+}
+@media (prefers-reduced-motion: reduce) { .face[inert] { display: none; } }
+.rates { max-width: var(--measure); margin-top: var(--space-5); }
+.rates:focus { outline: none; }   /* focus lands here from the flip, for the keys and the group's name */
+.rates__hint { margin: 0 0 var(--space-3); color: var(--ink-muted); font-size: var(--text-1); }
+.rates__row { display: flex; flex-wrap: wrap; gap: var(--space-3); }
+.rate__next { color: var(--ink-muted); font-weight: 400; font-size: var(--text-1); }
+.problem { max-width: var(--measure); font-weight: 600; }
+.toast {   /* fixed: on a phone the end of the page can be below the fold, and Undo has 10 seconds */
+  position: fixed; left: var(--space-5); right: var(--space-5); bottom: var(--space-4); z-index: 1; max-width: var(--measure);
+  display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); padding: var(--space-3) var(--space-4);
+  border: var(--line-tile) solid var(--ink); border-radius: var(--radius-tile); background: var(--paper);
+}
+.toast[hidden] { display: none; }
+
+/* Add your own word (20261206): one tile above the lists, folded until opened. */
+.add { margin: 0 0 var(--space-6); padding: var(--space-4) var(--space-5); border: var(--line-tile) solid var(--ink); border-radius: var(--radius-tile); background: var(--paper); }
+.add[hidden] { display: none; }
+.add summary { cursor: pointer; }
+.add__h { display: inline; margin: 0; font: 800 var(--text-3)/1.2 var(--font-read); }
+.add__form { max-width: var(--measure); margin-top: var(--space-4); }
+.add__intro { margin: 0 0 var(--space-4); color: var(--ink-muted); }
+.add__langs { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: 0 0 var(--space-5); padding: 0; border: 0; }
+.add__langs legend { margin-bottom: var(--space-2); padding: 0; font-weight: 600; }
+.add__langs label { display: inline-flex; align-items: center; gap: var(--space-2); min-height: 44px; padding: 0 var(--space-3); border: var(--line-control) solid var(--ink); border-radius: var(--radius-key); cursor: pointer; }
+.add__langs label:has(input:checked) { background: var(--tile-olive); font-weight: 600; }
+.add__langs input { margin: 0; accent-color: var(--ink); }
+.add__langs label:has(input:focus-visible) { outline: var(--focus-width) solid var(--ink); outline-offset: 2px; }
+.add__fill { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); margin: calc(-1 * var(--space-2)) 0 var(--space-5); }
+.add .field input { font-size: max(16px, 1em); }   /* under 16px, iOS Safari zooms into the field */
+.note { margin: 0; color: var(--ink-muted); font-style: italic; }

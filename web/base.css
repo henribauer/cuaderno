@@ -1,0 +1,90 @@
+/* Shared by every page (grammar now; review in 07, progress in 08). */
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font: var(--text-2)/var(--leading-ui) var(--font-ui);
+}
+[hidden] { display: none !important; }
+[lang="es"] { font-family: var(--font-read); }
+[lang="ja"] { font-family: var(--font-read); }
+[lang="zh"] { font-family: var(--font-read); }
+[lang="zh-Latn"] { font-family: var(--font-read); }   /* pinyin: Literata has every toned letter, Atkinson lacks ǎ ǐ ǒ ǔ ǖ ǘ ǚ ǜ (ticket G) */
+:is(i, em):is(:lang(ja), :lang(zh)) { font-style: normal; }
+.page { max-width: var(--page); margin: 0 auto; padding: var(--space-6) var(--space-5) var(--space-9); }
+
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: var(--space-4); margin-bottom: var(--space-8); }   /* wraps: four tabs and a title outgrow a phone (ticket E) */
+.brand { margin: 0; font: 800 var(--text-4)/1 var(--font-read); }
+.date { margin: 0; color: var(--ink-muted); font-size: var(--text-1); }
+
+@media (max-width: 719px) { .top { margin-bottom: var(--space-6); } }
+
+mark { background: var(--tile-azulejo); color: inherit; padding: 0 .12em; border-radius: 2px; }
+:focus-visible { outline: var(--focus-width) solid var(--ink); outline-offset: var(--focus-offset); }
+
+/* Buttons and keycaps, shared by review (07) and home (08). Press: the face slides onto a fixed ink plate; transform only. */
+.btn {
+  position: relative; isolation: isolate; display: inline-block;
+  margin: 0 var(--offset) var(--offset) 0; padding: 0; border: 0; background: none;
+  font: inherit; color: inherit; text-decoration: none; cursor: pointer; border-radius: var(--radius-control);
+}
+.btn::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit;
+  background: var(--ink); transform: translate(var(--offset), var(--offset));
+}
+.btn__face {
+  display: flex; align-items: center; gap: var(--space-3); min-height: 44px;
+  padding: var(--space-3) var(--space-5); font-weight: 600;
+  border: var(--line-control) solid var(--ink); border-radius: inherit; background: var(--paper);
+  transition: transform var(--dur-press-up) var(--ease);
+}
+.btn--primary .btn__face { background: var(--accent); }
+.btn--small .btn__face { padding: var(--space-2) var(--space-4); font-size: var(--text-1); }
+.btn:active .btn__face, .btn.is-pressed .btn__face {
+  transform: translate(var(--offset), var(--offset)); transition-duration: var(--dur-press-down);
+}
+.btn:disabled { cursor: default; }
+kbd {
+  font: 400 var(--text-1)/1 var(--font-mono); padding: 3px 6px;
+  border: var(--line-key) solid var(--ink); border-radius: var(--radius-key);
+}
+/* Touch screens have no keyboard: drop the key hints. */
+@media (hover: none) and (pointer: coarse) { kbd { display: none; } }
+
+/* The one nav on every page (ticket 30). */
+nav[aria-label="Sections"] { display: flex; flex-wrap: wrap; column-gap: var(--space-5); }
+nav[aria-label="Sections"] a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; color: var(--ink); text-decoration: underline; text-underline-offset: .15em; }
+nav[aria-label="Sections"] a:hover, nav[aria-label="Sections"] a[aria-current] { text-decoration-thickness: 3px; }
+nav[aria-label="Sections"] a[aria-current] { font-weight: 700; }   /* a second cue, so current and hovered differ */
+
+/* A quiet text button (Review's Flag, Chat's Show English and Retry). */
+.flag {
+  margin-top: var(--space-3); min-height: 44px; padding: 0; border: 0; background: none; cursor: pointer;
+  font: inherit; font-size: var(--text-1); color: var(--ink-muted);
+  text-decoration: underline; text-underline-offset: .15em;
+}
+.flag:hover { color: var(--ink); text-decoration-thickness: 2px; }
+.flag:disabled { cursor: default; }
+
+/* 20261208 (Henri, design review): on a phone, a tab bar at the bottom (web/auth.js) instead of the header's links, so
+   Today's Start sits above the fold. Four places and More; More opens the rest above the bar. */
+.tabbar { display: none; }
+@media (max-width: 719px) {
+  .has-tabbar header.top nav[aria-label="Sections"] { display: none; }
+  .has-tabbar .top { margin-bottom: var(--space-4); }
+  .has-tabbar body { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
+  .tabbar {
+    position: fixed; inset: auto 0 0 0; z-index: 10; display: grid; grid-template-columns: repeat(5, 1fr);
+    padding-bottom: env(safe-area-inset-bottom); background: var(--paper); border-top: var(--line-tile) solid var(--ink);
+  }
+  .tabbar > a, .tabbar > button {
+    display: flex; align-items: center; justify-content: center; min-height: 56px; padding: 0 var(--space-1);
+    font: 600 var(--text-1)/1 var(--font-ui); color: var(--ink); text-decoration: none; background: none; border: 0; cursor: pointer;
+  }
+  .tabbar > [aria-current] { font-weight: 800; text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: .3em; }
+  .tabbar__more {
+    position: absolute; right: var(--space-3); bottom: calc(100% + var(--space-2)); display: flex; flex-direction: column; min-width: 12rem;
+    padding: var(--space-2) 0; background: var(--paper); border: var(--line-tile) solid var(--ink); border-radius: var(--radius-tile);
+  }
+  .tabbar__more a { display: flex; align-items: center; min-height: 48px; padding: 0 var(--space-5); color: var(--ink); }
+  .tabbar__more a[aria-current] { font-weight: 700; }
+}

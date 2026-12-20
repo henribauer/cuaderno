@@ -1,0 +1,111 @@
+{
+ "id": "auditiva-2-01",
+ "part": "auditiva-2",
+ "title": "En la radio",
+ "texts": [
+  {
+   "lines": [
+    {
+     "es": "Buenos días. Son las ocho de la mañana y estas son las noticias. Hoy en Madrid el cielo va a estar nublado por la mañana, pero por la tarde va a salir el sol. Las temperaturas suben: máxima de veinticuatro grados. Mañana, en cambio, se esperan lluvias en todo el centro del país."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "es": "¿Quiere aprender a tocar la guitarra? En la Escuela de Música Armonía tenemos clases para adultos y para niños, en grupos pequeños o individuales. Este mes, la primera clase es gratis. Además, si se inscribe con un amigo, los dos tienen un veinte por ciento de descuento. ¡Llámenos!"
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "es": "Y ahora, los deportes. Ayer el equipo de baloncesto de Valencia perdió su partido contra Barcelona por solo dos puntos. El entrenador dijo después del partido que está contento con el juego de sus jugadores. El próximo partido es el domingo en casa, y las entradas ya están a la venta."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "es": "Atención, oyentes: este fin de semana se celebra en el parque del Retiro la Feria del Libro. Hay más de trescientas casetas con libros de todo tipo, y muchos escritores firman allí sus libros. La feria abre de once de la mañana a nueve de la noche, y la entrada es libre."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "es": "Les recordamos que esta noche cambia la hora. A las tres de la madrugada, los relojes vuelven a las dos, así que esta noche podemos dormir una hora más. No olviden cambiar la hora de los relojes que no cambian solos, como el del coche o el del horno."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "es": "Y terminamos con una noticia curiosa. Una mujer de ochenta y dos años terminó ayer sus estudios de Historia en la Universidad de Sevilla. Empezó la carrera a los setenta y siete años, después de jubilarse. Dice que ahora quiere estudiar Arte y aprender inglés."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "¿Qué tiempo va a hacer esta tarde en Madrid?",
+   "options": [
+    "Va a llover.",
+    "Va a hacer sol.",
+    "Va a estar nublado."
+   ],
+   "answer": 1,
+   "line": 0
+  },
+  {
+   "q": "¿Qué ofrece la escuela este mes?",
+   "options": [
+    "Una clase sin pagar.",
+    "Clases solo para niños.",
+    "Guitarras más baratas."
+   ],
+   "answer": 0,
+   "line": 0
+  },
+  {
+   "q": "¿Qué pasó ayer?",
+   "options": [
+    "Valencia ganó el partido.",
+    "Valencia perdió por muy poco.",
+    "El entrenador se enfadó con los jugadores."
+   ],
+   "answer": 1,
+   "line": 0
+  },
+  {
+   "q": "En la Feria del Libro…",
+   "options": [
+    "hay que comprar una entrada.",
+    "se puede conocer a escritores.",
+    "solo abren por la tarde."
+   ],
+   "answer": 1,
+   "line": 0
+  },
+  {
+   "q": "¿Qué pasa esta noche?",
+   "options": [
+    "Dormimos una hora menos.",
+    "Hay que cambiar algunos relojes.",
+    "Todos los relojes cambian solos."
+   ],
+   "answer": 1,
+   "line": 0
+  },
+  {
+   "q": "La mujer de la noticia…",
+   "options": [
+    "empezó a estudiar después de jubilarse.",
+    "ahora es profesora de Historia.",
+    "ya estudió Arte antes."
+   ],
+   "answer": 0,
+   "line": 0
+  }
+ ]
+}

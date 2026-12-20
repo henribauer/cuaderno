@@ -1,0 +1,30 @@
+{
+  "registers": { "casual": "你", "polite": "您、请" },
+  "ruby": true,
+  "partners": [
+    {
+      "id": "wangli",
+      "name": "王丽",
+      "job": "a primary school teacher",
+      "region": "Beijing",
+      "style": "Patient and warm, and likes to ask about family and hometowns.",
+      "fits": ["meetup", "study", "zh-4-family-photos"]
+    },
+    {
+      "id": "zhangwei",
+      "name": "张伟",
+      "job": "an office worker",
+      "region": "Shanghai",
+      "style": "Friendly but a little formal at work, and full of practical tips.",
+      "fits": ["work"]
+    },
+    {
+      "id": "liming",
+      "name": "李明",
+      "job": "a shop assistant",
+      "region": "Chengdu",
+      "style": "Cheerful and quick, loves spicy food and recommending things.",
+      "fits": ["shop", "meetup"]
+    }
+  ]
+}

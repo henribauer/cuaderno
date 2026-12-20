@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml"><link rel="icon" href="/icons/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"><link rel="manifest" href="/manifest.webmanifest" crossorigin="use-credentials"><meta name="theme-color" content="#FF7A00"><meta name="apple-mobile-web-app-title" content="Cuaderno">
+<title>Words</title>
+<link rel="stylesheet" href="/fonts.css"><link rel="stylesheet" href="/tokens.css"><link rel="stylesheet" href="/base.css"><link rel="stylesheet" href="/account.css"><link rel="stylesheet" href="/words.css">
+<script type="module" src="/auth.js"></script>
+<script type="module" src="/words.js"></script>
+</head>
+<body>
+<div class="page">
+  <header class="top"><h1 class="brand">Words</h1><nav aria-label="Sections"><a href="/">Today</a><a href="/lessons.html">Lessons</a><a href="/university.html">University</a><a href="/stories.html">Stories</a><a href="/exams.html">Exams</a><a href="/chars.html">Characters</a><a href="/chat.html">Chat</a><a href="/words.html" aria-current="page">Words</a></nav></header>
+  <main>
+    <section id="add" class="add" aria-labelledby="add-h">
+      <details id="add-fold">
+        <summary><h2 id="add-h" class="add__h">Add a word</h2></summary>
+        <form id="add-form" class="add__form" novalidate>
+          <p class="add__intro">A word you picked up yourself. It joins your review deck and comes back on the spaced-repetition schedule, both ways round.</p>
+          <fieldset class="add__langs"><legend>Language</legend>
+            <label><input type="radio" name="lang" value="es" checked> <span lang="es">Español</span></label>
+            <label><input type="radio" name="lang" value="zh"> <span lang="zh">中文</span></label>
+            <label><input type="radio" name="lang" value="ja"> <span lang="ja">日本語</span></label>
+          </fieldset>
+          <div class="field"><label for="add-word">Word</label><input id="add-word" name="word" lang="es" maxlength="40" autocomplete="off" autocapitalize="off" spellcheck="false" required></div>
+          <div class="field" id="add-reading-field" hidden><label for="add-reading" id="add-reading-label">Reading</label><input id="add-reading" name="reading" maxlength="60" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
+          <div class="add__fill"><button class="btn btn--small" type="button" id="add-fill"><span class="btn__face">Fill in</span></button><span class="muted" id="add-fill-hint"></span></div>
+          <div class="field"><label for="add-meaning">Meaning in English</label><input id="add-meaning" name="meaning" lang="en" maxlength="120" autocomplete="off" required></div>
+          <div class="field"><label for="add-sentence">Example sentence <span class="muted">(optional)</span></label><input id="add-sentence" name="sentence" lang="es" maxlength="200" autocomplete="off"></div>
+          <div class="field"><label for="add-en">Its English <span class="muted">(optional)</span></label><input id="add-en" name="en" lang="en" maxlength="200" autocomplete="off"></div>
+          <div class="field"><label for="add-note">Note <span class="muted">(optional, e.g. where you heard it)</span></label><input id="add-note" name="note" lang="en" maxlength="200" autocomplete="off"></div>
+          <div class="actions"><button class="btn btn--primary" type="submit" id="add-save"><span class="btn__face">Add to my words</span></button></div>
+          <p class="status" id="add-status" role="status" aria-live="polite"></p>
+        </form>
+      </details>
+    </section>
+    <div id="list"></div>
+    <section id="session" aria-label="Word review" hidden>
+      <div class="bar">
+        <p id="progress" class="bar__n"></p>
+        <button class="btn btn--small" type="button" id="mute" aria-pressed="false" aria-keyshortcuts="M"><span class="btn__face">Mute <kbd aria-hidden="true">M</kbd></span></button>
+        <a class="btn btn--small" href="/words.html" aria-keyshortcuts="Escape"><span class="btn__face">Back <kbd aria-hidden="true">Esc</kbd></span></a>
+      </div>
+      <div class="deck" id="deck"></div>
+      <div class="rates" id="rates" role="group" tabindex="-1" aria-label="How well did you know it?" hidden>
+        <p class="rates__hint">Forgot it? Press Again.</p>
+        <div class="rates__row" id="rates-row"></div>
+      </div>
+      <p class="problem" id="problem" hidden></p>
+      <p class="know"><button class="flag" type="button" id="known">I know this already</button></p>
+    </section>
+    <section id="done" hidden>
+      <h2 id="done-title"></h2>
+      <p id="done-note"></p>
+      <a class="btn btn--primary" href="/words.html" id="done-back"><span class="btn__face">Back to the list <kbd aria-hidden="true">Enter</kbd></span></a>
+    </section>
+    <div id="live" role="status" aria-live="polite" class="sr"></div>
+    <div id="toast" role="status" class="toast" hidden></div>
+  </main>
+</div>
+</body>
+</html>

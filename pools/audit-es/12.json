@@ -1,0 +1,404 @@
+{
+ "tatoeba:2495": {
+  "verdict": "twin",
+  "why": "'was' fits both estaba and estuve; no cue picks one tense."
+ },
+ "tatoeba:2522": {
+  "verdict": "keep"
+ },
+ "tatoeba:453620": {
+  "verdict": "keep"
+ },
+ "tatoeba:483749": {
+  "verdict": "keep"
+ },
+ "tatoeba:567894": {
+  "verdict": "keep"
+ },
+ "tatoeba:595887": {
+  "verdict": "keep"
+ },
+ "tatoeba:634811": {
+  "verdict": "keep"
+ },
+ "tatoeba:700465": {
+  "verdict": "twin",
+  "why": "'was in a bad temper' fits estaba and estuvo equally."
+ },
+ "tatoeba:731644": {
+  "verdict": "keep"
+ },
+ "tatoeba:821439": {
+  "verdict": "keep"
+ },
+ "tatoeba:837444": {
+  "verdict": "keep"
+ },
+ "tatoeba:872316": {
+  "verdict": "keep"
+ },
+ "tatoeba:878759": {
+  "verdict": "twin",
+  "why": "'He used' fits usaba and usó; no cue for the tense."
+ },
+ "tatoeba:979191": {
+  "verdict": "twin",
+  "why": "'always dreamed' fits soñaba as well as soñé."
+ },
+ "tatoeba:990738": {
+  "verdict": "twin",
+  "why": "'appeared young' fits parecía and pareció."
+ },
+ "tatoeba:1075436": {
+  "verdict": "keep"
+ },
+ "tatoeba:1111538": {
+  "verdict": "twin",
+  "why": "'went about' fits andaba and anduvo."
+ },
+ "tatoeba:1160454": {
+  "verdict": "keep"
+ },
+ "tatoeba:1190948": {
+  "verdict": "twin",
+  "why": "'It was the only way' fits era and fue."
+ },
+ "tatoeba:1208802": {
+  "verdict": "keep"
+ },
+ "tatoeba:1253739": {
+  "verdict": "english",
+  "why": "Spanish says it was worrying me a bit; English says it almost scared me."
+ },
+ "tatoeba:1264601": {
+  "verdict": "keep"
+ },
+ "tatoeba:1296736": {
+  "verdict": "keep"
+ },
+ "tatoeba:1334713": {
+  "verdict": "keep"
+ },
+ "tatoeba:1354813": {
+  "verdict": "twin",
+  "why": "'lived in poverty in 2010' fits vivían and vivieron."
+ },
+ "tatoeba:1385629": {
+  "verdict": "keep"
+ },
+ "tatoeba:1401092": {
+  "verdict": "twin",
+  "why": "'was standing' fits estaba and estuvo."
+ },
+ "tatoeba:1422761": {
+  "verdict": "keep"
+ },
+ "tatoeba:1442179": {
+  "verdict": "keep"
+ },
+ "tatoeba:1461759": {
+  "verdict": "twin",
+  "why": "'worked for a rich man' fits trabajó and trabajaba."
+ },
+ "tatoeba:1511672": {
+  "verdict": "keep"
+ },
+ "tatoeba:1526230": {
+  "verdict": "twin",
+  "why": "'It was hilarious' fits fue and era."
+ },
+ "tatoeba:1595395": {
+  "verdict": "keep"
+ },
+ "tatoeba:1598096": {
+  "verdict": "twin",
+  "why": "'I was anxious' fits estaba and estuve; estaba also fits él."
+ },
+ "tatoeba:1651394": {
+  "verdict": "keep"
+ },
+ "tatoeba:1654967": {
+  "verdict": "keep"
+ },
+ "tatoeba:1710658": {
+  "verdict": "twin",
+  "why": "'what her motive was' fits fue and era."
+ },
+ "tatoeba:1713898": {
+  "verdict": "keep"
+ },
+ "tatoeba:1784696": {
+  "verdict": "keep"
+ },
+ "tatoeba:1794980": {
+  "verdict": "keep"
+ },
+ "tatoeba:1888743": {
+  "verdict": "keep"
+ },
+ "tatoeba:1905979": {
+  "verdict": "keep"
+ },
+ "tatoeba:2026788": {
+  "verdict": "twin",
+  "why": "'taught for thirty years' fits both enseñó and enseñaba."
+ },
+ "tatoeba:2045224": {
+  "verdict": "keep"
+ },
+ "tatoeba:2107144": {
+  "verdict": "keep"
+ },
+ "tatoeba:2122866": {
+  "verdict": "keep"
+ },
+ "tatoeba:2246851": {
+  "verdict": "keep"
+ },
+ "tatoeba:2268486": {
+  "verdict": "keep"
+ },
+ "tatoeba:2337760": {
+  "verdict": "keep"
+ },
+ "tatoeba:2465735": {
+  "verdict": "keep"
+ },
+ "tatoeba:2590689": {
+  "verdict": "keep"
+ },
+ "tatoeba:2721750": {
+  "verdict": "keep"
+ },
+ "tatoeba:2831653": {
+  "verdict": "keep"
+ },
+ "tatoeba:2900079": {
+  "verdict": "keep"
+ },
+ "tatoeba:3028980": {
+  "verdict": "keep"
+ },
+ "tatoeba:3163199": {
+  "verdict": "keep"
+ },
+ "tatoeba:3380416": {
+  "verdict": "keep"
+ },
+ "tatoeba:3586242": {
+  "verdict": "keep"
+ },
+ "tatoeba:3756258": {
+  "verdict": "keep"
+ },
+ "tatoeba:3809714": {
+  "verdict": "keep"
+ },
+ "tatoeba:4303610": {
+  "verdict": "keep"
+ },
+ "tatoeba:4377563": {
+  "verdict": "keep"
+ },
+ "tatoeba:4513135": {
+  "verdict": "keep"
+ },
+ "tatoeba:4554452": {
+  "verdict": "keep"
+ },
+ "tatoeba:4786486": {
+  "verdict": "keep"
+ },
+ "tatoeba:5057239": {
+  "verdict": "twin",
+  "why": "'Tom worked there' fits both trabajaba and trabajó."
+ },
+ "tatoeba:5070097": {
+  "verdict": "keep"
+ },
+ "tatoeba:5442708": {
+  "verdict": "keep"
+ },
+ "tatoeba:5459293": {
+  "verdict": "keep"
+ },
+ "tatoeba:5797198": {
+  "verdict": "keep"
+ },
+ "tatoeba:6128102": {
+  "verdict": "keep"
+ },
+ "tatoeba:6389578": {
+  "verdict": "keep"
+ },
+ "tatoeba:6688686": {
+  "verdict": "keep"
+ },
+ "tatoeba:6889106": {
+  "verdict": "keep"
+ },
+ "tatoeba:7366039": {
+  "verdict": "keep"
+ },
+ "tatoeba:7917125": {
+  "verdict": "keep"
+ },
+ "tatoeba:7947343": {
+  "verdict": "twin",
+  "why": "'She spoke in Berber' fits both hablaba and habló."
+ },
+ "tatoeba:8320384": {
+  "verdict": "keep"
+ },
+ "tatoeba:8383194": {
+  "verdict": "keep"
+ },
+ "tatoeba:9287474": {
+  "verdict": "twin",
+  "why": "'She said the same thing' fits both decía and dijo."
+ },
+ "tatoeba:9399098": {
+  "verdict": "twin",
+  "why": "'I understood' fits both comprendí and comprendía."
+ },
+ "tatoeba:9983985": {
+  "verdict": "keep"
+ },
+ "tatoeba:9985300": {
+  "verdict": "twin",
+  "why": "Estuviste fits 'where were you in 2002' just as well as estabas."
+ },
+ "tatoeba:10106117": {
+  "verdict": "keep"
+ },
+ "tatoeba:10122909": {
+  "verdict": "keep"
+ },
+ "tatoeba:10255879": {
+  "verdict": "twin",
+  "why": "'I worked at a restaurant' fits trabajé as well as trabajaba."
+ },
+ "tatoeba:10356549": {
+  "verdict": "keep"
+ },
+ "tatoeba:10717183": {
+  "verdict": "keep"
+ },
+ "tatoeba:10984897": {
+  "verdict": "keep"
+ },
+ "tatoeba:11364891": {
+  "verdict": "keep"
+ },
+ "tatoeba:11885506": {
+  "verdict": "keep"
+ },
+ "tatoeba:12029134": {
+  "verdict": "keep"
+ },
+ "tatoeba:12885707": {
+  "verdict": "keep"
+ },
+ "tatoeba:13268247": {
+  "verdict": "twin",
+  "why": "English 'entertained' fits entretuvo as well as entretenía."
+ },
+ "tatoeba:13659020": {
+  "verdict": "keep"
+ },
+ "tatoeba:13680603": {
+  "verdict": "keep"
+ },
+ "claude:dcf5f6875056": {
+  "verdict": "keep"
+ },
+ "claude:bffb17e48392": {
+  "verdict": "keep"
+ },
+ "claude:42e24533007e": {
+  "verdict": "keep"
+ },
+ "claude:7a8e9f978635": {
+  "verdict": "keep"
+ },
+ "claude:1ec0fb061f3a": {
+  "verdict": "off-usage",
+  "why": "Last beat (llamó/llamaba) is preterite vs imperfect; the accent rule shown doesn't explain it."
+ },
+ "claude:d8ab0ce5f3a9": {
+  "verdict": "off-usage",
+  "why": "Beat 2 (dio/daba): the ser/ir shared-preterite rule shown doesn't explain dar."
+ },
+ "claude:75db987fe8fa": {
+  "verdict": "keep"
+ },
+ "claude:2ce21e55dfe2": {
+  "verdict": "keep"
+ },
+ "claude:16eeeb88bfc5": {
+  "verdict": "keep"
+ },
+ "claude:3c535636b995": {
+  "verdict": "keep"
+ },
+ "claude:c1f76050445c": {
+  "verdict": "keep"
+ },
+ "claude:3ddf25522496": {
+  "verdict": "keep"
+ },
+ "claude:678ff342a1c4": {
+  "verdict": "keep"
+ },
+ "claude:eb2970086a75": {
+  "verdict": "keep"
+ },
+ "claude:38e76aeb88f0": {
+  "verdict": "keep"
+ },
+ "claude:a2778184d8eb": {
+  "verdict": "keep"
+ },
+ "claude:eb3d45557a3c": {
+  "verdict": "keep"
+ },
+ "claude:2172f10f6708": {
+  "verdict": "keep"
+ },
+ "claude:34c869b6763a": {
+  "verdict": "keep"
+ },
+ "claude:9a61b94d388e": {
+  "verdict": "keep"
+ },
+ "claude:5bf9167aaf02": {
+  "verdict": "keep"
+ },
+ "claude:ecafabb9c126": {
+  "verdict": "keep"
+ },
+ "claude:62eeee22f71a": {
+  "verdict": "keep"
+ },
+ "claude:fccfe1d68e76": {
+  "verdict": "keep"
+ },
+ "claude:6eef05eb0f55": {
+  "verdict": "keep"
+ },
+ "claude:2b0b6c61c95e": {
+  "verdict": "keep"
+ },
+ "claude:d284689e3815": {
+  "verdict": "duplicate",
+  "why": "Beat 2 (Marta pidió una paella para todos) repeats the kept story's 'Ayer... pidió una paella' beat."
+ },
+ "claude:2e9235d9f300": {
+  "verdict": "ambiguous",
+  "why": "Beat 3: 'Esa tarde yo buscaba las llaves... pero no aparecieron' is as natural as busqué; no cue decides."
+ },
+ "claude:83b0dd643f30": {
+  "verdict": "duplicate",
+  "why": "Beat 4 (pagué la cuenta con tarjeta, pagué/pagaba) repeats the kept 'Al final pagué el billete con tarjeta' frame."
+ }
+}

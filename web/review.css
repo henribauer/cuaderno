@@ -1,0 +1,110 @@
+/* Review screen (ticket 07). Layout and motions from design/proto.css, D3 tokens only. */
+.review, .done { max-width: 720px; margin: 0 auto; }
+.review__bar { display: flex; justify-content: space-between; align-items: center; gap: var(--space-4); margin-bottom: var(--space-6); }
+.progress { margin: 0; color: var(--ink-muted); font-size: var(--text-1); }
+
+.card {
+  position: relative; isolation: isolate; background: var(--paper);
+  border: var(--line-tile) solid var(--ink); border-radius: var(--radius-tile);
+  padding: var(--space-7) var(--space-7) var(--space-6);
+}
+.card::before { /* stacked paper sheet: an outline, not an ink plate, so it never reads as a button */
+  content: ""; position: absolute; inset: calc(-1 * var(--line-tile)); z-index: -1;
+  border: var(--line-tile) solid var(--ink); border-radius: inherit; background: var(--paper);
+  transform: translate(var(--space-2), var(--space-2));
+}
+.sentence { margin: 0 0 var(--space-3); font: 400 var(--text-5)/var(--leading-read) var(--font-read); }
+/* Japanese readings (ticket 20): rt at half the sentence size; the taller line keeps a reading off the line above.
+   Japanese has no spaces, so the extra gap margin keeps the neighbouring kanji and readings off the answer's focus ring.
+   ruby-align: center keeps a word's kanji together under a wider reading instead of spreading them apart.
+   Mandarin pinyin needs the same room, so zh shares these rules. */
+.sentence:is(:lang(ja), :lang(zh)) { line-height: 2.2; ruby-align: center; }
+.sentence:is(:lang(ja), :lang(zh)) .gap {
+  margin-inline: calc(var(--focus-width) + var(--focus-offset) + var(--space-2));
+  margin-bottom: calc(var(--focus-width) + var(--focus-offset) + var(--space-2));
+}
+.sentence rt { font-size: var(--text-2); }
+.gap {
+  width: 9ch; min-height: 44px; margin: calc(var(--focus-width) + var(--focus-offset)); padding: 0 var(--space-2); font: inherit; color: var(--ink); background: var(--paper);
+  border: var(--line-control) solid var(--ink); border-radius: var(--radius-key);
+}
+.gap[data-verdict="correct"] { background: var(--tile-olive); }
+.gap[data-verdict="accent"] { background: var(--tile-azulejo); }
+.gap[data-verdict="wrong"] { background: var(--tile-almagre); }
+.en { margin: 0 0 var(--space-5); color: var(--ink-muted); }
+
+.keys { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); margin-bottom: var(--space-6); }
+.key {
+  min-width: 44px; min-height: 44px; padding: 0 var(--space-2);
+  font: 400 var(--text-3)/1 var(--font-read); color: var(--ink); background: var(--paper);
+  border: var(--line-key) solid var(--ink); border-radius: var(--radius-key); cursor: pointer;
+  transition: transform var(--dur-press-up) var(--ease);
+}
+.key:active, .key.is-pressed { transform: translateY(2px); transition-duration: var(--dur-press-down); }
+.keys__hint { flex-basis: 100%; margin: var(--space-2) 0 0; color: var(--ink-muted); font-size: var(--text-1); }
+@media (hover: none) and (pointer: coarse) { .keys__hint { display: none; } }
+
+/* The note sits under the buttons it is about; Flag has its own line, so Speak appearing never moves it (ticket 28). */
+.actions__row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-4) var(--space-6); }
+.flag[data-armed] { color: var(--ink); font-weight: 600; }
+
+.spoken { margin: var(--space-3) 0 0; color: var(--ink-muted); font-size: var(--text-1); }
+
+.verdict { margin: 0 0 var(--space-5); padding: var(--space-3) var(--space-4); border-radius: var(--radius-tile); font-size: var(--text-3); }
+.verdict[data-verdict="correct"] { background: var(--tile-olive); }
+.verdict[data-verdict="accent"] { background: var(--tile-azulejo); }
+.verdict[data-verdict="wrong"] { background: var(--tile-almagre); }
+.verdict[data-verdict="none"] { box-shadow: inset 0 0 0 var(--line-control) var(--ink); }
+
+.source { margin: var(--space-6) 0 0; color: var(--ink-muted); font-size: var(--text-1); }
+.source a { color: inherit; text-underline-offset: .15em; }
+
+.done h1 { margin: 0 0 var(--space-4); font: 800 var(--text-6)/var(--leading-display) var(--font-read); }
+.done p { margin: 0 0 var(--space-6); font-size: var(--text-3); }
+
+@keyframes verdict-in { from { opacity: 0; transform: translateY(8px); } }
+@keyframes card-in { from { opacity: 0; transform: translateX(24px); } }
+.verdict.is-in { animation: verdict-in var(--dur-verdict) var(--ease); }
+.card.is-in { animation: card-in var(--dur-card) var(--ease); }
+
+@media (max-width: 719px) {
+  .page { padding: var(--space-5) var(--space-4) var(--space-8); }
+  .card { padding: var(--space-6) var(--space-5) var(--space-5); }
+  .sentence { font-size: var(--text-4); }
+  .sentence rt { font-size: var(--text-1); }
+}
+
+/* Vocab tap (ticket 09). Never --accent: that is the one primary button. */
+.word {
+  font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer;
+  text-underline-offset: .15em; text-decoration-color: var(--ink);
+}
+.word:hover, .word:focus-visible { text-decoration: underline dotted; }
+/* Ring clear of the neighbouring glyph (ticket 25): the default 6px offset reached 9px into the full stop. Japanese and Mandarin have no spaces, so the words get 4px of their own air (more than the 3px ring) instead. */
+.word:focus-visible { outline-offset: 0; }
+@media (pointer: fine) { .sentence:is(:lang(ja), :lang(zh)) .word { margin-inline: 4px; } }
+.word.is-added { text-decoration: underline solid; text-decoration-thickness: 1px; text-decoration-color: var(--ink-muted); }
+.suggest, .lookup { margin: 0 0 var(--space-4); font: 400 var(--text-3)/var(--leading-ui) var(--font-ui); }
+.suggest { font-size: var(--text-1); color: var(--ink-muted); }
+.lookup { font-size: var(--text-3); }
+.lookup__save { display: flex; width: fit-content; margin-top: var(--space-3); }
+.chip {
+  min-height: 44px; margin: calc(var(--focus-width) + var(--focus-offset)); padding: 0 var(--space-3);
+  font: 400 var(--text-1)/1 var(--font-ui); color: var(--ink); background: none;
+  border: var(--line-control) solid var(--ink); border-radius: var(--radius-tile); cursor: pointer;
+}
+[aria-disabled="true"] { cursor: default; opacity: .6; }
+/* Fingers: a taller hit area; the equal negative margin keeps every word where it was. */
+@media (pointer: coarse) { .word { padding: .3em .1em; margin: -.3em -.1em; } .word:focus-visible { outline-offset: calc(-.1em - var(--focus-width)); } }   /* the padding overlaps the neighbours: the ring goes inside the word's own box, by the padding plus its width */
+/* Compact: the label above, the chips in one wrapping row aligned with it (margin = ring reach). */
+@media (max-width: 719px) {
+  #chips { display: flex; flex-wrap: wrap; margin-inline: calc(-1 * (var(--focus-width) + var(--focus-offset))); }
+}
+
+/* Known words (ticket 24): the reading keeps its space, so nothing shifts when it shows. */
+ruby[data-known] { cursor: pointer; text-decoration: underline dotted 1px; text-underline-offset: 4px; }
+ruby[role="button"] { padding-inline: 3px; margin-inline: -3px; border-radius: 4px; }
+ruby[role="button"]:focus-visible { outline-offset: 1px; }
+ruby[data-known] rt { visibility: hidden; }
+.faded { margin: calc(-1 * var(--space-3)) 0 var(--space-5); color: var(--ink-muted); font-size: var(--text-1); }
+@media (pointer: coarse) { ruby[role="button"] { padding: .3em .1em; margin: -.3em -.1em; } }   /* a lone faded reading: a finger-sized target, like .word */

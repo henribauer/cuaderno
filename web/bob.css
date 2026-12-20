@@ -1,0 +1,86 @@
+/* 20261206 (Henri): Bob, the companion (web/bob.js). Today shows him big; every other page but grammar has him small in the
+   header (web/buddy.js). He is the one thing on the site that moves at idle (DESIGN.md, Motion). */
+.bob { flex: none; }
+.bob path, .bob rect, .bob circle, .bob ellipse { stroke: var(--ink); stroke-linejoin: round; stroke-linecap: round; }
+.bob__body { fill: var(--accent); stroke-width: 3; }
+.bob__face, .bob__book, .bob__paw { fill: var(--paper); stroke-width: 2.5; }
+.bob__leaf { fill: var(--tile-olive); stroke-width: 3; }
+.bob__vein { fill: none; stroke-width: 1.6; }
+.bob__line { fill: none; stroke-width: 3; }
+.bob .bob__ink { fill: var(--ink); stroke: none; }
+.bob .bob__mouth { stroke: var(--ink); stroke-width: 1.5; }
+.bob .bob__blush { fill: var(--accent); stroke: none; opacity: .35; }
+.bob__rule { stroke-width: 1.4; }
+/* His items (mastery): tokens only, the same ink outline. */
+.bob__petal { fill: var(--paper); stroke-width: 1.6; }
+.bob .bob__pistil { fill: var(--accent); stroke-width: 1.4; }
+.bob__pencil { fill: var(--tile-azulejo); stroke-width: 2; }
+.bob__tip { fill: var(--paper); stroke-width: 2; }
+.bob__band { fill: none; stroke-width: 6; }
+.bob .bob__band--in { stroke: var(--tile-azulejo); stroke-width: 2.6; }
+.bob__cup { fill: var(--tile-azulejo); stroke-width: 2.6; }
+.bob__specs { fill: none; stroke-width: 2.2; }
+.bob__star { fill: var(--accent); stroke-width: 1.8; }
+.bob text { fill: var(--ink); font-family: var(--font-ui); font-weight: 700; }
+.bob .bob__n { font-family: var(--font-read); font-weight: 800; text-anchor: middle; }
+
+/* Bob's motion: transform and opacity only, slow and small; every loop stops under prefers-reduced-motion. */
+.bob { overflow: visible; }
+.bob__all, .bob__top { transform-box: view-box; }
+.bob__all { transform-origin: 50px 108px; animation: bob-breathe 3.2s var(--ease-soft) infinite; }
+.bob__top { transform-origin: 50px 30px; animation: bob-sway 3.6s var(--ease-soft) infinite; }
+.bob__eyes { transform-box: fill-box; transform-origin: center; animation: bob-blink 4.8s linear infinite; }
+.bob--sleep .bob__all { animation-duration: 4.8s; }
+.bob--sleep .bob__top { animation: none; }
+.bob__z { animation: bob-z 3s var(--ease-soft) infinite; }
+.bob__z--2 { animation-delay: 1.5s; }
+.bob--done .bob__all { animation: bob-hop 700ms var(--ease) 300ms 1 backwards, bob-breathe 3.2s var(--ease-soft) 1s infinite; }
+.bob--done .bob__top { animation-duration: 2.4s; }
+@keyframes bob-breathe { 0%, 100% { transform: scale(1, 1); } 50% { transform: scale(1.02, .975); } }
+@keyframes bob-sway { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
+@keyframes bob-blink { 0%, 94%, 100% { transform: scaleY(1); } 97% { transform: scaleY(.1); } }
+@keyframes bob-z { 0% { transform: translate(0, 4px); opacity: 0; } 30% { opacity: 1; } 100% { transform: translate(4px, -10px); opacity: 0; } }
+@keyframes bob-hop {
+  0% { transform: translateY(0) scale(1, 1); } 20% { transform: translateY(0) scale(1.08, .9); }
+  50% { transform: translateY(-14px) scale(.96, 1.05); } 80% { transform: translateY(0) scale(1.06, .94); } 100% { transform: translateY(0) scale(1, 1); }
+}
+
+/* Reactions in the header (web/buddy.js): a hop for a right answer, a wobble for a wrong one. Played once each. */
+.bob--cheer .bob__all { animation: bob-hop 700ms var(--ease) 1; }
+.bob--oops .bob__all { animation: bob-wobble 600ms var(--ease) 1; }
+@keyframes bob-wobble { 0%, 100% { transform: rotate(0); } 25% { transform: rotate(-8deg); } 50% { transform: rotate(6deg); } 75% { transform: rotate(-3deg); } }
+.buddy-mini { display: inline-flex; vertical-align: middle; margin-right: var(--space-3); border-radius: var(--radius-key); }
+.buddy-mini .bob { width: 40px; height: 45px; }
+
+/* Beside the questions (web/buddy.js): big, and the header's Bob steps aside while a question card is up. */
+body:has(section.review:not([hidden]) .coach, #session:not([hidden]) .coach) .buddy-mini { display: none; }
+.coach .bob { width: 64px; height: 72px; display: block; }
+.review__bar .coach { order: 1; margin-left: auto; }   /* phone: between the count and the Back button */
+.review__bar > .btn { order: 2; }
+.bar .coach { margin-left: auto; }
+section.review, #session { position: relative; }
+@media (min-width: 1080px) {
+  section.review .coach { position: absolute; top: var(--space-8); right: calc(100% + var(--space-6)); }
+  section.review .coach .bob { width: 120px; height: 134px; }
+}
+@media (min-width: 880px) {
+  #session .coach { position: absolute; top: var(--space-8); left: calc(var(--measure) + var(--space-7)); }
+  #session .coach .bob { width: 120px; height: 134px; }
+}
+
+/* Bob's tour (web/tour.js): a dim page, the part he talks about lit up, and Bob with his words in a box at the bottom. */
+.tour-dim { position: fixed; inset: 0; z-index: 20; background: color-mix(in srgb, var(--ink) 45%, transparent); }
+.tour-spot { position: relative; z-index: 21; background: var(--paper); border-radius: var(--radius-tile);
+  box-shadow: 0 0 0 var(--space-3) var(--paper), 0 0 0 calc(var(--space-3) + var(--line-control)) var(--accent); }
+.tour { position: fixed; z-index: 22; left: 50%; bottom: var(--space-5); transform: translateX(-50%); width: min(34rem, calc(100vw - 2 * var(--space-4)));
+  display: flex; gap: var(--space-4); align-items: flex-start; padding: var(--space-5); background: var(--paper);
+  border: var(--line-tile) solid var(--ink); border-radius: var(--radius-tile); box-shadow: var(--offset) var(--offset) 0 var(--ink); }
+.tour--top { top: var(--space-5); bottom: auto; }
+.tour__bob .bob { width: 88px; height: 99px; display: block; }
+.tour__text { flex: 1; min-width: 0; }
+.tour__say { margin: 0 0 var(--space-2); font: 400 var(--text-2)/var(--leading-ui) var(--font-ui); }
+.tour__count { margin: 0 0 var(--space-4); font: 400 var(--text-1)/1 var(--font-mono); color: var(--ink-muted); }
+.tour__row { display: flex; flex-wrap: wrap; gap: var(--space-3); align-items: center; }
+.tour__row .btn--primary { margin-left: auto; }
+@media (max-width: 560px) { .tour__bob .bob { width: 56px; height: 63px; } .tour { padding: var(--space-4); gap: var(--space-3); } }
+@media (prefers-reduced-motion: reduce) { .bob * { animation: none !important; } }

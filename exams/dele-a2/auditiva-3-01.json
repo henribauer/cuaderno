@@ -1,0 +1,103 @@
+{
+ "id": "auditiva-3-01",
+ "part": "auditiva-3",
+ "title": "Después de las vacaciones",
+ "texts": [
+  {
+   "lines": [
+    {
+     "speaker": "Laura",
+     "es": "¡Daniel! ¡Cuánto tiempo! ¿Qué tal las vacaciones?"
+    },
+    {
+     "speaker": "Daniel",
+     "es": "Muy bien, gracias. Estuve dos semanas en Galicia con mi familia. ¿Y tú? ¿Al final fuiste a Italia?"
+    },
+    {
+     "speaker": "Laura",
+     "es": "No, al final no. Mi hermana se casó en julio y gasté mucho dinero en la boda, así que me quedé en casa casi todo el verano."
+    },
+    {
+     "speaker": "Daniel",
+     "es": "Vaya, qué pena. Pero la boda estuvo bonita, ¿no?"
+    },
+    {
+     "speaker": "Laura",
+     "es": "Sí, fue preciosa. Y el resto del verano no estuvo mal: leí mucho, fui a la piscina y empecé un curso de fotografía."
+    },
+    {
+     "speaker": "Daniel",
+     "es": "¿De fotografía? ¡Qué bien! Yo hice muchísimas fotos en Galicia, pero con el móvil, y son bastante malas."
+    },
+    {
+     "speaker": "Laura",
+     "es": "Pues el curso es muy práctico. Salimos a la calle todos los sábados a hacer fotos. Si quieres, te doy el número de la profesora."
+    },
+    {
+     "speaker": "Daniel",
+     "es": "Sí, por favor. Aunque no sé si voy a tener tiempo, porque en septiembre empiezo en un trabajo nuevo."
+    },
+    {
+     "speaker": "Laura",
+     "es": "¿Ah, sí? ¿Dónde?"
+    },
+    {
+     "speaker": "Daniel",
+     "es": "En un hotel del centro, en la recepción. Voy a trabajar por las noches, de once a siete."
+    },
+    {
+     "speaker": "Laura",
+     "es": "¡Uf, de noche! Yo no podría. Necesito dormir mis ocho horas."
+    },
+    {
+     "speaker": "Daniel",
+     "es": "A mí no me importa. Además, pagan mejor que en mi trabajo de ahora y tengo las mañanas libres."
+    },
+    {
+     "speaker": "Laura",
+     "es": "Bueno, pues si tienes las mañanas libres, podemos tomar un café un día."
+    },
+    {
+     "speaker": "Daniel",
+     "es": "Claro, te llamo la semana que viene y quedamos."
+    },
+    {
+     "speaker": "Laura",
+     "es": "¡Perfecto! Y tráeme las fotos de Galicia, aunque sean malas. Quiero verlas."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Pasó las vacaciones fuera de casa.",
+   "answer": 1,
+   "line": 1
+  },
+  {
+   "q": "Fue a una boda este verano.",
+   "answer": 0,
+   "line": 2
+  },
+  {
+   "q": "Estuvo de vacaciones en Italia.",
+   "answer": 2,
+   "line": 2
+  },
+  {
+   "q": "Ha empezado a aprender algo nuevo.",
+   "answer": 0,
+   "line": 4
+  },
+  {
+   "q": "Va a cambiar de trabajo.",
+   "answer": 1,
+   "line": 7
+  },
+  {
+   "q": "Va a ganar más dinero que ahora.",
+   "answer": 1,
+   "line": 11
+  }
+ ]
+}

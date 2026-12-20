@@ -1,0 +1,104 @@
+{
+  "id": "07-mi-barrio",
+  "title": "Mi barrio",
+  "topic": "berlin",
+  "level": "A2",
+  "kind": "story",
+  "minutes": 2,
+  "names": [
+    "Jonas",
+    "Neukölln",
+    "Berlín",
+    "Lucía",
+    "Sevilla"
+  ],
+  "lines": [
+    {
+      "es": "Jonas vive en Neukölln, un barrio del sur de Berlín.",
+      "en": "Jonas lives in Neukölln, a neighbourhood in the south of Berlin."
+    },
+    {
+      "es": "Su piso es pequeño, pero tiene mucha luz.",
+      "en": "His flat is small, but it has a lot of light."
+    },
+    {
+      "es": "Cada mañana compra pan en una tienda pequeña de su calle.",
+      "en": "Every morning he buys bread at a small shop on his street."
+    },
+    {
+      "es": "La dueña es de Turquía y siempre le pregunta por su equipo.",
+      "en": "The owner is from Turkey and always asks him about his team."
+    },
+    {
+      "es": "Cerca de su casa hay un parque grande donde la gente corre, juega o descansa.",
+      "en": "Near his place there's a big park where people run, play or relax."
+    },
+    {
+      "es": "Antes, el barrio era más tranquilo y los pisos costaban menos.",
+      "en": "Before, the neighbourhood was quieter and the flats cost less."
+    },
+    {
+      "es": "Ahora hay muchos cafés nuevos y gente de todo el mundo.",
+      "en": "Now there are lots of new cafés and people from all over the world."
+    },
+    {
+      "es": "A Jonas le gusta su barrio así, pero el alquiler sube cada año.",
+      "en": "Jonas likes his neighbourhood like this, but the rent goes up every year."
+    },
+    {
+      "es": "Los domingos, Jonas sale a correr por el parque con un amigo del equipo.",
+      "en": "On Sundays, Jonas goes running in the park with a friend from the team."
+    },
+    {
+      "es": "Para ir a la universidad coge el metro, que tarda unos 20 minutos.",
+      "en": "To get to university he takes the underground, which takes about twenty minutes."
+    },
+    {
+      "es": "Por la noche, a veces se sienta junto a la ventana y escucha los ruidos de la calle.",
+      "en": "At night he sometimes sits by the window and listens to the noises of the street."
+    },
+    {
+      "es": "Cuando Lucía fue a su casa por primera vez, dijo que el barrio le recordaba a Sevilla.",
+      "en": "When Lucía went to his place for the first time, she said the neighbourhood reminded her of Seville."
+    },
+    {
+      "es": "Jonas se echó a reír, porque en Berlín hace mucho más frío.",
+      "en": "Jonas burst out laughing, because it's much colder in Berlin."
+    }
+  ],
+  "glosses": {
+    "alquiler": "rent"
+  },
+  "questions": [
+    {
+      "q": "¿Dónde compra Jonas el pan?",
+      "options": [
+        "en un café",
+        "en una tienda de su calle",
+        "en la universidad"
+      ],
+      "answer": 1,
+      "line": 2
+    },
+    {
+      "q": "¿Cómo va a la universidad?",
+      "options": [
+        "en metro",
+        "en coche",
+        "andando"
+      ],
+      "answer": 0,
+      "line": 9
+    },
+    {
+      "q": "¿Qué sube cada año?",
+      "options": [
+        "el precio del pan",
+        "el alquiler",
+        "el número de cafés"
+      ],
+      "answer": 1,
+      "line": 7
+    }
+  ]
+}

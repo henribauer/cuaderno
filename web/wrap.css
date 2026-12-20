@@ -1,0 +1,12 @@
+/* 20261208: the end of a session (web/wrap.js). Bob beside the score and the day; the missed answers once more as a quiet list. */
+.wrap { margin: var(--space-5) 0 var(--space-6); }
+.wrap__head { display: flex; align-items: center; gap: var(--space-4); }
+.wrap__bob { flex: none; width: 64px; height: 72px; }
+.wrap__bob .bob { width: 64px; height: 72px; }
+.wrap__text p { margin: 0; }
+.wrap__score { font: 700 var(--text-3)/var(--leading-ui) var(--font-ui); }
+.wrap__day { margin-top: var(--space-1); color: var(--ink-muted); }
+.wrap__h { margin: var(--space-5) 0 var(--space-2); font-size: var(--text-1); font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-muted); }
+.wrap__missed { margin: 0; padding: 0; list-style: none; border-top: var(--line-key) solid var(--ink); }
+.wrap__missed li { padding: var(--space-2) 0; border-bottom: var(--line-key) solid var(--ink); font: 400 var(--text-2)/var(--leading-read) var(--font-read); }
+.wrap__note { font: 400 var(--text-1)/var(--leading-ui) var(--font-ui); color: var(--ink-muted); }

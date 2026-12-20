@@ -1,0 +1,42 @@
+/* Live design tokens (spec D3). Served as /tokens.css; edit here. */
+:root {
+  --paper: #F1EADB;
+  --ink: #000000;
+  --ink-muted: #574E42;
+  --accent: #FF7A00;
+  --tile-olive: #D2D8B0;
+  --tile-azulejo: #C4D5E4;
+  --tile-almagre: #EEC8B6;
+
+  --font-read: "Literata", "Noto Serif CJK SC", "Songti SC", "Hiragino Mincho ProN", serif;
+  --font-ui: "Atkinson Hyperlegible Next", "Atkinson Hyperlegible", "PingFang SC", "Hiragino Sans", "Noto Sans CJK SC", system-ui, sans-serif;
+  --font-mono: "Atkinson Hyperlegible Mono", ui-monospace, monospace;
+
+  --text-1: 14px; --text-2: 18px; --text-3: 21px; --text-4: 24px;
+  --text-5: 36px; --text-6: 48px; --text-7: 72px;
+  --leading-read: 1.55; --leading-ui: 1.4; --leading-display: 1.05;
+
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 24px;
+  --space-6: 32px; --space-7: 48px; --space-8: 64px; --space-9: 96px;
+
+  --radius-tile: 6px; --radius-control: 10px; --radius-key: 5px;
+  --line-tile: 2px; --line-control: 3px; --line-key: 1.5px;
+  --offset: 4px;
+  --focus-width: 3px; --focus-offset: 6px;
+  --page: 1040px; --measure: 34em;
+
+  --ease: cubic-bezier(.2, .8, .2, 1);
+  --ease-soft: cubic-bezier(.45, 0, .55, 1);   /* Bob's idle loops only (20261206) */
+  --dur-press-down: 60ms; --dur-press-up: 140ms;
+  --dur-verdict: 160ms; --dur-card: 200ms;
+}
+
+/* Japanese: the SC CJK fonts were listed first, so macOS drew kanji with Chinese forms. */
+:lang(ja) {
+  --font-read: "Literata", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --font-ui: "Atkinson Hyperlegible Next", "Atkinson Hyperlegible", "Hiragino Sans", "Yu Gothic", system-ui, sans-serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur-press-down: 0ms; --dur-press-up: 0ms; --dur-verdict: 0ms; --dur-card: 0ms; }
+}

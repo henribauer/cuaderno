@@ -1,0 +1,11 @@
+﻿hablar	hablo
+hablar	hablas
+hablar	habló
+hablar	hablar
+ir	fue
+ser	fue
+el	la
+lo	la
+Juan	Juan
+casa	casas
+casar	casa

@@ -1,0 +1,191 @@
+{
+  "lang": "ja",
+  "index": "00-japanese-grammar-index",
+  "chapters": [
+    {
+      "title": "Quick lookup",
+      "lessons": [
+        {
+          "slug": "00-conjugation-cheat-sheet",
+          "title": "Conjugation Cheat Sheet"
+        }
+      ]
+    },
+    {
+      "title": "A1 — Basics (≈ N5)",
+      "lessons": [
+        {
+          "slug": "01-state-of-being",
+          "title": "State of Being (だ)"
+        },
+        {
+          "slug": "02-particles",
+          "title": "Particles は も が"
+        },
+        {
+          "slug": "03-adjectives-na-i",
+          "title": "Adjectives (na & i)"
+        },
+        {
+          "slug": "04-verbs-types-negative-past",
+          "title": "Verbs - Types, Negative, Past"
+        },
+        {
+          "slug": "05-verb-particles-transitivity",
+          "title": "Verb Particles (を に へ で) & Transitivity"
+        },
+        {
+          "slug": "06-relative-clauses-sentence-order",
+          "title": "Relative Clauses & Sentence Order"
+        },
+        {
+          "slug": "07-noun-particles-explanatory",
+          "title": "Noun Particles (と や とか の) & Explanatory の"
+        },
+        {
+          "slug": "08-adverbs-sentence-endings",
+          "title": "Adverbs & Sentence Endings (ね よ)"
+        },
+        {
+          "slug": "09-polite-form-verb-stem",
+          "title": "Polite Form (ます です) & Verb Stem"
+        },
+        {
+          "slug": "10-addressing-people",
+          "title": "Addressing People"
+        },
+        {
+          "slug": "11-question-marker-question-words",
+          "title": "Question Marker (か) & Question Words"
+        },
+        {
+          "slug": "12-compound-sentences",
+          "title": "Compound Sentences (て から ので のに けど し たり)"
+        },
+        {
+          "slug": "13-te-form-uses",
+          "title": "te-form Uses (ている てある ておく ていく てくる)"
+        },
+        {
+          "slug": "17-must-must-not-may",
+          "title": "Must, Must Not, May"
+        },
+        {
+          "slug": "18-desire-suggestions-volitional",
+          "title": "Desire & Suggestions (たい 欲しい volitional)"
+        },
+        {
+          "slug": "23-requests-commands",
+          "title": "Requests & Commands (ください なさい)"
+        },
+        {
+          "slug": "24-numbers-counters",
+          "title": "Numbers & Counters"
+        },
+        {
+          "slug": "25-casual-speech-slang-sentence-endings",
+          "title": "Casual Speech, Slang & Sentence Endings"
+        },
+        {
+          "slug": "29-generic-nouns",
+          "title": "Generic Nouns (こと ところ もの)"
+        },
+        {
+          "slug": "30-certainty",
+          "title": "Certainty (かもしれない でしょう だろう)"
+        },
+        {
+          "slug": "31-amounts",
+          "title": "Amounts (だけ しか ばかり すぎる ほど)"
+        },
+        {
+          "slug": "33-comparisons",
+          "title": "Comparisons (方 より によって)"
+        }
+      ]
+    },
+    {
+      "title": "A2 — Everyday Grammar (≈ N4)",
+      "lessons": [
+        {
+          "slug": "14-potential-form",
+          "title": "Potential Form"
+        },
+        {
+          "slug": "15-with",
+          "title": "なる & する with に"
+        },
+        {
+          "slug": "16-conditionals",
+          "title": "Conditionals (と なら ば たら)"
+        },
+        {
+          "slug": "19-quoting",
+          "title": "Quoting (と って)"
+        },
+        {
+          "slug": "21-trying-attempting",
+          "title": "Trying & Attempting (てみる ようとする)"
+        },
+        {
+          "slug": "22-giving-receiving",
+          "title": "Giving & Receiving (あげる くれる もらう)"
+        },
+        {
+          "slug": "26-causative-passive",
+          "title": "Causative & Passive"
+        },
+        {
+          "slug": "27-honorific-humble",
+          "title": "Honorific & Humble (敬語)"
+        },
+        {
+          "slug": "28-unintended-completed",
+          "title": "てしまう - Unintended & Completed"
+        },
+        {
+          "slug": "32-similarity-hearsay",
+          "title": "Similarity & Hearsay (よう みたい そう らしい)"
+        },
+        {
+          "slug": "34-easy-hard-to-do",
+          "title": "Easy & Hard to Do (やすい にくい)"
+        },
+        {
+          "slug": "35-more-negatives",
+          "title": "More Negatives (ないで ず ん ぬ)"
+        }
+      ]
+    },
+    {
+      "title": "B1 — Intermediate (≈ N3)",
+      "lessons": [
+        {
+          "slug": "20-defining-describing",
+          "title": "という - Defining & Describing"
+        },
+        {
+          "slug": "36-conclusions-hypotheses",
+          "title": "Conclusions & Hypotheses (わけ とする)"
+        },
+        {
+          "slug": "37-time-specific-actions",
+          "title": "Time-specific Actions (ばかり とたん ながら)"
+        },
+        {
+          "slug": "38-leaving-as-is",
+          "title": "Leaving As-Is (まま っぱなし)"
+        }
+      ]
+    },
+    {
+      "title": "B2 — Upper Intermediate (≈ N2)",
+      "lessons": [
+        {
+          "slug": "39-advanced-formal-grammar-ch-6",
+          "title": "Advanced & Formal Grammar (Ch. 6)"
+        }
+      ]
+    }
+  ]
+}

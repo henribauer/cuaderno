@@ -1,0 +1,87 @@
+/* Lessons tab (tickets 30, 97). Layout of home.css: ink rules, flat tiles. */
+.lang { margin: 0 0 var(--space-8); }
+.lang__h { margin: 0 0 var(--space-2); font: 800 var(--text-5)/1.1 var(--font-read); }
+.lang__sum { margin: 0 0 var(--space-4); }
+.next { margin: 0 0 var(--space-4); padding: var(--space-5); border: var(--line-tile) solid var(--ink); border-radius: var(--radius-tile); background: var(--tile-azulejo); }
+.next__k { margin: 0; font: 600 var(--text-1)/var(--leading-ui) var(--font-mono); text-transform: uppercase; letter-spacing: .08em; }
+.next__t { margin: var(--space-1) 0 var(--space-3); font: 800 var(--text-4)/1.1 var(--font-read); }
+.next .btn { margin-right: var(--space-4); margin-bottom: var(--space-2); }
+/* A progress bar: the done share in ink, the rest paper. */
+.bar { display: flex; height: 10px; margin-top: var(--space-2); border: var(--line-tile) solid var(--ink); background: var(--paper); }
+.bar > span { height: 100%; }
+.bar__done { background: var(--ink); }
+.bar__rest { background: var(--paper); }
+.pill { justify-self: start; padding: 2px var(--space-3); border: var(--line-tile) solid var(--ink); border-radius: 999px; background: var(--paper); font-size: var(--text-1); font-weight: 600; white-space: nowrap; }
+.pill--done { background: var(--ink); color: var(--paper); }
+.pill--started { background: var(--tile-olive); }   /* accent is for the one primary button */
+.guide__h { margin: var(--space-6) 0 var(--space-3); font: 600 var(--text-1)/var(--leading-ui) var(--font-mono); text-transform: uppercase; letter-spacing: .08em; }
+/* Ticket 60: the grammar guide's chapters (native details, no animation). */
+.guide { margin: var(--space-6) 0 0; }
+.guide__src { margin: 0 0 var(--space-3); color: var(--ink-muted); font-size: var(--text-1); }
+.guide__more { white-space: nowrap; }
+.guide__src a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); text-decoration: underline; text-underline-offset: .15em; }
+.chapters { border: var(--line-tile) solid var(--ink); border-radius: var(--radius-tile); background: var(--paper); }
+.chapter + .chapter { border-top: var(--line-tile) solid var(--ink); }
+.chapter > summary, .chapter--one {
+  display: flex; justify-content: space-between; align-items: center; min-height: 44px;
+  padding: var(--space-3) var(--space-4); cursor: pointer; list-style: none;
+}
+.chapter > summary { border-radius: calc(var(--radius-tile) - var(--line-tile)); }
+.chapter > summary:hover { background: color-mix(in srgb, var(--ink) 6%, transparent); }
+.chapter__body { flex: 1; min-width: 0; }
+.chapter > summary::-webkit-details-marker { display: none; }
+/* Chevron drawn with two ink borders: the ▸ glyph is too small to see. Points right when closed, down when open; no transition. */
+.chapter > summary::after {
+  content: ""; flex: none; width: .55em; height: .55em; margin: 0 var(--space-2) 0 var(--space-4);
+  border-right: var(--line-tile) solid var(--ink); border-bottom: var(--line-tile) solid var(--ink); transform: rotate(-45deg);
+}
+.chapter[open] > summary::after { transform: rotate(45deg); }
+.chapter__t { display: block; font-weight: 600; text-wrap: balance; }   /* a block, since balance needs one: "A2 — Everyday Grammar (≈ N4)" breaks evenly, never one word alone */
+.chapter__n { display: block; color: var(--ink-muted); font-size: var(--text-1); font-weight: 400; }
+.chapter__list { margin: 0; padding: 0 var(--space-4) var(--space-3) var(--space-6); list-style: none; }   /* the titles carry their own numbers */
+/* block, not flex: a flex box drops the spaces between a title's text and its ja spans. 12 + 25 + 12 px: a 44 px target, the full row wide. */
+.chapter__list a, .chapter__read { display: block; padding: var(--space-3) 0; color: var(--ink); text-decoration: underline; text-underline-offset: .15em; }
+.chapter__list a:hover, .chapter__read:hover { text-decoration-thickness: 3px; }
+/* A lesson row with practice: the lesson link, its state and "Practise" side by side (44 px targets). A one-lesson chapter is such a row. */
+.chapter__row, .chapter--one { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); }
+.chapter__row > a:first-child, .chapter__read { flex: 1; min-width: 0; }
+.chapter--one { padding: 0 var(--space-4); cursor: auto; }
+.chapter--one .chapter__read { text-decoration: none; }
+.chapter--one .chapter__n { text-decoration: underline; text-underline-offset: .15em; }
+.chapter--one .chapter__read:hover .chapter__n { text-decoration-thickness: 3px; }
+.chapter__state { display: flex; flex: none; gap: var(--space-2); }
+.chapter__list a.chapter__practice, .chapter--one a.chapter__practice, .line a.chapter__practice { display: inline-flex; flex: none; align-items: center; min-height: 44px; padding: 0 var(--space-2); color: var(--ink); font-weight: 600; text-underline-offset: .15em; }
+@media (max-width: 720px) {
+  .next { padding: var(--space-4); }
+  .chapter__row, .chapter--one { flex-wrap: wrap; row-gap: 0; }
+  .chapter__list { padding-left: var(--space-4); }   /* a row's pills and Practise fit one line */
+  .chapter__row + .chapter__row { border-top: var(--line-tile) solid var(--ink); }   /* two lines each: which Practise goes with which title */
+  .chapter__row > a:first-child, .chapter__read { flex-basis: 100%; }
+  .chapter__row > .chapter__practice, .chapter--one > .chapter__practice { margin-left: auto; }
+}
+
+/* University (ticket 138): a course line is a row of the chapters tile: title, numbers and bar left, what is owed and its action right.
+   The rows share the tile's three columns (subgrid), so bars end and actions stand in line whether or not a row has a pill. */
+.course { display: grid; grid-template-columns: 1fr auto auto; column-gap: var(--space-4); }
+.line { display: grid; grid-template-columns: subgrid; grid-column: 1 / -1; align-items: center; padding: var(--space-3) var(--space-4); }
+.line + .line { border-top: var(--line-tile) solid var(--ink); }
+.line__body { grid-column: 1; min-width: 0; }
+.line > .chapter__state { grid-column: 2; }
+.line > .chapter__practice { grid-column: 3; justify-self: end; }
+.line__back { display: flex; flex-wrap: wrap; align-items: center; column-gap: var(--space-4); }   /* "Put … back", one per word set aside */
+.line__back .flag { margin-top: 0; }
+.line__back .flag:focus-visible { outline-offset: 0; }   /* the ring stays off the bar above */
+/* Ticket 139: a grammar row's way to its lesson, under the bar; the row's action (third column) is Practise. A 44 px target. */
+.line__read { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); font-size: var(--text-1); text-underline-offset: .15em; }
+.line__read:hover { text-decoration-thickness: 3px; }
+.line__read:focus-visible { outline-offset: 0; }
+@media (max-width: 720px) {   /* the body takes the row; what is owed and the action share the next one */
+  .course { grid-template-columns: 1fr auto; }
+  .line__body { grid-column: 1 / -1; }
+  .line > .chapter__state { grid-column: 1; justify-self: start; }
+  .line > .chapter__practice { grid-column: 2; }
+}
+
+/* University: class material imported from slides (20261206) */
+.imports__list { margin: var(--space-5) 0 0; padding: 0; list-style: none; }
+.imports__row { padding: var(--space-3) 0; border-top: var(--line-key) solid var(--ink); }

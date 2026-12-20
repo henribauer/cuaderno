@@ -1,0 +1,109 @@
+{
+  "id": "01-el-partido",
+  "title": "El partido",
+  "topic": "sport",
+  "level": "A2",
+  "kind": "story",
+  "minutes": 2,
+  "names": [
+    "Jonas",
+    "Lucía",
+    "Berlín",
+    "Sevilla"
+  ],
+  "lines": [
+    {
+      "es": "Jonas tiene 22 años y vive en Berlín.",
+      "en": "Jonas is twenty-two and lives in Berlin."
+    },
+    {
+      "es": "Estudia en la universidad, pero lo que más le gusta es el balonmano.",
+      "en": "He studies at university, but his great passion is handball."
+    },
+    {
+      "es": "Juega en un equipo de su barrio desde que era niño.",
+      "en": "He has played for a team in his neighbourhood since he was a child."
+    },
+    {
+      "es": "Dos tardes a la semana entrena con sus compañeros.",
+      "en": "Two evenings a week he trains with his teammates."
+    },
+    {
+      "es": "El sábado pasado tenían un partido muy importante contra el mejor equipo de la ciudad.",
+      "en": "Last Saturday they had a very important match against the best team in the city."
+    },
+    {
+      "es": "Jonas estaba nervioso y casi no durmió la noche anterior.",
+      "en": "Jonas was nervous and hardly slept the night before."
+    },
+    {
+      "es": "Por la mañana desayunó poco y fue al partido en metro.",
+      "en": "In the morning he ate little for breakfast and took the underground to the match."
+    },
+    {
+      "es": "Su amiga Lucía, una chica de Sevilla que estudia en Berlín, también vino a verlo.",
+      "en": "His friend Lucía, a girl from Seville who studies in Berlin, came to watch him too."
+    },
+    {
+      "es": "Al principio el otro equipo jugaba mejor y ganaba por cinco goles.",
+      "en": "At first the other team played better and was winning by five goals."
+    },
+    {
+      "es": "En el descanso, el entrenador habló con los jugadores y les dijo que no tenían que tener miedo.",
+      "en": "At half-time the coach talked to the players and told them they didn't have to be afraid."
+    },
+    {
+      "es": "En la segunda parte todo cambió: Jonas marcó tres goles seguidos.",
+      "en": "In the second half everything changed: Jonas scored three goals in a row."
+    },
+    {
+      "es": "Al final ganaron por un gol y todos gritaron de alegría.",
+      "en": "In the end they won by one goal and everyone shouted with joy."
+    },
+    {
+      "es": "Después del partido, Jonas y Lucía fueron a tomar algo con el equipo.",
+      "en": "After the match, Jonas and Lucía went for a drink with the team."
+    },
+    {
+      "es": "Jonas estaba muy cansado, pero también muy contento.",
+      "en": "Jonas was very tired, but also very happy."
+    }
+  ],
+  "glosses": {
+    "balonmano": "handball",
+    "goles": "goals",
+    "gol": "goal"
+  },
+  "questions": [
+    {
+      "q": "¿A qué juega Jonas?",
+      "options": [
+        "al fútbol",
+        "al balonmano",
+        "a las cartas"
+      ],
+      "answer": 1,
+      "line": 1
+    },
+    {
+      "q": "¿Cómo fue Jonas al partido?",
+      "options": [
+        "en metro",
+        "en coche",
+        "andando"
+      ],
+      "answer": 0,
+      "line": 6
+    },
+    {
+      "q": "¿Quién ganó el partido?",
+      "options": [
+        "el equipo de Jonas",
+        "el otro equipo",
+        "ninguno de los dos"
+      ],
+      "answer": 0,
+      "line": 11
+    }
+  ]
+}

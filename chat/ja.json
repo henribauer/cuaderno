@@ -1,0 +1,30 @@
+{
+  "registers": { "casual": "plain form", "polite": "です・ます" },
+  "ruby": true,
+  "partners": [
+    {
+      "id": "kenta",
+      "name": "健太",
+      "job": "a cook",
+      "region": "Osaka",
+      "style": "Cheerful and loud, and talks a lot about food.",
+      "fits": ["meetup", "shop"]
+    },
+    {
+      "id": "misaki",
+      "name": "美咲",
+      "job": "an office worker",
+      "region": "Tokyo",
+      "style": "Polite and careful, and a little shy at first.",
+      "fits": ["work"]
+    },
+    {
+      "id": "shota",
+      "name": "翔太",
+      "job": "a university student",
+      "region": "Tokyo",
+      "style": "Easygoing, a bit sleepy, and loves games.",
+      "fits": ["study"]
+    }
+  ]
+}

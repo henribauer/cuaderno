@@ -1,0 +1,8 @@
+{
+  "lesson": 16,
+  "usages": [
+    { "id": "whole-event", "name": "Event as a whole", "hint": "The thing happened and is finished.", "why": "The speaker presents the event as one complete block.", "rule": "the event as a completed whole", "tense": { "mood": "indicativo", "tense": "preterito" } },
+    { "id": "background-scene", "name": "Background scene", "hint": "Describes how things were.", "why": "The speaker sets the scene without marking an end.", "rule": "the scene as it was going on", "words": ["mientras", "siempre"] },
+    { "id": "habit-then", "name": "Habit back then", "hint": "Something that used to happen.", "why": "A repeated action without a stated end.", "rule": "a repeated action in the past" }
+  ]
+}

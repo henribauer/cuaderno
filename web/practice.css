@@ -1,0 +1,90 @@
+/* Practice page (ticket 69). Reuses review.css (card, sentence, gap, en, keys, verdict, source, done); only what is new is here. Tokens only. */
+.kind { margin: 0 0 var(--space-3); color: var(--ink-muted); font: 600 var(--text-1)/var(--leading-ui) var(--font-mono); text-transform: uppercase; letter-spacing: .08em; }
+.prompt { margin: 0 0 var(--space-5); font: 400 var(--text-4)/var(--leading-read) var(--font-ui); }
+.verb { margin: 0 0 var(--space-2); font-weight: 600; }
+.blank { display: inline-block; min-width: 3ch; border-bottom: var(--line-control) solid var(--ink); }
+
+/* The full-width text box of translate, dictation, fix and own sentences. */
+.wide {
+  display: block; width: 100%; min-height: 44px; margin: 0 0 var(--space-5); padding: var(--space-2) var(--space-3);
+  font: 400 var(--text-3)/var(--leading-read) var(--font-read); color: var(--ink); background: var(--paper);
+  border: var(--line-control) solid var(--ink); border-radius: var(--radius-key);
+}
+textarea.wide { resize: vertical; field-sizing: content; min-height: 3lh; }   /* grows with the answer, so a finished sentence is never clipped */
+.wide[data-verdict="correct"] { background: var(--tile-olive); }
+.wide[data-verdict="accent"] { background: var(--tile-azulejo); }
+.wide[data-verdict="wrong"] { background: var(--tile-almagre); }
+
+.options, .play, .line { display: flex; flex-wrap: wrap; gap: var(--space-4); margin: 0 0 var(--space-5); }
+.options .btn__face, .line .btn__face { font: 400 var(--text-3)/var(--leading-ui) var(--font-read); }
+.options .btn, .play .btn, .line .btn { margin-bottom: var(--offset); }
+.line { min-height: 76px; padding-bottom: var(--space-2); border-bottom: var(--line-control) solid var(--ink); }   /* R1: one ruled line the tiles land on */
+.picks { display: flex; flex-wrap: wrap; gap: var(--space-3); margin: 0 0 var(--space-4); }
+.pick {
+  min-width: 44px; min-height: 44px; padding: 0 var(--space-2); cursor: pointer; color: inherit; background: none; border: 0;
+  border-bottom: var(--line-tile) solid var(--ink-muted); font: 400 var(--text-3)/var(--leading-ui) var(--font-read);
+}
+.pick:hover { background: var(--tile-azulejo); }
+.pick[aria-disabled="true"] { cursor: default; background: none; opacity: 1; }
+.pick[data-out] { color: var(--ink-muted); }
+.sentence s { text-decoration-thickness: var(--line-tile); color: var(--ink-muted); }
+.sentence s::before { content: "" / "wrong: "; }
+input.wide { max-width: 14em; }   /* one word, not a sentence */
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.option[aria-pressed="true"] .btn__face { box-shadow: inset 0 0 0 var(--line-control) var(--ink); }   /* your pick: a ring, not a colour */
+.option[aria-disabled="true"] { cursor: default; opacity: 1; }   /* review.css dims every aria-disabled control; the answered options carry the lesson, so they stay at full contrast */
+.play .btn[aria-disabled="true"] { cursor: default; opacity: .6; }   /* until the clip is back */
+.option .mark { font-weight: 700; }
+
+.quote { margin: 0 0 var(--space-4); padding-left: var(--space-4); border-left: var(--line-control) solid var(--ink); }
+.fixline { margin: 0 0 var(--space-4); font: 400 var(--text-3)/var(--leading-read) var(--font-read); }
+.fixline s { text-decoration-thickness: var(--line-tile); color: var(--ink-muted); }
+.fixline s::before { content: "✗\00a0" / "wrong: "; display: inline-block; text-decoration: none; }
+.model { margin: 0 0 var(--space-4); }
+.model .en { margin: 0; }
+
+/* R5: your sentence, the corrected one and the why, each labelled. */
+.own { margin: 0 0 var(--space-4); }
+.own dt { color: var(--ink-muted); font: 600 var(--text-1)/var(--leading-ui) var(--font-mono); text-transform: uppercase; letter-spacing: .08em; }
+.own dd { margin: 0 0 var(--space-3); font: 400 var(--text-3)/var(--leading-read) var(--font-read); }
+.own dd.why { font-family: var(--font-ui); font-size: var(--text-2); }
+
+.explain { margin: 0 0 var(--space-5); font-size: var(--text-1); }
+.explain b, .explain__lesson { display: block; }
+.explain__lesson { color: var(--ink-muted); }
+.explain a { display: flex; align-items: center; width: fit-content; min-height: 44px; color: var(--ink); text-underline-offset: .15em; }
+.review__bar .btn { flex: none; }
+.source a { display: inline-flex; align-items: center; min-height: 44px; }
+.note { margin: 0 0 var(--space-4); color: var(--ink-muted); font-size: var(--text-1); }
+.again { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); text-underline-offset: .15em; }
+
+/* Ticket 86: a Mandarin slip is marked by a wavy line and a written line, not by colour alone; a rejected pinyin answer shakes once. */
+.slip { text-decoration: underline wavy var(--ink) 2px; text-underline-offset: 6px; }
+.slip::before { content: "" / "slip: "; }
+@keyframes shake { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+.shake { animation: shake var(--dur-verdict) var(--ease); }
+@media (prefers-reduced-motion: reduce) { .shake { animation: none; } }
+/* A fix's sentence has no word groups: its syllables take the gap words get, or the readings run together (yǒuzhuō). */
+.sentence:lang(zh) > :is(ruby, .slip) + :is(ruby, .slip) { margin-inline-start: .25em; }
+.sentence:lang(zh) > b { margin-inline: 3px; }   /* the filled-in form stands apart like a word */
+@media (pointer: coarse) { .sentence:lang(zh) .word { margin-inline: calc(-.1em + 3px); } }   /* review.css nets a coarse pointer's word gap to 0: the readings fuse */
+.options rt, .line rt { font-size: var(--text-1); }   /* WebKit's default is half the base, under the page's 14 px floor */
+.options ruby[data-known], .line ruby[data-known] { text-decoration: none; cursor: inherit; }   /* a tap on a tile places it: nothing here says it shows a reading */
+.own dd.sentence { margin-top: var(--space-1); }
+.own dd.sentence rt { font-size: var(--text-1); }
+
+@media (max-width: 719px) {
+  .options:not(.bank) .btn { flex: 1 1 40%; }   /* tiles keep their word's width, as on the line */
+  .options .btn__face { justify-content: center; }
+  .prompt { font-size: var(--text-3); }
+}
+
+/* 20261208: a new lesson's rule card, before its first question (web/practice.js showBrief). */
+.brief { margin: 0 0 var(--space-6); }
+.brief .kind { margin: 0 0 var(--space-2); }
+.brief__title { margin: 0 0 var(--space-5); font: 800 var(--text-5)/1.1 var(--font-read); }
+.brief__list { display: grid; gap: var(--space-5); margin: 0 0 var(--space-6); padding-left: 1.4em; }
+.brief__list p { margin: var(--space-1) 0 0; }
+.brief__name { font: 700 var(--text-2)/var(--leading-ui) var(--font-ui); }
+.brief__ex { font: 400 var(--text-3)/var(--leading-read) var(--font-read); }
+.brief__en { font-size: var(--text-1); color: var(--ink-muted); }

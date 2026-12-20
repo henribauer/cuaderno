@@ -1,0 +1,94 @@
+{
+  "id": "11-un-dia-en-la-oficina",
+  "title": "Un día en la oficina",
+  "topic": "work",
+  "level": "A2",
+  "kind": "story",
+  "minutes": 2,
+  "names": [
+    "Jonas"
+  ],
+  "lines": [
+    {
+      "es": "Además de estudiar, Jonas trabaja dos días a la semana en una empresa de comunicación.",
+      "en": "Besides studying, Jonas works two days a week at a communications firm."
+    },
+    {
+      "es": "Llega a la oficina a las nueve y lo primero que hace es leer las noticias.",
+      "en": "He gets to the office at nine and the first thing he does is read the news."
+    },
+    {
+      "es": "Busca artículos sobre los clientes de la empresa.",
+      "en": "He looks for articles about the firm's clients."
+    },
+    {
+      "es": "Después escribe un informe corto y lo envía a sus compañeros antes de las 11.",
+      "en": "Then he writes a short report and sends it to his colleagues before 11."
+    },
+    {
+      "es": "La semana pasada hubo un día especial: uno de los clientes, una empresa de coches, tenía un problema serio.",
+      "en": "Last week there was a special day: one of the clients, a car company, had a serious problem."
+    },
+    {
+      "es": "Un periódico publicó un artículo que hablaba mal de ella, y el teléfono de la oficina no paraba de sonar.",
+      "en": "A newspaper published an article that spoke badly of it, and the office phone wouldn't stop ringing."
+    },
+    {
+      "es": "La jefa de Jonas llamó a todo el equipo a una reunión.",
+      "en": "Jonas's boss called the whole team to a meeting."
+    },
+    {
+      "es": "Juntos escribieron una respuesta para los periódicos y hablaron varias veces con el cliente.",
+      "en": "Together they wrote a reply for the newspapers and talked to the client several times."
+    },
+    {
+      "es": "Jonas ayudó a buscar información y a contestar correos.",
+      "en": "Jonas helped to find information and answer emails."
+    },
+    {
+      "es": "Por la tarde, la situación ya estaba más tranquila.",
+      "en": "By the afternoon the situation was calmer."
+    },
+    {
+      "es": "Al final del día, la jefa le dijo que hizo un buen trabajo.",
+      "en": "At the end of the day, his boss told him he did a good job."
+    },
+    {
+      "es": "Jonas salió de la oficina cansado, pero contento: aprendió mucho ese día.",
+      "en": "Jonas left the office tired but happy: he learned a lot that day."
+    }
+  ],
+  "glosses": {},
+  "questions": [
+    {
+      "q": "¿Cuántos días a la semana trabaja Jonas en la empresa?",
+      "options": [
+        "un día",
+        "dos días",
+        "cinco días"
+      ],
+      "answer": 1,
+      "line": 0
+    },
+    {
+      "q": "¿Qué hace primero cuando llega a la oficina?",
+      "options": [
+        "lee las noticias",
+        "escribe correos",
+        "llama a los clientes"
+      ],
+      "answer": 0,
+      "line": 1
+    },
+    {
+      "q": "¿Qué problema tenía el cliente?",
+      "options": [
+        "un periódico habló mal de él",
+        "perdió mucho dinero",
+        "su jefe se fue"
+      ],
+      "answer": 0,
+      "line": 5
+    }
+  ]
+}

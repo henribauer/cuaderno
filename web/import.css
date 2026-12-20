@@ -1,0 +1,23 @@
+/* University import (20261206): the review list. Tokens only; one ink rule between rows. */
+.imp h3 { margin: var(--space-6) 0 var(--space-2); font: 700 var(--text-2)/1.2 var(--font-ui); }
+.imp__list { margin: 0 0 var(--space-5); padding: 0; list-style: none; border-bottom: var(--line-tile) solid var(--ink); }
+.imp__row { display: grid; grid-template-columns: auto minmax(0, 1fr) minmax(0, 1.4fr) auto; gap: var(--space-2) var(--space-3); align-items: center; padding: var(--space-3) 0; border-top: var(--line-tile) solid var(--ink); }
+.imp__row input[type="checkbox"] { width: 24px; height: 24px; margin: 0; accent-color: var(--ink); }
+.imp__row input[type="text"] {
+  min-width: 0; min-height: 40px; padding: var(--space-1) var(--space-2); font: inherit; color: var(--ink); background: var(--paper);
+  border: var(--line-key) solid var(--ink); border-radius: var(--radius-key);
+}
+.imp__row input[type="text"]:focus-visible, .imp__row input[type="checkbox"]:focus-visible { outline: var(--focus-width) solid var(--ink); outline-offset: 2px; }
+.imp__row input.imp__word { font-weight: 700; }
+.imp .field input { box-sizing: border-box; width: 100%; min-width: 0; }
+.imp__sent { grid-column: 2 / 4; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-2) var(--space-3); }
+.imp__sent input[type="text"] { font-size: var(--text-1); }
+.imp__slide, .imp__note { color: var(--ink-muted); font-size: var(--text-1); }
+.imp__note { grid-column: 2 / -1; }
+.imp__row.is-off > :not(input[type="checkbox"]) { opacity: .45; }
+.imp__topic { grid-column: 2 / 4; }
+@media (max-width: 719px) {
+  .imp__row { grid-template-columns: auto minmax(0, 1fr) auto; }
+  .imp__row > .imp__mean, .imp__sent, .imp__topic, .imp__note, .imp__slide { grid-column: 2 / -1; }
+  .imp__sent { grid-template-columns: minmax(0, 1fr); }
+}

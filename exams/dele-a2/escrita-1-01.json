@@ -1,0 +1,19 @@
+{
+ "id": "escrita-1-01",
+ "part": "escrita-1",
+ "title": "La fiesta de Sara",
+ "tasks": [
+  {
+   "label": "Responder a Sara",
+   "input": "¡Hola! El sábado hago una fiesta en mi casa porque cumplo treinta años. Empieza a las nueve de la noche. ¿Puedes venir? Si vienes, ¿puedes traer algo de comer o de beber? Ah, y dime si vienes con alguien. ¡Un beso! Sara",
+   "steps": [
+    "Salude a Sara y felicítela.",
+    "Diga si va a ir a la fiesta.",
+    "Diga qué va a llevar.",
+    "Diga si va con otra persona y con quién.",
+    "Despídase."
+   ],
+   "model": "¡Hola, Sara! ¡Muchas felicidades por tus treinta años y gracias por la invitación! Claro que voy a ir a tu fiesta, tengo muchas ganas de verte. Puedo llevar una tortilla de patatas y unos refrescos, ¿te parece bien? Voy a ir con mi novia, Ana, porque quiere conocerte. Seguramente llegamos sobre las nueve y media. ¡Hasta el sábado! Un beso, Alex"
+  }
+ ]
+}

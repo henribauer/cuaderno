@@ -1,0 +1,78 @@
+{
+  "id": "ok",
+  "title": "La casa",
+  "topic": "home",
+  "level": "A2",
+  "kind": "dialogue",
+  "minutes": 2,
+  "names": [
+    "Marta",
+    "Lucía"
+  ],
+  "lines": [
+    {
+      "speaker": "Marta",
+      "es": "—¿Hablas de la serpiente?",
+      "en": "Are you talking about the snake?"
+    },
+    {
+      "speaker": "Juan",
+      "es": "«Hablo de la casa de Marta.»",
+      "en": "I am talking about Marta's house."
+    },
+    {
+      "speaker": "Marta",
+      "es": "¡Lucía habló de la casa!",
+      "en": "Lucía talked about the house!"
+    },
+    {
+      "speaker": "Juan",
+      "es": "Hablo de la casa, de la casa de el serpiente.",
+      "en": "I talk about the house, the snake's house."
+    },
+    {
+      "speaker": "Marta",
+      "es": "El serpiente habló de la casa, de la casa.",
+      "en": "The snake talked about the house."
+    }
+  ],
+  "glosses": {},
+  "questions": [
+    {
+      "q": "¿Hablas de la casa?",
+      "options": [
+        "la casa",
+        "la serpiente",
+        "el serpiente"
+      ],
+      "answer": 0,
+      "line": 1
+    },
+    {
+      "q": "¿Habló Marta de la serpiente?",
+      "options": [
+        "de la casa",
+        "de la serpiente",
+        "de el serpiente"
+      ],
+      "answer": 0,
+      "line": 2
+    },
+    {
+      "q": "¿Habló el serpiente?",
+      "options": [
+        "habló de la casa",
+        "habló de la serpiente",
+        "fue la casa"
+      ],
+      "answer": 0,
+      "line": 4
+    }
+  ],
+  "scenario": {
+    "label": "The house",
+    "scene": "a chat at home",
+    "goal": "talk about the house",
+    "register": "casual"
+  }
+}

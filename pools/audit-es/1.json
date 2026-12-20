@@ -1,0 +1,329 @@
+{
+ "tatoeba:2483": {
+  "verdict": "keep"
+ },
+ "tatoeba:2497": {
+  "verdict": "keep"
+ },
+ "tatoeba:2499": {
+  "verdict": "keep"
+ },
+ "tatoeba:2505": {
+  "verdict": "keep"
+ },
+ "tatoeba:2506": {
+  "verdict": "keep"
+ },
+ "tatoeba:2509": {
+  "verdict": "keep"
+ },
+ "tatoeba:2529": {
+  "verdict": "keep"
+ },
+ "tatoeba:2538": {
+  "verdict": "keep"
+ },
+ "tatoeba:2540": {
+  "verdict": "keep"
+ },
+ "tatoeba:2551": {
+  "verdict": "keep"
+ },
+ "tatoeba:2557": {
+  "verdict": "keep"
+ },
+ "tatoeba:2579": {
+  "verdict": "keep"
+ },
+ "tatoeba:2589": {
+  "verdict": "keep"
+ },
+ "tatoeba:2667": {
+  "verdict": "keep"
+ },
+ "tatoeba:2706": {
+  "verdict": "keep"
+ },
+ "tatoeba:2707": {
+  "verdict": "keep"
+ },
+ "tatoeba:2833": {
+  "verdict": "keep"
+ },
+ "tatoeba:2999": {
+  "verdict": "keep"
+ },
+ "tatoeba:3005": {
+  "verdict": "keep"
+ },
+ "tatoeba:11586": {
+  "verdict": "keep"
+ },
+ "tatoeba:329731": {
+  "verdict": "keep"
+ },
+ "tatoeba:329771": {
+  "verdict": "english",
+  "why": "es says 'Tenía' (past, had); en says 'I have' (present)."
+ },
+ "tatoeba:329836": {
+  "verdict": "keep"
+ },
+ "tatoeba:329915": {
+  "verdict": "keep"
+ },
+ "tatoeba:329957": {
+  "verdict": "keep"
+ },
+ "tatoeba:330027": {
+  "verdict": "keep"
+ },
+ "tatoeba:330139": {
+  "verdict": "keep"
+ },
+ "tatoeba:331714": {
+  "verdict": "keep"
+ },
+ "tatoeba:331778": {
+  "verdict": "keep"
+ },
+ "tatoeba:336311": {
+  "verdict": "keep"
+ },
+ "tatoeba:336554": {
+  "verdict": "keep"
+ },
+ "tatoeba:338621": {
+  "verdict": "keep"
+ },
+ "tatoeba:338656": {
+  "verdict": "keep"
+ },
+ "tatoeba:338815": {
+  "verdict": "keep"
+ },
+ "tatoeba:407200": {
+  "verdict": "keep"
+ },
+ "tatoeba:584600": {
+  "verdict": "keep"
+ },
+ "tatoeba:618571": {
+  "verdict": "keep"
+ },
+ "tatoeba:855113": {
+  "verdict": "keep"
+ },
+ "tatoeba:1015130": {
+  "verdict": "keep"
+ },
+ "tatoeba:1072744": {
+  "verdict": "keep"
+ },
+ "tatoeba:1517233": {
+  "verdict": "keep"
+ },
+ "tatoeba:1633489": {
+  "verdict": "keep"
+ },
+ "tatoeba:1692378": {
+  "verdict": "keep"
+ },
+ "tatoeba:1713693": {
+  "verdict": "keep"
+ },
+ "tatoeba:1919524": {
+  "verdict": "keep"
+ },
+ "tatoeba:1984674": {
+  "verdict": "keep"
+ },
+ "tatoeba:2000009": {
+  "verdict": "keep"
+ },
+ "tatoeba:2052108": {
+  "verdict": "keep"
+ },
+ "tatoeba:2055754": {
+  "verdict": "keep"
+ },
+ "tatoeba:2088957": {
+  "verdict": "keep"
+ },
+ "tatoeba:2154746": {
+  "verdict": "keep"
+ },
+ "tatoeba:2157020": {
+  "verdict": "keep"
+ },
+ "tatoeba:2192024": {
+  "verdict": "keep"
+ },
+ "tatoeba:2210033": {
+  "verdict": "keep"
+ },
+ "tatoeba:2217464": {
+  "verdict": "keep"
+ },
+ "tatoeba:2265782": {
+  "verdict": "keep"
+ },
+ "tatoeba:2268969": {
+  "verdict": "keep"
+ },
+ "tatoeba:2270050": {
+  "verdict": "keep"
+ },
+ "tatoeba:2386052": {
+  "verdict": "keep"
+ },
+ "tatoeba:2465182": {
+  "verdict": "keep"
+ },
+ "tatoeba:2482326": {
+  "verdict": "keep"
+ },
+ "tatoeba:2483144": {
+  "verdict": "keep"
+ },
+ "tatoeba:2484709": {
+  "verdict": "keep"
+ },
+ "tatoeba:2765113": {
+  "verdict": "keep"
+ },
+ "tatoeba:2847358": {
+  "verdict": "keep"
+ },
+ "tatoeba:2858486": {
+  "verdict": "keep"
+ },
+ "tatoeba:2885474": {
+  "verdict": "keep"
+ },
+ "tatoeba:2917751": {
+  "verdict": "keep"
+ },
+ "tatoeba:2985822": {
+  "verdict": "keep"
+ },
+ "tatoeba:2988782": {
+  "verdict": "keep"
+ },
+ "tatoeba:2992281": {
+  "verdict": "keep"
+ },
+ "tatoeba:3056823": {
+  "verdict": "keep"
+ },
+ "tatoeba:3103167": {
+  "verdict": "keep"
+ },
+ "tatoeba:3118313": {
+  "verdict": "keep"
+ },
+ "tatoeba:3229886": {
+  "verdict": "keep"
+ },
+ "tatoeba:3392186": {
+  "verdict": "keep"
+ },
+ "tatoeba:3507198": {
+  "verdict": "keep"
+ },
+ "tatoeba:3677278": {
+  "verdict": "keep"
+ },
+ "tatoeba:3697702": {
+  "verdict": "keep"
+ },
+ "tatoeba:10209220": {
+  "verdict": "keep"
+ },
+ "claude:a8ee24d05f13": {
+  "verdict": "keep"
+ },
+ "claude:597d98b011ff": {
+  "verdict": "keep"
+ },
+ "claude:53216c875aba": {
+  "verdict": "gives-away",
+  "why": "Beat 4: 'un ___ ulular' needs a noun, so the article rules out the verb 'tenía' whatever the rule."
+ },
+ "claude:40e9bbbb79bc": {
+  "verdict": "gives-away",
+  "why": "Beat 4: 'un ___ caliente' needs a noun, so the article rules out the verb 'dé' whatever the rule."
+ },
+ "claude:f69558eb4502": {
+  "verdict": "keep"
+ },
+ "claude:097b0fd76af7": {
+  "verdict": "keep"
+ },
+ "claude:4421d893664d": {
+  "verdict": "keep"
+ },
+ "claude:60e7e9c4c8fa": {
+  "verdict": "keep"
+ },
+ "claude:6e019f315eb4": {
+  "verdict": "keep"
+ },
+ "claude:85bc2960b4f3": {
+  "verdict": "keep"
+ },
+ "claude:a7b507db6cf0": {
+  "verdict": "keep"
+ },
+ "claude:af8054771b1f": {
+  "verdict": "keep"
+ },
+ "claude:31df7927e6c3": {
+  "verdict": "keep"
+ },
+ "claude:a34afe43c09a": {
+  "verdict": "keep"
+ },
+ "claude:5982e4253c1f": {
+  "verdict": "keep"
+ },
+ "claude:6bfbaf6fe360": {
+  "verdict": "keep"
+ },
+ "claude:150b185ee441": {
+  "verdict": "keep"
+ },
+ "claude:75df161eb55a": {
+  "verdict": "keep"
+ },
+ "claude:e16e3f5f9b24": {
+  "verdict": "keep"
+ },
+ "claude:0cb68ca17b91": {
+  "verdict": "keep"
+ },
+ "claude:3440d19e6e66": {
+  "verdict": "keep"
+ },
+ "claude:8908c54592e1": {
+  "verdict": "keep"
+ },
+ "claude:5b3b24c72f0c": {
+  "verdict": "keep"
+ },
+ "claude:00f06f45773b": {
+  "verdict": "keep"
+ },
+ "claude:abc2d65aac99": {
+  "verdict": "keep"
+ },
+ "claude:2edd6de6716d": {
+  "verdict": "keep"
+ },
+ "claude:0eff960552cb": {
+  "verdict": "keep"
+ },
+ "claude:b5a9350050cb": {
+  "verdict": "keep"
+ }
+}

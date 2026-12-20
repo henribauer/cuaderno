@@ -1,0 +1,1 @@
+{"name":"language-site","private":true,"type":"module","scripts":{"start":"node server.js","test":"node --test --test-timeout=60000"},"dependencies":{"ts-fsrs":"5.4.2"}}

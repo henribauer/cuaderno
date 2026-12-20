@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml"><link rel="icon" href="/icons/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"><link rel="manifest" href="/manifest.webmanifest" crossorigin="use-credentials"><meta name="theme-color" content="#FF7A00"><meta name="apple-mobile-web-app-title" content="Cuaderno">
+<title>Import slides</title>
+<link rel="stylesheet" href="/fonts.css"><link rel="stylesheet" href="/tokens.css"><link rel="stylesheet" href="/base.css"><link rel="stylesheet" href="/account.css"><link rel="stylesheet" href="/import.css">
+<script type="module" src="/auth.js"></script>
+<script type="module" src="/import.js"></script>
+</head>
+<body>
+<div class="page">
+  <header class="top"><h1 class="brand">Import slides</h1><nav aria-label="Sections"><a href="/">Today</a><a href="/lessons.html">Lessons</a><a href="/university.html" aria-current="page">University</a><a href="/stories.html">Stories</a><a href="/exams.html">Exams</a><a href="/chars.html">Characters</a><a href="/chat.html">Chat</a><a href="/words.html">Words</a></nav></header>
+  <main class="account imp">
+    <p><a href="/university.html">Back to University</a></p>
+    <section id="pick" aria-labelledby="pick-h">
+      <h2 id="pick-h">1. Pick the file</h2>
+      <p>A PowerPoint (.pptx) from class. Your browser reads its text; the file itself is not uploaded.</p>
+      <div class="field"><label for="file">Slides</label><input id="file" type="file" accept=".pptx,application/vnd.openxmlformats-officedocument.presentationml.presentation"></div>
+      <p class="muted" id="read"></p>
+      <div class="actions"><button class="btn btn--primary" type="button" id="draft" disabled><span class="btn__face">Find words and grammar</span></button></div>
+      <p class="status" id="pick-status" role="status" aria-live="polite"></p>
+    </section>
+    <form id="review" aria-labelledby="review-h" hidden>
+      <h2 id="review-h">2. Check what Claude found</h2>
+      <p>Untick what you don’t want, and fix any meaning or sentence. Nothing is added until you press the button at the end.</p>
+      <div class="field"><label for="part">Name on the University page</label><input id="part" maxlength="60" autocomplete="off" required></div>
+      <section aria-labelledby="words-h">
+        <h3 id="words-h">Words</h3>
+        <p class="muted" id="words-sum"></p>
+        <ul class="imp__list" id="words"></ul>
+      </section>
+      <section aria-labelledby="topics-h">
+        <h3 id="topics-h">Grammar</h3>
+        <p class="muted" id="topics-sum"></p>
+        <ul class="imp__list" id="topics"></ul>
+      </section>
+      <p class="muted" id="dropped"></p>
+      <div class="actions"><button class="btn btn--primary" type="submit" id="accept"><span class="btn__face">Add to University</span></button></div>
+      <p class="status" id="review-status" role="status" aria-live="polite"></p>
+    </form>
+    <section id="done" aria-labelledby="done-h" hidden>
+      <h2 id="done-h">Added</h2>
+      <p id="done-text"></p>
+      <a class="btn btn--primary" href="/university.html"><span class="btn__face">Open University</span></a>
+    </section>
+  </main>
+</div>
+</body>
+</html>

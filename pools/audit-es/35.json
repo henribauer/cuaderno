@@ -1,0 +1,387 @@
+{
+ "tatoeba:2523": {
+  "verdict": "twin",
+  "why": "Jamás fits the blank just as well as nunca."
+ },
+ "tatoeba:2626": {
+  "verdict": "keep"
+ },
+ "tatoeba:2656": {
+  "verdict": "keep"
+ },
+ "tatoeba:2657": {
+  "verdict": "keep"
+ },
+ "tatoeba:2700": {
+  "verdict": "keep"
+ },
+ "tatoeba:2774": {
+  "verdict": "keep"
+ },
+ "tatoeba:2780": {
+  "verdict": "twin",
+  "why": "Nunca fits 'ever written' as well as jamás."
+ },
+ "tatoeba:13966": {
+  "verdict": "keep"
+ },
+ "tatoeba:329972": {
+  "verdict": "keep"
+ },
+ "tatoeba:341786": {
+  "verdict": "keep"
+ },
+ "tatoeba:343345": {
+  "verdict": "keep"
+ },
+ "tatoeba:619060": {
+  "verdict": "broken",
+  "why": "Spanish needs 'ni siquiera'; 'pero siquiera una hora' is not correct."
+ },
+ "tatoeba:636789": {
+  "verdict": "keep"
+ },
+ "tatoeba:712978": {
+  "verdict": "keep"
+ },
+ "tatoeba:837441": {
+  "verdict": "keep"
+ },
+ "tatoeba:853745": {
+  "verdict": "keep"
+ },
+ "tatoeba:865342": {
+  "verdict": "keep"
+ },
+ "tatoeba:883189": {
+  "verdict": "keep"
+ },
+ "tatoeba:946595": {
+  "verdict": "keep"
+ },
+ "tatoeba:1057595": {
+  "verdict": "keep"
+ },
+ "tatoeba:1123580": {
+  "verdict": "twin",
+  "why": "Jamás fits the blank just as well as nunca."
+ },
+ "tatoeba:1160440": {
+  "verdict": "off-usage",
+  "why": "Plain affirmative 'siquiera' (even), not the ni siquiera 'not even' construction."
+ },
+ "tatoeba:1165765": {
+  "verdict": "keep"
+ },
+ "tatoeba:1200299": {
+  "verdict": "keep"
+ },
+ "tatoeba:1206849": {
+  "verdict": "keep"
+ },
+ "tatoeba:1236543": {
+  "verdict": "english",
+  "why": "Spanish says they could in no way hear; English says at any rate they could hear."
+ },
+ "tatoeba:1253715": {
+  "verdict": "twin",
+  "why": "Nunca fits the blank just as well as jamás."
+ },
+ "tatoeba:1267017": {
+  "verdict": "off-usage",
+  "why": "'Sin siquiera' means without so much as; no ni siquiera 'not even' construction."
+ },
+ "tatoeba:1327315": {
+  "verdict": "keep"
+ },
+ "tatoeba:1434051": {
+  "verdict": "keep"
+ },
+ "tatoeba:1443241": {
+  "verdict": "keep"
+ },
+ "tatoeba:1451794": {
+  "verdict": "twin",
+  "why": "Jamás fits the blank just as well as nunca."
+ },
+ "tatoeba:1466425": {
+  "verdict": "keep"
+ },
+ "tatoeba:1475414": {
+  "verdict": "keep"
+ },
+ "tatoeba:1483534": {
+  "verdict": "keep"
+ },
+ "tatoeba:1592236": {
+  "verdict": "keep"
+ },
+ "tatoeba:1695620": {
+  "verdict": "twin",
+  "why": "Nunca fits the blank just as well as jamás."
+ },
+ "tatoeba:1748220": {
+  "verdict": "keep"
+ },
+ "tatoeba:1794966": {
+  "verdict": "off-usage",
+  "why": "Affirmative 'siquiera' meaning even, not ni siquiera 'not even'."
+ },
+ "tatoeba:1806341": {
+  "verdict": "keep"
+ },
+ "tatoeba:1888905": {
+  "verdict": "keep"
+ },
+ "tatoeba:1897667": {
+  "verdict": "keep"
+ },
+ "tatoeba:1960488": {
+  "verdict": "keep"
+ },
+ "tatoeba:2094528": {
+  "verdict": "twin",
+  "why": "Jamás fits the blank just as well as nunca."
+ },
+ "tatoeba:2114597": {
+  "verdict": "keep"
+ },
+ "tatoeba:2118659": {
+  "verdict": "twin",
+  "why": "Nunca works as well as jamás here for 'ever'."
+ },
+ "tatoeba:2158843": {
+  "verdict": "keep"
+ },
+ "tatoeba:2160637": {
+  "verdict": "keep"
+ },
+ "tatoeba:2278536": {
+  "verdict": "keep"
+ },
+ "tatoeba:2856382": {
+  "verdict": "twin",
+  "why": "Nunca is just as right as jamás."
+ },
+ "tatoeba:2945647": {
+  "verdict": "keep"
+ },
+ "tatoeba:2987821": {
+  "verdict": "keep"
+ },
+ "tatoeba:3039798": {
+  "verdict": "keep"
+ },
+ "tatoeba:3303095": {
+  "verdict": "keep"
+ },
+ "tatoeba:3836198": {
+  "verdict": "twin",
+  "why": "Jamás fits equally well as nunca."
+ },
+ "tatoeba:3875622": {
+  "verdict": "keep"
+ },
+ "tatoeba:4069198": {
+  "verdict": "twin",
+  "why": "Nunca fits as well as jamás."
+ },
+ "tatoeba:4108294": {
+  "verdict": "keep"
+ },
+ "tatoeba:4138819": {
+  "verdict": "keep"
+ },
+ "tatoeba:4968020": {
+  "verdict": "keep"
+ },
+ "tatoeba:5178799": {
+  "verdict": "keep"
+ },
+ "tatoeba:5395377": {
+  "verdict": "keep"
+ },
+ "tatoeba:5687118": {
+  "verdict": "keep"
+ },
+ "tatoeba:5902436": {
+  "verdict": "keep"
+ },
+ "tatoeba:5967612": {
+  "verdict": "english",
+  "why": "Spanish says 'we were not asked either'; English says 'He didn't ask us' (different subject/voice)."
+ },
+ "tatoeba:6686061": {
+  "verdict": "twin",
+  "why": "Jamás fits as well as nunca."
+ },
+ "tatoeba:6834182": {
+  "verdict": "keep"
+ },
+ "tatoeba:6855353": {
+  "verdict": "keep"
+ },
+ "tatoeba:7147784": {
+  "verdict": "keep"
+ },
+ "tatoeba:7943119": {
+  "verdict": "keep"
+ },
+ "tatoeba:8911262": {
+  "verdict": "keep"
+ },
+ "tatoeba:9288983": {
+  "verdict": "twin",
+  "why": "Nunca fits as well as jamás."
+ },
+ "tatoeba:9928107": {
+  "verdict": "keep"
+ },
+ "tatoeba:10052151": {
+  "verdict": "keep"
+ },
+ "tatoeba:10060749": {
+  "verdict": "keep"
+ },
+ "tatoeba:10073844": {
+  "verdict": "keep"
+ },
+ "tatoeba:10078884": {
+  "verdict": "keep"
+ },
+ "tatoeba:10092957": {
+  "verdict": "keep"
+ },
+ "tatoeba:10097392": {
+  "verdict": "keep"
+ },
+ "tatoeba:10159876": {
+  "verdict": "twin",
+  "why": "Jamás fits as well as nunca."
+ },
+ "tatoeba:10172591": {
+  "verdict": "keep"
+ },
+ "tatoeba:10544383": {
+  "verdict": "off-usage",
+  "why": "This is 'sin siquiera' (without even), not 'ni siquiera' or 'ni … ni'. The ni rule doesn't apply."
+ },
+ "claude:709cf10d8774": {
+  "verdict": "off-usage",
+  "why": "Beats 1 and 3 test nadie vs nada, but the rule shown is about no before the auxiliary."
+ },
+ "claude:3215745c92dc": {
+  "verdict": "off-usage",
+  "why": "Beat 2 answers nunca before the verb, but the rule shown is about no needed after the verb."
+ },
+ "claude:8577cad69269": {
+  "verdict": "keep"
+ },
+ "claude:93af34aedc72": {
+  "verdict": "keep"
+ },
+ "claude:dd1c38c2659b": {
+  "verdict": "gives-away",
+  "why": "Beats 1 and 2 print the second 'ni' in the sentence, which gives away the blank."
+ },
+ "claude:9156048a4fda": {
+  "verdict": "off-usage",
+  "why": "Beat 4 (en mi vida) is explained by a rule about en absoluto, not en mi vida."
+ },
+ "claude:38d5f4023978": {
+  "verdict": "keep"
+ },
+ "claude:b46e4c811ffa": {
+  "verdict": "keep"
+ },
+ "claude:556b9ec40fca": {
+  "verdict": "keep"
+ },
+ "claude:f2d8096d4607": {
+  "verdict": "keep"
+ },
+ "claude:0fe690c59298": {
+  "verdict": "keep"
+ },
+ "claude:797166b5ea65": {
+  "verdict": "keep"
+ },
+ "claude:4c209f5fe071": {
+  "verdict": "keep"
+ },
+ "claude:0d646ae7d7d8": {
+  "verdict": "keep"
+ },
+ "claude:dc9ae3821bfd": {
+  "verdict": "keep"
+ },
+ "claude:660a9b174c25": {
+  "verdict": "keep"
+ },
+ "claude:559eb30d2cee": {
+  "verdict": "keep"
+ },
+ "claude:02af65938ba4": {
+  "verdict": "keep"
+ },
+ "claude:9f91ed66d6df": {
+  "verdict": "keep"
+ },
+ "claude:118f8836574c": {
+  "verdict": "keep"
+ },
+ "claude:63c6319564ea": {
+  "verdict": "keep"
+ },
+ "claude:ffd089242f64": {
+  "verdict": "ambiguous",
+  "why": "'Ayer nadie vino' fixes it equally well; the English does not decide."
+ },
+ "claude:48a8622791d1": {
+  "verdict": "duplicate",
+  "why": "Same mistake and frame as the earlier 'cocina mejor que alguien' fix."
+ },
+ "claude:75847607d092": {
+  "verdict": "keep"
+ },
+ "claude:3d591f882b06": {
+  "verdict": "duplicate",
+  "why": "Same 'no X, pero Y' to sino fix as the earlier 'No viajamos en tren, pero' item."
+ },
+ "claude:aaf2e899d1b9": {
+  "verdict": "off-usage",
+  "why": "Beat 1 tests nada vs nadie, but the rule shown is about no before the verb, which doesn't explain the answer."
+ },
+ "claude:c16db6a578af": {
+  "verdict": "ambiguous",
+  "why": "Beat 3: 'No he probado siquiera el cocido' is also natural, so siquiera fits as well as nunca."
+ },
+ "claude:69a92f2f5dbf": {
+  "verdict": "duplicate",
+  "why": "Beat 5 'sin que ___ lo notara' (nadie) repeats the same frame as a kept item."
+ },
+ "claude:c9c0cd3ec1c4": {
+  "verdict": "keep"
+ },
+ "claude:2a591089ea00": {
+  "verdict": "keep"
+ },
+ "claude:99a880d1c16e": {
+  "verdict": "off-usage",
+  "why": "Beats 1 and 2 test nadie/nada, but the shown rule is only 'no before the verb', which doesn't explain the choice."
+ },
+ "claude:9013fe399c6f": {
+  "verdict": "duplicate",
+  "why": "Beat 4 'Salió de casa sin decir ___ a sus padres' repeats a beat in a kept item."
+ },
+ "claude:82618478a8d6": {
+  "verdict": "keep"
+ },
+ "claude:5c7f7a3ed62e": {
+  "verdict": "keep"
+ },
+ "claude:5306d34e7802": {
+  "verdict": "duplicate",
+  "why": "Same 'sin + infinitive + algo → nada' mistake as the kept 'Salió de casa sin decir algo'."
+ }
+}

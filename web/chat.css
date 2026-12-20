@@ -1,0 +1,114 @@
+/* Chat tab (ticket 31). D3 tokens only. */
+.setup, .talk { max-width: 640px; margin: 0 auto; }
+#setup-note, .note { margin: 0 0 var(--space-4); padding: var(--space-3) var(--space-4); border: var(--line-tile) solid var(--ink); border-radius: var(--radius-tile); background: var(--tile-almagre); }
+#setup-note[hidden], .note:empty { display: none; }
+.note { margin: var(--space-2) 0 0; }
+.fs { min-width: 0; margin: 0 0 var(--space-5); padding: 0; border: 0; }
+.fs legend { padding: 0; margin-bottom: var(--space-2); font-weight: 700; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--space-2); }
+.tiles--2 { grid-template-columns: 1fr 1fr; }
+.rows { display: flex; flex-direction: column; gap: var(--space-2); }
+.rows--card { gap: 0; border: var(--line-tile) solid var(--ink); border-radius: var(--radius-tile); }
+.rows--card .row { border: 0; border-radius: 0; }
+.rows--card .row + .row { border-top: var(--line-tile) solid var(--ink); }
+.tile, .row {
+  position: relative; display: flex; flex-direction: column; justify-content: center; gap: 2px; min-height: 44px; padding: var(--space-3) var(--space-4);
+  border: var(--line-tile) solid var(--ink); border-radius: var(--radius-tile); background: var(--paper); cursor: pointer;
+}
+.row { flex-direction: row; flex-wrap: wrap; justify-content: flex-start; align-items: baseline; column-gap: var(--space-3); }
+.tile:has(:checked), .row:has(:checked) { background: var(--tile-azulejo); }
+/* Not colour alone: a checkmark too, its space always kept so nothing shifts. Silent to screen readers (the radio says it). */
+.tile, .row { padding-right: calc(var(--space-4) + 1.25em); }
+.tile:has(:checked)::after, .row:has(:checked)::after { content: '✓'; content: '✓' / ''; position: absolute; top: var(--space-3); right: var(--space-3); font-weight: 700; line-height: 1.2; }
+.tile:has(:focus-visible), .row:has(:focus-visible) { outline: var(--focus-width) solid var(--ink); outline-offset: 2px; }
+/* The radio stays in the layout for keyboards and screen readers but is drawn by the tile. */
+.tile input, .row input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+.badge { font: 700 var(--text-1)/1 var(--font-mono); padding: 3px 6px; border: var(--line-key) solid var(--ink); border-radius: var(--radius-key); }
+.can { color: var(--ink-muted); font-size: var(--text-1); }
+.tile:has(:checked) .can, .row:has(:checked) .can { color: var(--ink); }
+#own { width: 100%; min-height: 44px; margin-top: var(--space-2); padding: 0 var(--space-3); font: inherit; color: var(--ink); background: var(--paper); border: var(--line-control) solid var(--ink); border-radius: var(--radius-key); }
+#start-btn { width: auto; }
+@media (max-width: 480px) { #start-btn, #start-btn .btn__face { display: flex; justify-content: center; width: 100%; margin-right: 0; } }
+
+.talk { display: flex; flex-direction: column; min-height: calc(100vh - 160px); }
+.talk__bar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3) var(--space-4); margin-bottom: var(--space-4); }
+.timer { margin: 0; padding: 2px var(--space-3); font: 700 var(--text-2)/1.4 var(--font-mono); border: var(--line-key) solid var(--ink); border-radius: 999px; }
+progress { flex: 1 1 80px; min-width: 0; height: 10px; appearance: none; border: var(--line-key) solid var(--ink); border-radius: 999px; background: var(--paper); overflow: hidden; }
+progress::-webkit-progress-bar { background: var(--paper); }
+progress::-webkit-progress-value { background: var(--ink); transition: background var(--dur-card) var(--ease); }
+progress::-moz-progress-bar { background: var(--ink); }
+progress.late::-webkit-progress-value { background: var(--accent); }
+progress.late::-moz-progress-bar { background: var(--accent); }
+.talk__who { margin: 0; font-weight: 700; }
+
+.log { flex: 1; display: flex; flex-direction: column; gap: var(--space-3); padding-bottom: var(--space-4); }
+.turn { display: flex; flex-direction: column; align-items: flex-start; max-width: 85%; }
+.bubble { margin: 0; padding: var(--space-3) var(--space-4); max-width: 85%; white-space: pre-wrap; overflow-wrap: anywhere; border: var(--line-tile) solid var(--ink); border-radius: var(--radius-tile); font-size: var(--text-3); line-height: var(--leading-read); animation: pop var(--dur-card) var(--ease); }
+.turn .bubble { max-width: 100%; }
+.bubble.me { align-self: flex-end; background: var(--tile-olive); }
+.bubble.them { background: var(--paper); }
+.bubble.writing { align-self: flex-start; color: var(--ink-muted); font-size: var(--text-2); }
+.bubble:has(ruby) { line-height: 2.2; ruby-align: center; }
+.bubble rt { font-size: var(--text-1); }
+.bubble ruby.gap { margin-inline-start: 8px; }   /* between Mandarin words, as the review's word groups (4px each side) */
+/* Ticket 95: a word to tap, as the review's .word with its underline always there. A word's own spacing replaces .gap. */
+.word { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline dotted 1px; text-decoration-color: var(--ink); text-underline-offset: .15em; }
+.word:focus-visible { outline-offset: 0; }
+.word.is-added { text-decoration-style: solid; text-decoration-thickness: 2px; }
+@media (hover: hover) { .word:hover { text-decoration-thickness: 2px; } }
+.word ruby.gap { margin-inline-start: 0; }
+.bubble:is(:lang(ja), :lang(zh)) .word { margin-inline: 4px; }
+@media (pointer: coarse) { .word { padding: .3em .1em; margin-block: -.3em; } .bubble:lang(es) .word { margin-inline: -.1em; } }
+.wordcard { display: flex; flex-direction: column; gap: var(--space-2); align-self: stretch; margin-top: var(--space-2); padding: var(--space-3) var(--space-4); border: var(--line-tile) solid var(--ink); border-radius: var(--radius-tile); background: var(--tile-azulejo); }
+.wordcard p { margin: 0; overflow-wrap: anywhere; }
+.wordcard__word { font: 800 var(--text-3)/1.2 var(--font-read); }
+.wordcard__read { color: var(--ink-muted); font-weight: 400; }
+.wordcard__foot { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-3); }
+.wordcard__note { color: var(--ink-muted); font-size: var(--text-1); }
+.wordcard__note:empty { display: none; }
+@keyframes pop { from { opacity: 0; transform: translateY(4px); } }
+@media (prefers-reduced-motion: reduce) { .bubble { animation: none; } progress::-webkit-progress-value { transition: none; } }
+.turn .en { margin: var(--space-1) 0 0; overflow-wrap: anywhere; color: var(--ink-muted); font-size: var(--text-2); }
+.turn .flag { margin-top: 0; }
+
+.over { margin: var(--space-4) 0; padding: var(--space-3) var(--space-4); border: var(--line-tile) solid var(--ink); border-radius: var(--radius-tile); background: var(--tile-olive); }
+.again { margin-bottom: var(--space-4); }
+
+/* Ticket 73: the recap, in place of the Talk over block. R5: what you said, the better form and the why, each labelled. */
+.recap { margin: var(--space-4) 0; }
+/* The talk is over: the outcome follows the transcript, and the clock is gone. */
+.talk.ended { min-height: 0; }
+.talk.ended .log { flex: none; }
+.talk.ended .timer, .talk.ended progress { display: none; }
+.quiet { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }   /* said, not shown */
+.recap h2 { margin: 0 0 var(--space-3); font: 800 var(--text-3)/1.2 var(--font-read); }
+.recap h3 { margin: var(--space-4) 0 var(--space-2); font-size: var(--text-2); font-weight: 700; }
+.recap p { margin: 0; }
+.mistakes { display: flex; flex-direction: column; gap: var(--space-3); margin: 0; padding: 0; list-style: none; }
+.mistake { padding: var(--space-3) var(--space-4); border: var(--line-tile) solid var(--ink); border-radius: var(--radius-tile); }
+.mistake dl { margin: 0; }
+.mistake dt { color: var(--ink-muted); font: 600 var(--text-1)/var(--leading-ui) var(--font-mono); text-transform: uppercase; letter-spacing: .08em; }
+.mistake dd { margin: 0 0 var(--space-3); overflow-wrap: anywhere; font: 400 var(--text-3)/var(--leading-read) var(--font-read); }
+.mistake dd.why { font-family: var(--font-ui); font-size: var(--text-2); }
+.mistake dd:last-child { margin-bottom: 0; }
+.mistake a { display: flex; align-items: center; width: fit-content; min-height: 44px; color: var(--ink); text-underline-offset: .15em; }
+/* Ticket 96: the recap's words, as the Words tab's list: ink rules between rows. */
+.recwords { margin: 0 0 var(--space-3); padding: 0; list-style: none; }
+.recword { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-3); padding: var(--space-3) 0; border-top: var(--line-tile) solid var(--ink); }
+.recword__what { display: flex; flex: 1 1 14em; min-width: 0; align-items: flex-start; gap: var(--space-3); min-height: 44px; cursor: pointer; }
+.recword__what input { flex: none; width: 24px; height: 24px; margin: 0; accent-color: var(--ink); cursor: inherit; }
+.recword__said { display: flex; flex-direction: column; gap: 2px; min-width: 0; overflow-wrap: anywhere; }
+.recword__note { flex-basis: 100%; }
+@media (max-width: 480px) { .recword > .btn, .recword > .recword__note { margin-inline-start: calc(24px + var(--space-3)); } }   /* under the word, not under the tick */
+.strip { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-4); margin-bottom: var(--space-2); padding: var(--space-2) var(--space-4); border-radius: var(--radius-tile); background: var(--tile-almagre); }
+.strip .flag { margin: 0; color: var(--ink); font-weight: 700; }
+
+.composer { position: sticky; bottom: 0; display: flex; align-items: flex-end; gap: var(--space-3); padding: var(--space-3) 0 var(--space-2); background: var(--paper); }
+.composer textarea { flex: 1; min-width: 0; min-height: 44px; padding: var(--space-2) var(--space-3); font: inherit; font-size: var(--text-3); color: var(--ink); background: var(--paper); border: var(--line-control) solid var(--ink); border-radius: var(--radius-key); resize: vertical; }
+.composer .btn { margin-bottom: var(--offset); }
+.composer .btn[aria-disabled="true"] { opacity: .5; cursor: default; }
+
+/* 20261208 (Henri, design review): one line of choices and Start; the groups fold under "Change". */
+.summary { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-4); margin: 0 0 var(--space-5); padding: var(--space-5); border: var(--line-tile) solid var(--ink); border-radius: var(--radius-tile); }
+.summary__line { flex: 1 1 18rem; margin: 0; }
+.change > summary { display: inline-flex; align-items: center; min-height: 44px; margin-bottom: var(--space-4); cursor: pointer; text-decoration: underline; text-underline-offset: .15em; }

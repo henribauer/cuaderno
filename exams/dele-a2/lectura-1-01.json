@@ -1,0 +1,84 @@
+{
+ "id": "lectura-1-01",
+ "part": "lectura-1",
+ "title": "Un correo de Lucía",
+ "texts": [
+  {
+   "lines": [
+    {
+     "es": "¡Hola, Alex!"
+    },
+    {
+     "es": "¿Qué tal todo por Berlín? Perdona que no te haya escrito antes, pero estas semanas han sido muy intensas. Como sabes, en septiembre empecé a trabajar en una agencia de viajes en Valencia. Al principio estaba un poco nerviosa porque no conocía a nadie, pero mis compañeros son muy simpáticos y ya me siento como en casa. Vivo en un piso pequeño con dos compañeras, una de Italia y otra de Francia, y siempre hablamos en español."
+    },
+    {
+     "es": "Trabajo de lunes a viernes, de nueve a tres, así que tengo las tardes libres. Los martes y los jueves voy a clases de alemán en una academia cerca de mi piso. ¡Es mucho más difícil que el inglés! La profesora dice que hablo bastante bien, pero yo creo que mi pronunciación es horrible. Después de clase, normalmente voy a correr a la playa con una amiga."
+    },
+    {
+     "es": "Te escribo también por otra cosa. En diciembre mi empresa me envía tres días a Berlín para visitar una feria de turismo. La feria es del 10 al 12, pero yo quiero quedarme hasta el domingo 14 para conocer la ciudad. ¿Vas a estar allí esos días? Me encantaría verte y que me enseñes tus sitios favoritos. Mi hotel está en Alexanderplatz, pero no conozco nada más de la ciudad. Si quieres, podemos cenar juntos el sábado."
+    },
+    {
+     "es": "Otra pregunta: ¿qué ropa tengo que llevar? Me han dicho que en diciembre hace muchísimo frío y yo solo tengo un abrigo fino de Valencia. ¿Necesito comprar unas botas?"
+    },
+    {
+     "es": "Escríbeme cuando puedas. ¡Tengo muchas ganas de verte!"
+    },
+    {
+     "es": "Un abrazo, Lucía"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Lucía escribe sobre todo para…",
+   "options": [
+    "explicar su nuevo horario de trabajo.",
+    "organizar un encuentro en Berlín.",
+    "pedir ayuda con sus clases de alemán."
+   ],
+   "answer": 1,
+   "line": 3
+  },
+  {
+   "q": "En su nuevo trabajo, Lucía…",
+   "options": [
+    "se siente bien con sus compañeros.",
+    "trabaja por las tardes.",
+    "todavía está nerviosa."
+   ],
+   "answer": 0,
+   "line": 1
+  },
+  {
+   "q": "Las clases de alemán de Lucía…",
+   "options": [
+    "son dos días a la semana.",
+    "le parecen fáciles.",
+    "son en su oficina."
+   ],
+   "answer": 0,
+   "line": 2
+  },
+  {
+   "q": "Lucía va a estar en Berlín…",
+   "options": [
+    "solo los días de la feria.",
+    "más días que la feria.",
+    "en un hotel al lado de la feria."
+   ],
+   "answer": 1,
+   "line": 3
+  },
+  {
+   "q": "Lucía quiere saber…",
+   "options": [
+    "dónde está su hotel.",
+    "qué ropa debe llevar.",
+    "cuánto cuesta la feria."
+   ],
+   "answer": 1,
+   "line": 4
+  }
+ ]
+}

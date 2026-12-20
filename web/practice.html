@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml"><link rel="icon" href="/icons/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"><link rel="manifest" href="/manifest.webmanifest" crossorigin="use-credentials"><meta name="theme-color" content="#FF7A00"><meta name="apple-mobile-web-app-title" content="Cuaderno">
+<title>Practice · Español</title>
+<link rel="stylesheet" href="/fonts.css"><link rel="stylesheet" href="/tokens.css"><link rel="stylesheet" href="/base.css"><link rel="stylesheet" href="/review.css"><link rel="stylesheet" href="/practice.css">
+<script type="module" src="/auth.js"></script>
+<script type="module" src="/practice.js"></script>
+</head>
+<body>
+<div class="page">
+  <header class="top"><p class="brand" lang="es">Español</p><nav aria-label="Sections"><a href="/">Today</a><a href="/lessons.html">Lessons</a><a href="/university.html">University</a><a href="/stories.html">Stories</a><a href="/exams.html">Exams</a><a href="/chars.html">Characters</a><a href="/chat.html">Chat</a><a href="/words.html">Words</a></nav></header>
+  <main>
+    <section class="review" id="review" aria-label="Practice" hidden>
+      <div class="review__bar">
+        <p class="progress" id="progress"></p>
+        <a class="btn btn--small" href="/lessons.html" id="back" aria-keyshortcuts="Escape"><span class="btn__face">Back to lessons <kbd aria-hidden="true">Esc</kbd></span></a>
+      </div>
+      <form class="card" id="card" autocomplete="off">
+        <p class="kind" id="label"></p>
+        <div id="body"></div>
+        <p class="faded" id="faded" hidden>Readings you know well are hidden. Tap a word to show its reading.</p>
+        <div role="status"><p class="lookup" id="lookup" hidden></p></div>
+        <div id="fields" hidden>
+          <input class="wide" id="answer" aria-label="Your answer" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false" lang="es">
+          <textarea class="wide" id="own" rows="3" maxlength="300" aria-label="Your sentence" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false" lang="es"></textarea>
+        </div>
+        <div role="status"><p class="verdict" id="verdict" hidden></p></div>
+        <div id="extra"></div>
+        <p class="explain" id="explain" hidden></p>
+        <div class="keys" id="keys" role="group" aria-label="Accented letters" hidden>
+          <button class="key" type="button" tabindex="-1" data-code="KeyA">á</button><button class="key" type="button" tabindex="-1" data-code="KeyE">é</button><button class="key" type="button" tabindex="-1" data-code="KeyI">í</button><button class="key" type="button" tabindex="-1" data-code="KeyO">ó</button><button class="key" type="button" tabindex="-1" data-code="KeyU">ú</button><button class="key" type="button" tabindex="-1" data-code="KeyN">ñ</button><button class="key" type="button" tabindex="-1" data-code="Digit1">¡</button><button class="key" type="button" tabindex="-1" data-code="Digit2">¿</button>
+          <p class="keys__hint">Or hold <kbd data-alt>Alt</kbd> and press the letter; <kbd data-alt>Alt</kbd> <kbd>1</kbd> for ¡, <kbd data-alt>Alt</kbd> <kbd>2</kbd> for ¿.</p>
+        </div>
+        <div class="actions">
+          <div class="actions__row">
+            <button class="btn btn--primary" id="submit" aria-keyshortcuts="Enter"><span class="btn__face"><span id="submit-label">Check</span> <kbd aria-hidden="true">Enter</kbd></span></button>
+            <button class="flag" type="button" id="overrule" aria-label="Not right? Mark my sentence as correct" hidden>Not right?</button>
+            <button class="flag" type="button" id="skip" hidden>Skip for now</button>
+          </div>
+          <button class="flag" type="button" id="flag">Wrong item? Flag it</button>
+        </div>
+      </form>
+      <p class="source" id="source"></p>
+    </section>
+    <section class="done" id="done" hidden>
+      <h1 id="done-title"></h1>
+      <p id="done-note"></p>
+      <div class="actions__row">
+        <a class="btn btn--primary" href="/lessons.html" id="done-back"><span class="btn__face">Back to lessons <kbd aria-hidden="true">Enter</kbd></span></a>
+        <a class="again" href="/lessons.html" id="done-again" hidden>Practise again</a>
+        <a class="again" href="/chat.html" id="done-chat" hidden>Use it in Chat</a>
+      </div>
+    </section>
+  </main>
+</div>
+</body>
+</html>

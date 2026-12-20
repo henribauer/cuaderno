@@ -1,0 +1,237 @@
+{
+ "id": "auditiva-1-01",
+ "part": "auditiva-1",
+ "title": "Conversaciones de cada día",
+ "texts": [
+  {
+   "lines": [
+    {
+     "speaker": "Mujer",
+     "es": "Oye, Pablo, voy al mercado. ¿Necesitas algo?"
+    },
+    {
+     "speaker": "Hombre",
+     "es": "Sí, por favor. ¿Puedes comprar pan? No queda nada para la cena."
+    },
+    {
+     "speaker": "Mujer",
+     "es": "Vale. ¿Y fruta? Creo que quedan pocas manzanas."
+    },
+    {
+     "speaker": "Hombre",
+     "es": "No, manzanas hay bastantes, las compré ayer. Pero no tenemos queso."
+    },
+    {
+     "speaker": "Mujer",
+     "es": "Bueno, pues pan y queso. ¿Algo más?"
+    },
+    {
+     "speaker": "Hombre",
+     "es": "No, nada más. Bueno, el pan mejor lo compro yo luego, que paso por la panadería."
+    },
+    {
+     "speaker": "Mujer",
+     "es": "Perfecto, entonces solo el queso."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "speaker": "Mujer",
+     "es": "Oye, ¿cómo vas mañana a la entrevista?"
+    },
+    {
+     "speaker": "Hombre",
+     "es": "Pensaba ir en metro, pero mañana hay huelga."
+    },
+    {
+     "speaker": "Mujer",
+     "es": "¿Y en autobús?"
+    },
+    {
+     "speaker": "Hombre",
+     "es": "El autobús tarda muchísimo a esa hora, hay mucho tráfico."
+    },
+    {
+     "speaker": "Mujer",
+     "es": "Pues te dejo mi bicicleta, si quieres. La oficina está a quince minutos de aquí."
+    },
+    {
+     "speaker": "Hombre",
+     "es": "¡Genial! Así llego antes y no dependo de nadie. Muchas gracias."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "speaker": "Mujer",
+     "es": "¿Qué hacemos el sábado? Dicen que va a hacer sol."
+    },
+    {
+     "speaker": "Hombre",
+     "es": "Podemos ir a la playa, ¿no?"
+    },
+    {
+     "speaker": "Mujer",
+     "es": "Uf, la playa en agosto está llena de gente. Prefiero la montaña."
+    },
+    {
+     "speaker": "Hombre",
+     "es": "¿La montaña? ¿Con este calor? ¿Y si vamos al cine por la tarde y a cenar después?"
+    },
+    {
+     "speaker": "Mujer",
+     "es": "No, quiero estar al aire libre. Vamos a la montaña por la mañana temprano, cuando todavía no hace calor."
+    },
+    {
+     "speaker": "Hombre",
+     "es": "Vale, tú ganas."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "speaker": "Mujer",
+     "es": "Mañana es el cumpleaños de tu hermana. ¿Qué le regalamos?"
+    },
+    {
+     "speaker": "Hombre",
+     "es": "No sé… ¿Un libro? Le gusta mucho leer."
+    },
+    {
+     "speaker": "Mujer",
+     "es": "Ya tiene muchísimos. Le podemos regalar una planta para su piso nuevo."
+    },
+    {
+     "speaker": "Hombre",
+     "es": "Es buena idea, pero nunca está en casa y se le mueren todas."
+    },
+    {
+     "speaker": "Mujer",
+     "es": "Tienes razón. Entonces, ¿un reloj? El suyo está roto."
+    },
+    {
+     "speaker": "Hombre",
+     "es": "Perfecto, un reloj. Mañana por la mañana lo compramos."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "speaker": "Mujer",
+     "es": "Javier, ¿has visto mis llaves? No las encuentro."
+    },
+    {
+     "speaker": "Hombre",
+     "es": "¿No están en la mesa de la cocina?"
+    },
+    {
+     "speaker": "Mujer",
+     "es": "No, ya he mirado allí. Y en mi bolso tampoco están."
+    },
+    {
+     "speaker": "Hombre",
+     "es": "Ayer las dejaste en el bolsillo del abrigo, ¿no te acuerdas?"
+    },
+    {
+     "speaker": "Mujer",
+     "es": "No, ayer no llevaba el abrigo, llevaba la chaqueta… ¡Ah, mira, aquí están, en la chaqueta!"
+    },
+    {
+     "speaker": "Hombre",
+     "es": "¿Ves? Siempre aparecen."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "speaker": "Mujer",
+     "es": "¿A qué hora empieza la película?"
+    },
+    {
+     "speaker": "Hombre",
+     "es": "A las ocho y media, pero quiero llegar un poco antes para comprar palomitas."
+    },
+    {
+     "speaker": "Mujer",
+     "es": "Entonces quedamos a las ocho en la puerta del cine."
+    },
+    {
+     "speaker": "Hombre",
+     "es": "Mejor a las ocho y cuarto, porque salgo de trabajar a las ocho y el cine está lejos de la oficina."
+    },
+    {
+     "speaker": "Mujer",
+     "es": "De acuerdo, a las ocho y cuarto. ¡No llegues tarde!"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "¿Qué va a comprar la mujer?",
+   "options": [
+    "🍞 Pan",
+    "🍎 Manzanas",
+    "🧀 Queso"
+   ],
+   "answer": 2,
+   "line": 6
+  },
+  {
+   "q": "¿Cómo va a ir el hombre a la entrevista?",
+   "options": [
+    "🚇 En metro",
+    "🚌 En autobús",
+    "🚲 En bicicleta"
+   ],
+   "answer": 2,
+   "line": 5
+  },
+  {
+   "q": "¿Adónde van a ir el sábado?",
+   "options": [
+    "🏖️ A la playa",
+    "⛰️ A la montaña",
+    "🎬 Al cine"
+   ],
+   "answer": 1,
+   "line": 5
+  },
+  {
+   "q": "¿Qué van a regalar a la hermana?",
+   "options": [
+    "📚 Un libro",
+    "🪴 Una planta",
+    "⌚ Un reloj"
+   ],
+   "answer": 2,
+   "line": 5
+  },
+  {
+   "q": "¿Dónde estaban las llaves?",
+   "options": [
+    "🍽️ En la mesa de la cocina",
+    "👜 En el bolso",
+    "🧥 En la chaqueta"
+   ],
+   "answer": 2,
+   "line": 4
+  },
+  {
+   "q": "¿A qué hora quedan?",
+   "options": [
+    "🕗 A las 20:00",
+    "🕗 A las 20:15",
+    "🕣 A las 20:30"
+   ],
+   "answer": 1,
+   "line": 4
+  }
+ ]
+}

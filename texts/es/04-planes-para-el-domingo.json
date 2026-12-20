@@ -1,0 +1,116 @@
+{
+  "id": "04-planes-para-el-domingo",
+  "title": "Planes para el domingo",
+  "topic": "leisure",
+  "level": "A2",
+  "kind": "dialogue",
+  "minutes": 2,
+  "names": [
+    "Jonas",
+    "Marta"
+  ],
+  "lines": [
+    {
+      "speaker": "Lucía",
+      "es": "Jonas, ¿qué haces este fin de semana?",
+      "en": "Jonas, what are you doing this weekend?"
+    },
+    {
+      "speaker": "Jonas",
+      "es": "El sábado tengo partido, pero el domingo estoy libre. ¿Por qué?",
+      "en": "On Saturday I have a match, but on Sunday I'm free. Why?"
+    },
+    {
+      "speaker": "Lucía",
+      "es": "El domingo pasado fui con Marta a un lago y fue precioso.",
+      "en": "Last Sunday I went to a lake with Marta and it was beautiful."
+    },
+    {
+      "speaker": "Jonas",
+      "es": "¿Os bañasteis? Seguro que el agua estaba fría.",
+      "en": "Did you go swimming? I bet the water was cold."
+    },
+    {
+      "speaker": "Lucía",
+      "es": "Muy fría. Yo no quería, pero al final me metí.",
+      "en": "Very cold. I didn't want to, but in the end I went in."
+    },
+    {
+      "speaker": "Jonas",
+      "es": "¡Qué valiente! Yo prefiero ir en bici por el bosque.",
+      "en": "How brave! I prefer cycling through the forest."
+    },
+    {
+      "speaker": "Lucía",
+      "es": "Podemos hacer las dos cosas: vamos en bici al lago y llevamos comida.",
+      "en": "We can do both: we cycle to the lake and take food."
+    },
+    {
+      "speaker": "Jonas",
+      "es": "Me parece bien. ¿A qué hora quedamos?",
+      "en": "Sounds good to me. What time shall we meet?"
+    },
+    {
+      "speaker": "Lucía",
+      "es": "A las diez delante de mi casa. ¿Te va bien?",
+      "en": "At ten in front of my place. Does that work for you?"
+    },
+    {
+      "speaker": "Jonas",
+      "es": "Es un poco temprano para un domingo, pero vale.",
+      "en": "It's a bit early for a Sunday, but OK."
+    },
+    {
+      "speaker": "Lucía",
+      "es": "¡Y mira el tiempo antes de salir! La última vez nos llovió.",
+      "en": "And check the weather before you leave! Last time it rained on us."
+    },
+    {
+      "speaker": "Jonas",
+      "es": "Tranquila, voy a llevar una chaqueta para la lluvia.",
+      "en": "Don't worry, I'll bring a rain jacket."
+    }
+  ],
+  "glosses": {
+    "bici": "bike",
+    "llovió": "it rained"
+  },
+  "questions": [
+    {
+      "q": "¿Qué hace Jonas el sábado?",
+      "options": [
+        "tiene partido",
+        "va al lago",
+        "trabaja"
+      ],
+      "answer": 0,
+      "line": 1
+    },
+    {
+      "q": "¿Cómo van a ir al lago?",
+      "options": [
+        "en tren",
+        "en bici",
+        "andando"
+      ],
+      "answer": 1,
+      "line": 6
+    },
+    {
+      "q": "¿A qué hora quedan?",
+      "options": [
+        "a las 9",
+        "a las 10",
+        "a las 11"
+      ],
+      "answer": 1,
+      "line": 8
+    }
+  ],
+  "scenario": {
+    "label": "Plans for Sunday",
+    "scene": "Lucía asks what you are doing this weekend; she went to a lake last Sunday",
+    "goal": "agree on a Sunday trip together: where, how you get there and when you meet",
+    "register": "casual"
+  }
+}

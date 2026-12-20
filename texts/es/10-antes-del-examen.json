@@ -1,0 +1,114 @@
+{
+  "id": "10-antes-del-examen",
+  "title": "Antes del examen",
+  "topic": "university",
+  "level": "A2",
+  "kind": "dialogue",
+  "minutes": 2,
+  "names": [
+    "Jonas"
+  ],
+  "lines": [
+    {
+      "speaker": "Lucía",
+      "es": "Jonas, ¿estudiamos juntos para el examen del viernes?",
+      "en": "Jonas, shall we study together for Friday's exam?"
+    },
+    {
+      "speaker": "Jonas",
+      "es": "Sí, por favor. Tengo muchas dudas con los números.",
+      "en": "Yes, please. I have lots of questions about the numbers."
+    },
+    {
+      "speaker": "Lucía",
+      "es": "Yo entiendo bien los números, pero la teoría me cuesta más.",
+      "en": "I understand the numbers well, but the theory is harder for me."
+    },
+    {
+      "speaker": "Jonas",
+      "es": "Pues es perfecto: yo te explico la teoría y tú me ayudas con los números.",
+      "en": "Then it's perfect: I explain the theory to you and you help me with the numbers."
+    },
+    {
+      "speaker": "Lucía",
+      "es": "¿Dónde quedamos? En la biblioteca siempre hay mucha gente.",
+      "en": "Where shall we meet? There are always lots of people in the library."
+    },
+    {
+      "speaker": "Jonas",
+      "es": "Podemos ir a mi piso. Tengo café y una mesa grande.",
+      "en": "We can go to my flat. I have coffee and a big table."
+    },
+    {
+      "speaker": "Lucía",
+      "es": "Vale. ¿Mañana a las cuatro?",
+      "en": "OK. Tomorrow at four?"
+    },
+    {
+      "speaker": "Jonas",
+      "es": "Mañana por la tarde tengo entrenamiento. ¿Mejor a las diez de la mañana?",
+      "en": "Tomorrow afternoon I have training. Better at ten in the morning?"
+    },
+    {
+      "speaker": "Lucía",
+      "es": "Bien. Yo llevo mis apuntes y los exámenes del año pasado.",
+      "en": "Fine. I'll bring my notes and last year's exams."
+    },
+    {
+      "speaker": "Jonas",
+      "es": "Genial. ¿Cuántas horas dura el examen?",
+      "en": "Great. How many hours does the exam last?"
+    },
+    {
+      "speaker": "Lucía",
+      "es": "Dos horas. Y no podemos usar el móvil.",
+      "en": "Two hours. And we can't use our phones."
+    },
+    {
+      "speaker": "Jonas",
+      "es": "Entonces tengo que aprender todo de memoria. ¡Madre mía!",
+      "en": "Then I have to learn everything by heart. Oh my God!"
+    }
+  ],
+  "glosses": {
+    "biblioteca": "library"
+  },
+  "questions": [
+    {
+      "q": "¿Qué día es el examen?",
+      "options": [
+        "el lunes",
+        "el viernes",
+        "el sábado"
+      ],
+      "answer": 1,
+      "line": 0
+    },
+    {
+      "q": "¿Qué parte le cuesta más a Lucía?",
+      "options": [
+        "los números",
+        "la teoría",
+        "el inglés"
+      ],
+      "answer": 1,
+      "line": 2
+    },
+    {
+      "q": "¿Por qué no pueden quedar mañana a las cuatro?",
+      "options": [
+        "porque Jonas tiene entrenamiento",
+        "porque la biblioteca está cerrada",
+        "porque Lucía trabaja"
+      ],
+      "answer": 0,
+      "line": 7
+    }
+  ],
+  "scenario": {
+    "label": "Before the exam",
+    "scene": "Lucía, a classmate, wants to prepare Friday's exam with you",
+    "goal": "share out who explains what, and agree where and when you meet",
+    "register": "casual"
+  }
+}

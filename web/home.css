@@ -1,0 +1,56 @@
+/* Variant A, Cuaderno: neo-brutalist lead. One outlined grid, flat tiles, ink rules between them. */
+.greeting { margin: 0 0 var(--space-6); font: 800 var(--text-6)/var(--leading-display) var(--font-read); }
+.lang { margin: 0 0 var(--space-7); }
+.lang__h { margin: 0 0 var(--space-4); font: 800 var(--text-5)/1.1 var(--font-read); }
+.grid {
+  display: grid; grid-template-columns: 3fr 2fr; gap: var(--line-tile);
+  background: var(--ink); border: var(--line-tile) solid var(--ink); border-radius: var(--radius-tile); overflow: hidden;
+}
+.tile { display: flex; flex-direction: column; gap: var(--space-4); padding: var(--space-6); }
+.label { margin: 0; font-size: var(--text-1); font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-muted); }
+.count { margin: 0; font: 800 var(--text-7)/var(--leading-display) var(--font-read); }
+.count small { display: block; margin-top: var(--space-2); font: 400 var(--text-3)/var(--leading-ui) var(--font-ui); }
+.point { margin: 0; font: 800 var(--text-5)/1.1 var(--font-read); }
+.tile p { margin: 0; }
+.tile .btn { align-self: flex-start; margin-top: auto; }
+@media (max-width: 720px) {
+  .greeting { font-size: var(--text-5); }
+  .grid { grid-template-columns: 1fr; }
+  .tile { padding: var(--space-5); }
+}
+
+/* 20261206 (Henri): one language at a time, a short list of recalls. The switch sits under the greeting; tiles share one outline per block. */
+#switch:empty { display: none; }
+.switch { display: flex; flex-wrap: wrap; gap: var(--space-3); margin: 0 0 var(--space-7); }
+.switch [aria-pressed="true"] .btn__face { background: var(--ink); color: var(--paper); font-weight: 700; }   /* 20261208: the chosen one filled, so it reads at a glance */
+.pick p { margin: 0 0 var(--space-5); }
+.pick .switch { margin: 0; }
+.grid:has(> .tile--recall) { grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); }
+.tile--recall { background: var(--paper); }
+.tile--recall.tile--first { background: var(--tile-olive); }
+.next { margin: calc(-1 * var(--space-4)) 0 var(--space-7); font: 400 var(--text-3)/var(--leading-ui) var(--font-ui); }
+.next__title { font-weight: 700; }
+.next a { display: inline-flex; align-items: center; min-height: 44px; color: inherit; }
+.tile--done { gap: var(--space-2); padding-block: var(--space-5); color: var(--ink-muted); }   /* nothing to do: one quiet line, so what is left stands out */
+.grid:has(> .tile--recall) .tile--done { justify-content: flex-start; }
+
+/* 20261206 (Henri): Bob, the companion, between the switch and the tiles. His drawing and motion are in bob.css. */
+.buddy { display: flex; align-items: center; gap: var(--space-4); margin: calc(-1 * var(--space-4)) 0 var(--space-6); }
+.buddy p { margin: 0; }
+.buddy__say { font: 700 var(--text-3)/var(--leading-ui) var(--font-ui); }
+.buddy__streak { font-size: var(--text-1); color: var(--ink-muted); }
+.buddy .bob { width: 64px; height: 72px; }
+
+/* 20261208 (Henri, design review): one Start for the day above the tiles; the tiles keep their own, secondary, Start. */
+.start { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3) var(--space-5); margin: 0 0 var(--space-7); }
+.btn--start .btn__face { padding: var(--space-4) var(--space-6); font-size: var(--text-3); font-weight: 700; }
+.start__steps { margin: 0; color: var(--ink-muted); font-size: var(--text-1); }
+.tile--empty a { color: inherit; }
+.buddy a { color: inherit; }
+@media (max-width: 719px) {
+  .greeting { margin-bottom: var(--space-4); }
+  .switch { margin-bottom: var(--space-5); }
+  .start { margin-bottom: var(--space-6); }
+  .btn--start { flex: 1 1 100%; }
+  .btn--start .btn__face { display: block; text-align: center; }
+}

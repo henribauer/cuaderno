@@ -1,0 +1,295 @@
+{
+ "tatoeba:2487": {
+  "verdict": "keep"
+ },
+ "tatoeba:344086": {
+  "verdict": "keep"
+ },
+ "tatoeba:436534": {
+  "verdict": "keep"
+ },
+ "tatoeba:465056": {
+  "verdict": "keep"
+ },
+ "tatoeba:527265": {
+  "verdict": "keep"
+ },
+ "tatoeba:573180": {
+  "verdict": "keep"
+ },
+ "tatoeba:644925": {
+  "verdict": "keep"
+ },
+ "tatoeba:699078": {
+  "verdict": "keep"
+ },
+ "tatoeba:738315": {
+  "verdict": "keep"
+ },
+ "tatoeba:861841": {
+  "verdict": "keep"
+ },
+ "tatoeba:896646": {
+  "verdict": "keep"
+ },
+ "tatoeba:966276": {
+  "verdict": "keep"
+ },
+ "tatoeba:1054447": {
+  "verdict": "keep"
+ },
+ "tatoeba:1104183": {
+  "verdict": "keep"
+ },
+ "tatoeba:1136440": {
+  "verdict": "keep"
+ },
+ "tatoeba:1176388": {
+  "verdict": "keep"
+ },
+ "tatoeba:1205074": {
+  "verdict": "keep"
+ },
+ "tatoeba:1263657": {
+  "verdict": "keep"
+ },
+ "tatoeba:1285077": {
+  "verdict": "keep"
+ },
+ "tatoeba:1306121": {
+  "verdict": "keep"
+ },
+ "tatoeba:1332558": {
+  "verdict": "keep"
+ },
+ "tatoeba:1424422": {
+  "verdict": "keep"
+ },
+ "tatoeba:1452719": {
+  "verdict": "keep"
+ },
+ "tatoeba:1496974": {
+  "verdict": "keep"
+ },
+ "tatoeba:1530576": {
+  "verdict": "keep"
+ },
+ "tatoeba:1642982": {
+  "verdict": "keep"
+ },
+ "tatoeba:1683461": {
+  "verdict": "keep"
+ },
+ "tatoeba:1702537": {
+  "verdict": "keep"
+ },
+ "tatoeba:1728836": {
+  "verdict": "off-usage",
+  "why": "Duerme here is a tú imperative, not an indicative present form, so the usage rule misleads."
+ },
+ "tatoeba:1775185": {
+  "verdict": "keep"
+ },
+ "tatoeba:1832283": {
+  "verdict": "keep"
+ },
+ "tatoeba:1898701": {
+  "verdict": "keep"
+ },
+ "tatoeba:1976612": {
+  "verdict": "keep"
+ },
+ "tatoeba:2084671": {
+  "verdict": "keep"
+ },
+ "tatoeba:2134763": {
+  "verdict": "keep"
+ },
+ "tatoeba:2184080": {
+  "verdict": "keep"
+ },
+ "tatoeba:2254011": {
+  "verdict": "keep"
+ },
+ "tatoeba:2270040": {
+  "verdict": "keep"
+ },
+ "tatoeba:2386904": {
+  "verdict": "keep"
+ },
+ "tatoeba:2607309": {
+  "verdict": "keep"
+ },
+ "tatoeba:2741101": {
+  "verdict": "keep"
+ },
+ "tatoeba:2943169": {
+  "verdict": "keep"
+ },
+ "tatoeba:3104531": {
+  "verdict": "keep"
+ },
+ "tatoeba:3263503": {
+  "verdict": "keep"
+ },
+ "tatoeba:3627576": {
+  "verdict": "keep"
+ },
+ "tatoeba:3778440": {
+  "verdict": "keep"
+ },
+ "tatoeba:3978823": {
+  "verdict": "keep"
+ },
+ "tatoeba:4329333": {
+  "verdict": "keep"
+ },
+ "tatoeba:4453861": {
+  "verdict": "keep"
+ },
+ "tatoeba:4554964": {
+  "verdict": "off-usage",
+  "why": "Deja is an imperative, not an indicative present form."
+ },
+ "tatoeba:4986397": {
+  "verdict": "keep"
+ },
+ "tatoeba:5115483": {
+  "verdict": "keep"
+ },
+ "tatoeba:5221993": {
+  "verdict": "keep"
+ },
+ "tatoeba:6034543": {
+  "verdict": "keep"
+ },
+ "tatoeba:6584339": {
+  "verdict": "keep"
+ },
+ "tatoeba:6683712": {
+  "verdict": "off-usage",
+  "why": "Consigue is an imperative here, not an indicative present form."
+ },
+ "tatoeba:6819279": {
+  "verdict": "keep"
+ },
+ "tatoeba:7068997": {
+  "verdict": "keep"
+ },
+ "tatoeba:7585646": {
+  "verdict": "keep"
+ },
+ "tatoeba:7916696": {
+  "verdict": "keep"
+ },
+ "tatoeba:7971936": {
+  "verdict": "keep"
+ },
+ "tatoeba:8302584": {
+  "verdict": "keep"
+ },
+ "tatoeba:8693817": {
+  "verdict": "keep"
+ },
+ "tatoeba:9038588": {
+  "verdict": "keep"
+ },
+ "tatoeba:9445742": {
+  "verdict": "keep"
+ },
+ "tatoeba:9706825": {
+  "verdict": "keep"
+ },
+ "tatoeba:9969791": {
+  "verdict": "keep"
+ },
+ "tatoeba:10192200": {
+  "verdict": "off-usage",
+  "why": "Baja is an imperative, not an indicative present form."
+ },
+ "tatoeba:10518780": {
+  "verdict": "english",
+  "why": "English says 'I will deal with her' (future); Spanish is present reflexive and means something else."
+ },
+ "tatoeba:10719955": {
+  "verdict": "keep"
+ },
+ "tatoeba:10951200": {
+  "verdict": "keep"
+ },
+ "tatoeba:12021713": {
+  "verdict": "keep"
+ },
+ "tatoeba:12599623": {
+  "verdict": "keep"
+ },
+ "tatoeba:13009157": {
+  "verdict": "keep"
+ },
+ "tatoeba:13649262": {
+  "verdict": "keep"
+ },
+ "tatoeba:13844056": {
+  "verdict": "keep"
+ },
+ "claude:9240e6b3f8f1": {
+  "verdict": "keep"
+ },
+ "claude:47ccbddb0f34": {
+  "verdict": "keep"
+ },
+ "claude:061473673f26": {
+  "verdict": "keep"
+ },
+ "claude:93af6e0d77bd": {
+  "verdict": "keep"
+ },
+ "claude:a8bddad981b5": {
+  "verdict": "keep"
+ },
+ "claude:4b4f8f3e6c56": {
+  "verdict": "keep"
+ },
+ "claude:fcf80befade9": {
+  "verdict": "keep"
+ },
+ "claude:2c93f2d7712e": {
+  "verdict": "keep"
+ },
+ "claude:1838fa5f1a4f": {
+  "verdict": "keep"
+ },
+ "claude:1ed7ba692a10": {
+  "verdict": "keep"
+ },
+ "claude:d87bb788d5e8": {
+  "verdict": "keep"
+ },
+ "claude:628e9541e3b6": {
+  "verdict": "keep"
+ },
+ "claude:2b08676df5d6": {
+  "verdict": "keep"
+ },
+ "claude:2da877a6453b": {
+  "verdict": "keep"
+ },
+ "claude:503d63cc3444": {
+  "verdict": "keep"
+ },
+ "claude:48c29d4da1e0": {
+  "verdict": "keep"
+ },
+ "claude:9446c3d266ba": {
+  "verdict": "keep"
+ },
+ "claude:02b40078deb1": {
+  "verdict": "keep"
+ },
+ "claude:6b7fd3f6fb25": {
+  "verdict": "keep"
+ },
+ "claude:0385c3072aaa": {
+  "verdict": "keep"
+ }
+}

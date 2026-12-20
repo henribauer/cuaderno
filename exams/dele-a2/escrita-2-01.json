@@ -1,0 +1,27 @@
+{
+ "id": "escrita-2-01",
+ "part": "escrita-2",
+ "title": "Un fin de semana o una biografía",
+ "tasks": [
+  {
+   "label": "Opción A: un fin de semana especial",
+   "steps": [
+    "Diga cuándo fue y dónde estuvo.",
+    "Explique con quién estuvo.",
+    "Cuente qué hizo.",
+    "Diga por qué le gustó tanto."
+   ],
+   "model": "El mejor fin de semana de este año fue en mayo, cuando fui a Lisboa con mis dos mejores amigos. Llegamos el viernes por la noche en tren y nos quedamos en un hotel pequeño del centro. El sábado paseamos por el barrio de Alfama, comimos pescado y por la noche escuchamos música en un bar. Me gustó mucho porque la ciudad es preciosa y lo pasamos muy bien juntos."
+  },
+  {
+   "label": "Opción B: la vida de Frida Kahlo",
+   "input": "Frida Kahlo. 1907: nace en Coyoacán (México). 1925: tiene un accidente de autobús muy grave. En la cama, empieza a pintar. 1929: se casa con el pintor Diego Rivera. 1939: expone sus cuadros en París. 1954: muere en Coyoacán.",
+   "steps": [
+    "Escriba la biografía de Frida Kahlo con estos datos.",
+    "Use los tiempos del pasado.",
+    "Diga qué le parece su vida."
+   ],
+   "model": "Frida Kahlo nació en 1907 en Coyoacán, en México. En 1925, cuando tenía dieciocho años, tuvo un accidente de autobús muy grave y pasó muchos meses en la cama. Allí empezó a pintar, sobre todo cuadros de sí misma. En 1929 se casó con el pintor Diego Rivera. Diez años después expuso sus cuadros en París. Murió en 1954 en Coyoacán. Para mí, fue una mujer muy valiente y una gran artista."
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+/* Sign-in and Settings (20261206): one column of labelled fields, the site's own buttons. Tokens only. */
+.account { max-width: var(--measure); }
+.account h2 { margin: var(--space-7) 0 var(--space-3); font: 700 var(--text-3)/1.2 var(--font-read); }
+.account h2:first-child { margin-top: 0; }
+.account p { margin: 0 0 var(--space-4); }
+.muted { color: var(--ink-muted); font-size: var(--text-1); }
+.field { display: grid; gap: var(--space-2); margin-bottom: var(--space-5); }
+.field label { font-weight: 600; }
+.field input {
+  min-height: 44px; padding: var(--space-2) var(--space-3); font: inherit; color: var(--ink); background: var(--paper);
+  border: var(--line-control) solid var(--ink); border-radius: var(--radius-key);
+}
+.field input:focus-visible { outline: var(--focus-width) solid var(--ink); outline-offset: 2px; }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-4); align-items: center; }
+.status { min-height: 1.4em; margin: var(--space-4) 0 0; }
+.status[data-kind="error"] { font-weight: 600; }
+.keys { border-bottom: var(--line-tile) solid var(--ink); }
+.keyrow { padding: var(--space-5) 0 var(--space-3); border-top: var(--line-tile) solid var(--ink); }
+.keyrow .field { margin-bottom: var(--space-4); }
+.keyrow h3 { margin: 0 0 var(--space-2); font-size: var(--text-2); }
+.saved { font-family: var(--font-mono); }
+.sources dt { font-weight: 700; margin-top: var(--space-4); }
+.sources dd { margin: var(--space-1) 0 0; }
+.account a:not(.btn):not(.flag) { color: var(--ink); text-underline-offset: .15em; }
+
+/* 20261208: the daily goal and its reminder */
+.choices { display: grid; gap: var(--space-2); margin: 0 0 var(--space-5); padding: 0; border: 0; }
+.choices legend { margin-bottom: var(--space-2); padding: 0; font-weight: 600; }
+.choices label { display: flex; align-items: center; gap: var(--space-3); min-height: 44px; }
+.choices input { width: 22px; height: 22px; margin: 0; accent-color: var(--ink); }
+.account .sub { margin: var(--space-6) 0 var(--space-2); font-size: var(--text-2); }
+.reminder { align-items: flex-end; }
+.reminder .field { margin-bottom: 0; }
+.reminder .btn { margin-bottom: var(--offset); }

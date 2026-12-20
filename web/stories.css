@@ -1,0 +1,70 @@
+/* Stories (ticket 103). Builds on lessons.css (.next, .pill) and base.css (.btn, kbd); tokens only. Spanish text in Literata. */
+.topic { margin: var(--space-6) 0 var(--space-3); font: 600 var(--text-1)/var(--leading-ui) var(--font-mono); text-transform: uppercase; letter-spacing: .08em; }
+.texts { margin: 0; padding: 0; list-style: none; border: var(--line-tile) solid var(--ink); border-radius: var(--radius-tile); background: var(--paper); }
+.texts li { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-4); min-height: 44px; padding: var(--space-3) var(--space-4); }
+.texts li + li { border-top: var(--line-tile) solid var(--ink); }
+.texts a { flex: 1 1 12em; min-width: 0; padding: var(--space-2) 0; color: var(--ink); font: 600 var(--text-3)/var(--leading-ui) var(--font-read); text-decoration: underline; text-underline-offset: .15em; }
+.texts a:hover { text-decoration-thickness: 3px; }
+.texts a::after { content: ""; position: absolute; inset: 0; }   /* the whole row opens the text */
+.texts .meta { color: var(--ink-muted); font-size: var(--text-1); }
+.back { display: inline-flex; align-items: center; min-height: 44px; margin: 0 0 var(--space-4); color: var(--ink); text-underline-offset: .15em; }
+.title { margin: 0 0 var(--space-2); font: 800 var(--text-6)/var(--leading-display) var(--font-read); }
+.sub { margin: 0 0 var(--space-5); color: var(--ink-muted); }
+.lines { margin: 0 calc(var(--space-2) * -1) var(--space-5); font: 400 var(--text-4)/var(--leading-read) var(--font-read); max-width: var(--measure); }
+.lines p { margin: 0 0 var(--space-3); padding: 0 var(--space-2); }
+.lines .who { display: block; margin: 0; color: var(--ink-muted); font: 600 var(--text-1)/var(--leading-ui) var(--font-ui); }
+.lines .is-answer { background: var(--tile-azulejo); border-radius: 2px; }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-4); margin: 0 0 var(--space-5); }
+.actions .back { margin: 0; }   /* beside a button, as after a dialogue (ticket 106) */
+.q { margin: 0 0 var(--space-5); max-width: var(--measure); }
+.q h2 { margin: 0 0 var(--space-4); font: 800 var(--text-4)/1.2 var(--font-read); }
+.q h2:focus, .title:focus { outline: none; }   /* headings take focus only to move the reader; they are not controls */
+.q .opts { display: flex; flex-direction: column; gap: var(--space-4); margin: 0 0 var(--space-4); }
+.q .opts .btn { display: block; }
+.q .opts .btn__face { justify-content: space-between; text-align: left; font: 400 var(--text-3)/var(--leading-ui) var(--font-read); }
+.q .opts .btn__face > span { flex: 1; }
+.q .opts .is-pick .btn__face { box-shadow: inset 0 0 0 var(--line-control) var(--ink); }   /* your pick: a ring, not a colour */
+.q .opts .is-right .btn__face { background: var(--tile-olive); }
+.q .opts .is-wrong .btn__face { background: var(--tile-almagre); }
+.q .opts button:disabled { opacity: 1; }
+.q .verdict { margin: 0 0 var(--space-3); font-weight: 700; }
+.q .verdict:focus { outline: none; }   /* focused only so it is read first */
+.q .quote { margin: 0 0 var(--space-4); }
+.q .quote [lang] { font-family: var(--font-read); }
+@media (max-width: 719px) { .q .opts .btn { margin-right: var(--offset); } .lines { font-size: var(--text-3); } }   /* a longer line on a phone (design review 103) */
+@media (prefers-reduced-motion: no-preference) { .q.is-in { animation: q-in var(--dur-card) var(--ease); } }
+@keyframes q-in { from { opacity: 0; transform: translateY(6px); } }
+/* Ticket 104: a word to tap, plain as text; the underline is a hint (dotted: a gloss exists; solid: in Words). */
+.hint { margin: 0 0 var(--space-3); color: var(--ink-muted); font-size: var(--text-1); }
+.word { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: none; text-underline-offset: .15em; }
+.word.has-gloss { text-decoration: underline dotted 1px; }
+.word.is-added { text-decoration: underline solid 2px; }
+.word:focus-visible { outline-offset: 0; text-decoration-line: underline; }   /* the line only: a gloss's dots and a saved word's 2px stay (review 104) */
+@media (hover: hover) { .word:hover { text-decoration-line: underline; } }
+@media (pointer: coarse) { .word { padding: .3em .1em; margin-block: -.3em; margin-inline: -.1em; } }
+.wordcard { display: flex; flex-direction: column; gap: var(--space-2); max-width: var(--measure); margin: var(--space-2) var(--space-2) var(--space-3); padding: var(--space-3) var(--space-4); border: var(--line-tile) solid var(--ink); border-radius: var(--radius-tile); background: var(--tile-azulejo); font: 400 var(--text-2)/var(--leading-ui) var(--font-ui); }
+.wordcard p { margin: 0; padding: 0; overflow-wrap: anywhere; }   /* not .lines p's padding: the card sits inside the lines */
+.wordcard__word { font: 800 var(--text-3)/1.2 var(--font-read); }
+.wordcard__note { color: var(--ink-muted); font-size: var(--text-1); }
+/* Ticket 105: the player stays in reach while the text scrolls; a quiet play button per line in a gutter; the spoken line gets a bar,
+   not a tint: olive already means a right answer, and a tint on paper is too faint to read (design review 105). */
+.player { position: sticky; top: 0; z-index: 1; display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-4); margin: 0 0 var(--space-4); padding: var(--space-3) 0 var(--space-2); background: var(--paper); }
+.player__play .btn__face { min-width: 6.5em; justify-content: center; }   /* Play and Pause the same width: Slow doesn't jump */
+.player [aria-pressed="true"] .btn__face { box-shadow: inset 0 0 0 var(--line-control) var(--ink); }   /* Slow is on: a ring, as #mute in Words */
+.player__progress { margin: 0; color: var(--ink-muted); font-size: var(--text-1); }
+.player__status { flex-basis: 100%; margin: 0; font-size: var(--text-2); }   /* its own row, at reading size: often the only answer to a silent Play */
+.lines p { scroll-margin-bottom: var(--space-5); box-shadow: inset 0 0 0 transparent; transition: box-shadow var(--dur-verdict); }
+:root:has(.player:not([hidden])) { scroll-padding-top: 8rem; }   /* focus, follow and anchors stay clear of the sticky player (design review 105) */
+.lines .is-speaking { box-shadow: inset 4px 0 0 var(--ink); }
+.lines .row { display: grid; grid-template-columns: 28px 1fr; column-gap: var(--space-2); }
+.lines .who { padding-left: calc(28px + var(--space-2)); }   /* the speaker stands over the text, not over the button */
+.linebtn { position: relative; align-self: start; padding: 0; border: 0; background: none; color: var(--ink-muted); font: inherit; font-size: .6em; line-height: calc(var(--leading-read) / .6); cursor: pointer; }   /* one text row tall: the glyph sits on the first row */
+.linebtn::after { content: ""; position: absolute; inset: -6px -4px -6px -12px; }   /* a 44 px target without widening the gutter */
+.linebtn[aria-label^="Stop"] { color: var(--ink); }
+@media (hover: hover) { .linebtn:hover { color: var(--ink); } }   /* no hover left dark after a tap */
+.linebtn:focus-visible { outline-offset: 0; }
+.lines .nowrap { white-space: nowrap; }
+@media (max-width: 719px) {   /* the progress keeps its own row, so "loading the voice…" never moves the text (design review 105) */
+  .player__progress { flex-basis: 100%; min-height: calc(var(--text-1) * var(--leading-ui)); }
+  :root:has(.player:not([hidden])) { scroll-padding-top: 11rem; }
+}

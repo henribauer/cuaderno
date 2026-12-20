@@ -1,0 +1,1122 @@
+{
+  "tatoeba:181028": {
+    "verdict": "keep"
+  },
+  "tatoeba:332760": {
+    "verdict": "reorder",
+    "why": "Tiles split '很 | 多事 | 要 | 做', a non-word."
+  },
+  "tatoeba:336501": {
+    "verdict": "off-usage",
+    "why": "想要的 is a verb clause + 的 ('what I want'), not an owner with the thing left out, so the hint 'the thing owned is clear' d"
+  },
+  "tatoeba:344213": {
+    "verdict": "keep"
+  },
+  "tatoeba:345688": {
+    "verdict": "reorder",
+    "why": "今天 can also go first: 今天我有很多事要做."
+  },
+  "tatoeba:399944": {
+    "verdict": "keep"
+  },
+  "tatoeba:426881": {
+    "verdict": "keep"
+  },
+  "tatoeba:437743": {
+    "verdict": "reorder",
+    "why": "The tiles split 工作 as '多工 | 作' and 很多 as '很 | 多工', which is nonsense to build from. The English 'had' is also past tense"
+  },
+  "tatoeba:472404": {
+    "verdict": "keep"
+  },
+  "tatoeba:472590": {
+    "verdict": "off-usage",
+    "why": "Near-repeat: Same template as 她有很多事要做 (tatoeba:332760)."
+  },
+  "tatoeba:479053": {
+    "verdict": "keep"
+  },
+  "tatoeba:782106": {
+    "verdict": "keep"
+  },
+  "tatoeba:816367": {
+    "verdict": "keep"
+  },
+  "tatoeba:1175767": {
+    "verdict": "twin",
+    "why": "Without a subject, 是这里吗 is an equally natural reading of 'Is it here?'."
+  },
+  "tatoeba:1311790": {
+    "verdict": "keep"
+  },
+  "tatoeba:1786136": {
+    "verdict": "keep"
+  },
+  "tatoeba:3378127": {
+    "verdict": "keep"
+  },
+  "tatoeba:3378278": {
+    "verdict": "keep"
+  },
+  "tatoeba:3378286": {
+    "verdict": "keep"
+  },
+  "tatoeba:3537983": {
+    "verdict": "english",
+    "why": "'Who do you live with?' is a free paraphrase; zh asks 'who all is in your home' and the learner can't see 有 or 都 from it"
+  },
+  "tatoeba:3586025": {
+    "verdict": "keep"
+  },
+  "tatoeba:4463426": {
+    "verdict": "english",
+    "why": "en is negative (Isn't that mine?) but zh has no negation."
+  },
+  "tatoeba:5549988": {
+    "verdict": "keep"
+  },
+  "tatoeba:5581771": {
+    "verdict": "keep"
+  },
+  "tatoeba:5630391": {
+    "verdict": "off-usage",
+    "why": "Near-repeat: Nearly the same as 我也在这里 (row 64)."
+  },
+  "tatoeba:5663588": {
+    "verdict": "off-usage",
+    "why": "这是你要的 is a verb clause + 的 ('what you want'), not an owned thing; the hint 'thing owned' doesn't explain it and the rela"
+  },
+  "tatoeba:5673830": {
+    "verdict": "keep"
+  },
+  "tatoeba:5819741": {
+    "verdict": "reorder",
+    "why": "Tiles split mid-word as '多时 | 间', so the learner sees a non-word."
+  },
+  "tatoeba:6051015": {
+    "verdict": "keep"
+  },
+  "tatoeba:6055432": {
+    "verdict": "keep"
+  },
+  "tatoeba:6109333": {
+    "verdict": "off-usage",
+    "why": "Same verb clause + 的 'what I want' pattern, with nothing owned."
+  },
+  "tatoeba:6728904": {
+    "verdict": "keep"
+  },
+  "tatoeba:6850351": {
+    "verdict": "keep"
+  },
+  "tatoeba:7767612": {
+    "verdict": "keep"
+  },
+  "tatoeba:7767738": {
+    "verdict": "keep"
+  },
+  "tatoeba:7768155": {
+    "verdict": "off-usage",
+    "why": "Near-repeat: Nearly the same as 他在这里 (row 65)."
+  },
+  "tatoeba:7837566": {
+    "verdict": "keep"
+  },
+  "tatoeba:8686674": {
+    "verdict": "keep"
+  },
+  "tatoeba:8932005": {
+    "verdict": "keep"
+  },
+  "tatoeba:8936287": {
+    "verdict": "keep"
+  },
+  "tatoeba:9401141": {
+    "verdict": "reorder",
+    "why": "现在我没有时间 is equally correct."
+  },
+  "tatoeba:10484374": {
+    "verdict": "keep"
+  },
+  "tatoeba:11902437": {
+    "verdict": "keep"
+  },
+  "tatoeba:13890622": {
+    "verdict": "off-usage",
+    "why": "Bare 那 as a place word (no 儿 or 里) is non-standard, and the lesson only uses 这里, 这儿 and 哪儿; the English 'out there' also"
+  },
+  "tatoeba:14063166": {
+    "verdict": "keep"
+  },
+  "tatoeba:332734": {
+    "verdict": "off-usage",
+    "why": "Same 'what you want to do' clause + 的 pattern, with nothing owned."
+  },
+  "tatoeba:333352": {
+    "verdict": "keep"
+  },
+  "tatoeba:333921": {
+    "verdict": "keep"
+  },
+  "tatoeba:334779": {
+    "verdict": "keep"
+  },
+  "tatoeba:351232": {
+    "verdict": "off-usage",
+    "why": "Past A1: The 一点儿...也没有 emphatic-negation pattern is HSK 3, not taught here."
+  },
+  "tatoeba:379465": {
+    "verdict": "off-usage",
+    "why": "Near-repeat: It is the earlier row 我有很多朋友帮我 without the last clause."
+  },
+  "tatoeba:382503": {
+    "verdict": "keep"
+  },
+  "tatoeba:397549": {
+    "verdict": "keep"
+  },
+  "tatoeba:408165": {
+    "verdict": "keep"
+  },
+  "tatoeba:408237": {
+    "verdict": "keep"
+  },
+  "tatoeba:432313": {
+    "verdict": "keep"
+  },
+  "tatoeba:432317": {
+    "verdict": "keep"
+  },
+  "tatoeba:463850": {
+    "verdict": "keep"
+  },
+  "tatoeba:465860": {
+    "verdict": "keep"
+  },
+  "tatoeba:480581": {
+    "verdict": "off-usage",
+    "why": "Near-repeat: Same as 她有很多钱 (tatoeba:408237) with 他 for 她."
+  },
+  "tatoeba:677470": {
+    "verdict": "keep"
+  },
+  "tatoeba:687042": {
+    "verdict": "keep"
+  },
+  "tatoeba:811296": {
+    "verdict": "keep"
+  },
+  "tatoeba:1050443": {
+    "verdict": "keep"
+  },
+  "tatoeba:1316923": {
+    "verdict": "keep"
+  },
+  "tatoeba:1428150": {
+    "verdict": "off-usage",
+    "why": "Past A1: The emphatic 一个…都没有 pattern is not taught here, and tiles could also make 一个朋友她都没有."
+  },
+  "tatoeba:1746054": {
+    "verdict": "keep"
+  },
+  "tatoeba:1862234": {
+    "verdict": "keep"
+  },
+  "tatoeba:1862268": {
+    "verdict": "off-usage",
+    "why": "Near-repeat: Nearly the same as 他没有很多钱 (row 4); the English also switches to past 'had'."
+  },
+  "tatoeba:2113917": {
+    "verdict": "keep"
+  },
+  "tatoeba:2383441": {
+    "verdict": "keep"
+  },
+  "tatoeba:5640763": {
+    "verdict": "english",
+    "why": "'the horse' implies a specific horse, but 有 + bare 马 is indefinite and plural-neutral: 'They have horses / a horse'."
+  },
+  "tatoeba:6055121": {
+    "verdict": "keep"
+  },
+  "tatoeba:6318533": {
+    "verdict": "keep"
+  },
+  "tatoeba:7774787": {
+    "verdict": "reorder",
+    "why": "Tile '这不' is not a word and hides 是."
+  },
+  "tatoeba:8589662": {
+    "verdict": "off-usage",
+    "why": "Near-repeat: Same as 我没有钱 (tatoeba:687042) plus 现在."
+  },
+  "tatoeba:10062410": {
+    "verdict": "reorder",
+    "why": "今天我没有时间去那里了 is equally correct."
+  },
+  "tatoeba:10192320": {
+    "verdict": "keep"
+  },
+  "tatoeba:10895479": {
+    "verdict": "keep"
+  },
+  "tatoeba:10972063": {
+    "verdict": "keep"
+  },
+  "tatoeba:13839315": {
+    "verdict": "keep"
+  },
+  "tatoeba:330581": {
+    "verdict": "off-usage",
+    "why": "The lesson (L26, L35) says family drops 的 (我妈妈); keeping it 'sounds distant'."
+  },
+  "tatoeba:332480": {
+    "verdict": "off-usage",
+    "why": "The noun is missing ('dozens of them' has no referent), 打 'dozen' is rare, and this is a context-dependent sentence with"
+  },
+  "tatoeba:333605": {
+    "verdict": "keep"
+  },
+  "tatoeba:334564": {
+    "verdict": "off-usage",
+    "why": "Past A1: The 没有 + noun + bare verb ('no house to live in') pattern is B1."
+  },
+  "tatoeba:383300": {
+    "verdict": "keep"
+  },
+  "tatoeba:450978": {
+    "verdict": "keep"
+  },
+  "tatoeba:471395": {
+    "verdict": "keep"
+  },
+  "tatoeba:710294": {
+    "verdict": "keep"
+  },
+  "tatoeba:771082": {
+    "verdict": "keep"
+  },
+  "tatoeba:784055": {
+    "verdict": "keep"
+  },
+  "tatoeba:795360": {
+    "verdict": "english",
+    "why": "'She and hers are all very well' is garbled; it should say 'She and her family are all well'."
+  },
+  "tatoeba:1068400": {
+    "verdict": "english",
+    "why": "这边 means 'here/this side' but en says 'there'."
+  },
+  "tatoeba:1490506": {
+    "verdict": "off-usage",
+    "why": "Past A1: The same 没有 + noun + verb phrase pattern ('friends to play with'), past A1."
+  },
+  "tatoeba:1943925": {
+    "verdict": "off-usage",
+    "why": "Family noun with 的; the lesson's norm is no 的."
+  },
+  "tatoeba:2200473": {
+    "verdict": "keep"
+  },
+  "tatoeba:2241811": {
+    "verdict": "off-usage",
+    "why": "Near-repeat: Same sentence as 她一个朋友都没有 with only the pronoun changed, and the same untaught 一个…都 pattern."
+  },
+  "tatoeba:2241812": {
+    "verdict": "off-usage",
+    "why": "Near-repeat: Nearly the same as 她没有真朋友 (tatoeba:1746054)."
+  },
+  "tatoeba:2437250": {
+    "verdict": "broken",
+    "why": "The question particle 么 is a non-standard spelling of 吗 and is read ma, but the pinyin says 'me'; the learner knows 吗."
+  },
+  "tatoeba:3467924": {
+    "verdict": "english",
+    "why": "面试 is mainly 'interview'; 'audition' is a rare secondary sense and misleads a learner."
+  },
+  "tatoeba:5903221": {
+    "verdict": "keep"
+  },
+  "tatoeba:5978356": {
+    "verdict": "reorder",
+    "why": "明天你在这里吗 is also correct with the same words."
+  },
+  "tatoeba:6055124": {
+    "verdict": "keep"
+  },
+  "tatoeba:6055154": {
+    "verdict": "keep"
+  },
+  "tatoeba:6956878": {
+    "verdict": "keep"
+  },
+  "tatoeba:7768285": {
+    "verdict": "keep"
+  },
+  "tatoeba:7781516": {
+    "verdict": "reorder",
+    "why": "他们现在有三个孩子 is also correct with the same words."
+  },
+  "tatoeba:8860204": {
+    "verdict": "keep"
+  },
+  "tatoeba:8866915": {
+    "verdict": "off-usage",
+    "why": "Near-repeat: Same as 我有好多朋友 (tatoeba:382503) with a different subject."
+  },
+  "tatoeba:9955919": {
+    "verdict": "keep"
+  },
+  "tatoeba:9959099": {
+    "verdict": "keep"
+  },
+  "tatoeba:10059138": {
+    "verdict": "off-usage",
+    "why": "A subjectless 有朋友 as topic plus 就是, while the hint says 有 'needs no 是', so the sentence contradicts its own hint and is "
+  },
+  "tatoeba:11046616": {
+    "verdict": "keep"
+  },
+  "tatoeba:12169790": {
+    "verdict": "keep"
+  },
+  "tatoeba:12349306": {
+    "verdict": "keep"
+  },
+  "tatoeba:12888795": {
+    "verdict": "keep"
+  },
+  "tatoeba:13834041": {
+    "verdict": "keep"
+  },
+  "tatoeba:333126": {
+    "verdict": "keep"
+  },
+  "tatoeba:333632": {
+    "verdict": "off-usage",
+    "why": "ASCII comma and question mark inside a Chinese sentence, unlike the full-width punctuation elsewhere."
+  },
+  "tatoeba:334276": {
+    "verdict": "off-usage",
+    "why": "This is the right idea (yours), but 的 is mid-sentence while the hint says the sentence 'ends on the linking word'. Low s"
+  },
+  "tatoeba:335327": {
+    "verdict": "keep"
+  },
+  "tatoeba:345800": {
+    "verdict": "keep"
+  },
+  "tatoeba:397356": {
+    "verdict": "reorder",
+    "why": "The tile '个人' wrongly merges 个 + 人 into the word 个人 ('individual'), which misleads on tap."
+  },
+  "tatoeba:408894": {
+    "verdict": "keep"
+  },
+  "tatoeba:409665": {
+    "verdict": "off-usage",
+    "why": "最好的 is an adjective + 的 ('the best one'), not possession."
+  },
+  "tatoeba:469250": {
+    "verdict": "off-usage",
+    "why": "Near-repeat: Same frame as 他有三个女儿 (row 36) with only the noun changed."
+  },
+  "tatoeba:526544": {
+    "verdict": "keep"
+  },
+  "tatoeba:679442": {
+    "verdict": "keep"
+  },
+  "tatoeba:710299": {
+    "verdict": "keep"
+  },
+  "tatoeba:726748": {
+    "verdict": "keep"
+  },
+  "tatoeba:736511": {
+    "verdict": "off-usage",
+    "why": "Past A1: 没有 + N + 可 + verb is a literary pattern well past A1; en is also past tense."
+  },
+  "tatoeba:745160": {
+    "verdict": "keep"
+  },
+  "tatoeba:758030": {
+    "verdict": "keep"
+  },
+  "tatoeba:782110": {
+    "verdict": "keep"
+  },
+  "tatoeba:788585": {
+    "verdict": "keep"
+  },
+  "tatoeba:804887": {
+    "verdict": "keep"
+  },
+  "tatoeba:834495": {
+    "verdict": "off-usage",
+    "why": "The lesson drops 的 with 家 (L31, L35). The sentence also uses 找不到, which is untaught."
+  },
+  "tatoeba:1278683": {
+    "verdict": "keep"
+  },
+  "tatoeba:1335313": {
+    "verdict": "off-usage",
+    "why": "Past A1: 只要…都 is well past A1, and 没有肉 means 'there is no meat', not 'don't have'."
+  },
+  "tatoeba:1440499": {
+    "verdict": "keep"
+  },
+  "tatoeba:1445923": {
+    "verdict": "english",
+    "why": "The zh is literally 'Don't they have a heart?', and 'Are they heartless?' is a figurative paraphrase that hides 没有 'don'"
+  },
+  "tatoeba:1445924": {
+    "verdict": "keep"
+  },
+  "tatoeba:1573098": {
+    "verdict": "off-usage",
+    "why": "It ends in an ASCII '.' instead of '。', which shows in both the gap and the answer line."
+  },
+  "tatoeba:1691786": {
+    "verdict": "keep"
+  },
+  "tatoeba:1824158": {
+    "verdict": "off-usage",
+    "why": "Near-repeat: Same frame as 他有三个姐姐 (row 42), and the set already has about seven 'S有N个kin' rows."
+  },
+  "tatoeba:1878426": {
+    "verdict": "english",
+    "why": "en is past/counterfactual ('would have liked... didn't have'); zh is present 'I want to go with you but I don't have tim"
+  },
+  "tatoeba:1890391": {
+    "verdict": "keep"
+  },
+  "tatoeba:2002972": {
+    "verdict": "keep"
+  },
+  "tatoeba:2078356": {
+    "verdict": "keep"
+  },
+  "tatoeba:2144004": {
+    "verdict": "keep"
+  },
+  "tatoeba:2174231": {
+    "verdict": "off-usage",
+    "why": "Near-repeat: Nearly the same as 我没有四个姐妹 (row 11)."
+  },
+  "tatoeba:2185225": {
+    "verdict": "keep"
+  },
+  "tatoeba:2217670": {
+    "verdict": "keep"
+  },
+  "tatoeba:2318426": {
+    "verdict": "keep"
+  },
+  "tatoeba:3378202": {
+    "verdict": "off-usage",
+    "why": "最快的 is an adjective nominalised with 的; there is no owner, and the usage teaches 'owned thing already clear'."
+  },
+  "tatoeba:3586034": {
+    "verdict": "keep"
+  },
+  "tatoeba:4302120": {
+    "verdict": "keep"
+  },
+  "tatoeba:4765413": {
+    "verdict": "keep"
+  },
+  "tatoeba:5983570": {
+    "verdict": "off-usage",
+    "why": "Adjective + 的 ('the best one') is not owner + 的 and is not taught in the lesson."
+  },
+  "tatoeba:7798823": {
+    "verdict": "keep"
+  },
+  "tatoeba:8091335": {
+    "verdict": "reorder",
+    "why": "The tiles split 知道 as '不知 | 道'."
+  },
+  "tatoeba:8889571": {
+    "verdict": "keep"
+  },
+  "tatoeba:9419165": {
+    "verdict": "reorder",
+    "why": "我小时候没有自行车 is also correct with the same words."
+  },
+  "tatoeba:9453432": {
+    "verdict": "keep"
+  },
+  "tatoeba:9959058": {
+    "verdict": "off-usage",
+    "why": "Near-repeat: Same as 我知道他们在哪里 (tatoeba:7798823) with 想 added."
+  },
+  "tatoeba:9959071": {
+    "verdict": "off-usage",
+    "why": "The tiles split 知道 as '不知 | 道'; 什么时候 plus modal 要 ('should') is also a stretch."
+  },
+  "tatoeba:9969137": {
+    "verdict": "keep"
+  },
+  "tatoeba:10961150": {
+    "verdict": "keep"
+  },
+  "tatoeba:12169847": {
+    "verdict": "off-usage",
+    "why": "Family noun with 的, against the lesson's rule of thumb."
+  },
+  "tatoeba:12349307": {
+    "verdict": "keep"
+  },
+  "tatoeba:12420144": {
+    "verdict": "off-usage",
+    "why": "Past A1: The same 一点...也没有 emphatic pattern, past A1."
+  },
+  "tatoeba:13119020": {
+    "verdict": "off-usage",
+    "why": "Near-repeat: Nearly the same as 你爸爸在哪里？ (tatoeba:788585)."
+  },
+  "tatoeba:13189733": {
+    "verdict": "keep"
+  },
+  "tatoeba:13942570": {
+    "verdict": "keep"
+  },
+  "tatoeba:333472": {
+    "verdict": "off-usage",
+    "why": "Near-repeat: Same 你有 + how many + noun frame as 你有多少朋友 (tatoeba:784055), and it uses an ASCII '?'."
+  },
+  "tatoeba:334723": {
+    "verdict": "off-usage",
+    "why": "Past A1: It fronts the object and uses 都一样 for 'alike', past A1, and it also puts 的 on a family word."
+  },
+  "tatoeba:336587": {
+    "verdict": "keep"
+  },
+  "tatoeba:349550": {
+    "verdict": "off-usage",
+    "why": "Past A1: 如果...那...会怎样 is a hypothetical stack, and 没有 means 'without' here. The tiles also allow '那我们会怎样生活'."
+  },
+  "tatoeba:397368": {
+    "verdict": "keep"
+  },
+  "tatoeba:397386": {
+    "verdict": "keep"
+  },
+  "tatoeba:408232": {
+    "verdict": "off-usage",
+    "why": "This is the 'nobody + verb' pattern, not 'don't have'. The hint \"Don't have\" doesn't fit, and 没人 would also be right in "
+  },
+  "tatoeba:469482": {
+    "verdict": "off-usage",
+    "why": "The noun is left out, so 几包 hangs on context; 'packages' is a loose gloss for 包 (pack/bag)."
+  },
+  "tatoeba:471242": {
+    "verdict": "keep"
+  },
+  "tatoeba:478790": {
+    "verdict": "keep"
+  },
+  "tatoeba:493521": {
+    "verdict": "twin",
+    "why": "我们家是五口人 is common and fits 'Our family consists of five'; the hint 'which verb means have' also fits poorly."
+  },
+  "tatoeba:501542": {
+    "verdict": "reorder",
+    "why": "The tiles show '这不' as one tile, which is not a word the learner knows (the other 不是 rows use '不是')."
+  },
+  "tatoeba:517562": {
+    "verdict": "keep"
+  },
+  "tatoeba:524451": {
+    "verdict": "keep"
+  },
+  "tatoeba:526974": {
+    "verdict": "keep"
+  },
+  "tatoeba:530704": {
+    "verdict": "keep"
+  },
+  "tatoeba:563666": {
+    "verdict": "keep"
+  },
+  "tatoeba:707263": {
+    "verdict": "keep"
+  },
+  "tatoeba:710167": {
+    "verdict": "off-usage",
+    "why": "Near-repeat: Same sentence and same English as 您有很多书, with only 您 changed to 你们."
+  },
+  "tatoeba:719711": {
+    "verdict": "keep"
+  },
+  "tatoeba:760707": {
+    "verdict": "off-usage",
+    "why": "Family noun with 的, and 我妈妈 is the natural form."
+  },
+  "tatoeba:777060": {
+    "verdict": "off-usage",
+    "why": "Past A1: 应该...才对 is a pattern well past A1."
+  },
+  "tatoeba:790573": {
+    "verdict": "off-usage",
+    "why": "Near-repeat: It is 不是我的错 with the negation removed; there are four 的错 rows in this usage."
+  },
+  "tatoeba:805611": {
+    "verdict": "english",
+    "why": "'There is no knowing' means 'it can't be known'; the Chinese says 'nobody knows'."
+  },
+  "tatoeba:1399754": {
+    "verdict": "keep"
+  },
+  "tatoeba:1417581": {
+    "verdict": "off-usage",
+    "why": "一天 is a time span, not a place, so 'Place + 有' does not explain the blank; 十二月有三十一天 is the same pattern filed under you-"
+  },
+  "tatoeba:1502337": {
+    "verdict": "keep"
+  },
+  "tatoeba:1502338": {
+    "verdict": "keep"
+  },
+  "tatoeba:1780760": {
+    "verdict": "off-usage",
+    "why": "Past A1: 一点…都没有 is an emphatic-negation pattern past A1, and the tile order depends on it."
+  },
+  "tatoeba:1785932": {
+    "verdict": "off-usage",
+    "why": "在 is a preposition before 见 here, with 是 present; not 'to be at'."
+  },
+  "tatoeba:1966193": {
+    "verdict": "keep"
+  },
+  "tatoeba:2032311": {
+    "verdict": "keep"
+  },
+  "tatoeba:2043280": {
+    "verdict": "keep"
+  },
+  "tatoeba:2043281": {
+    "verdict": "off-usage",
+    "why": "Past A1: Same 一点…都没有 pattern, and it means 'no problem at all', not 'don't have'."
+  },
+  "tatoeba:2770007": {
+    "verdict": "keep"
+  },
+  "tatoeba:3493146": {
+    "verdict": "keep"
+  },
+  "tatoeba:3658530": {
+    "verdict": "keep"
+  },
+  "tatoeba:4408164": {
+    "verdict": "off-usage",
+    "why": "Past A1: 对谁都 'for anyone' is past A1, and 事 is glossed as 'event'."
+  },
+  "tatoeba:4831137": {
+    "verdict": "english",
+    "why": "zh 有 is present 'have'; en says 'had' (past)."
+  },
+  "tatoeba:4972523": {
+    "verdict": "keep"
+  },
+  "tatoeba:5389739": {
+    "verdict": "keep"
+  },
+  "tatoeba:5464708": {
+    "verdict": "off-usage",
+    "why": "Near-repeat: Identical to 他有二十个孩子。 except for the missing full stop."
+  },
+  "tatoeba:5762990": {
+    "verdict": "off-usage",
+    "why": "这里的人们 is a place modifier, not an owner-owned relation."
+  },
+  "tatoeba:5856756": {
+    "verdict": "keep"
+  },
+  "tatoeba:9409428": {
+    "verdict": "off-usage",
+    "why": "Same 没有人 + verb pattern ('no one answered'), not possession. The hint doesn't fit, and 没人 would also fit."
+  },
+  "tatoeba:9415366": {
+    "verdict": "off-usage",
+    "why": "Near-repeat: A third version of 不是我的错; it also has the bad tile '这不' (see the other 这不 rows)."
+  },
+  "tatoeba:9501219": {
+    "verdict": "keep"
+  },
+  "tatoeba:9961348": {
+    "verdict": "keep"
+  },
+  "tatoeba:9980215": {
+    "verdict": "reorder",
+    "why": "Tiles read '三十 | 个人', which wrongly makes 个人 'individual' a word."
+  },
+  "tatoeba:10552170": {
+    "verdict": "keep"
+  },
+  "tatoeba:10895472": {
+    "verdict": "off-usage",
+    "why": "Family noun with 的, against the lesson's rule of thumb."
+  },
+  "tatoeba:10961151": {
+    "verdict": "keep"
+  },
+  "tatoeba:10966832": {
+    "verdict": "keep"
+  },
+  "tatoeba:11698455": {
+    "verdict": "off-usage",
+    "why": "Past A1: 这么 + 没有 + abstract noun ('insecure') is not the 'don't have' of the lesson."
+  },
+  "tatoeba:12687081": {
+    "verdict": "keep"
+  },
+  "tatoeba:136401": {
+    "verdict": "off-usage",
+    "why": "住在 is verb + 在 ('live at'), not the lesson's Subj. + 在 + Place."
+  },
+  "tatoeba:136598": {
+    "verdict": "off-usage",
+    "why": "This is 住在 (verb + 在), not the taught Subj + 在 + Place."
+  },
+  "tatoeba:332709": {
+    "verdict": "keep"
+  },
+  "tatoeba:333354": {
+    "verdict": "keep"
+  },
+  "tatoeba:333397": {
+    "verdict": "keep"
+  },
+  "tatoeba:335615": {
+    "verdict": "keep"
+  },
+  "tatoeba:347375": {
+    "verdict": "off-usage",
+    "why": "在 is a preposition before 工作, not the verb 'to be at'."
+  },
+  "tatoeba:391063": {
+    "verdict": "off-usage",
+    "why": "住在 is verb + 在 and the lesson never teaches it; the hint 'which verb says where…' points at 住, not 在."
+  },
+  "tatoeba:403709": {
+    "verdict": "keep"
+  },
+  "tatoeba:408838": {
+    "verdict": "keep"
+  },
+  "tatoeba:420630": {
+    "verdict": "off-usage",
+    "why": "Same 住在 pattern, not Subj. + 在 + Place."
+  },
+  "tatoeba:422951": {
+    "verdict": "keep"
+  },
+  "tatoeba:426297": {
+    "verdict": "keep"
+  },
+  "tatoeba:465918": {
+    "verdict": "keep"
+  },
+  "tatoeba:503098": {
+    "verdict": "twin-reorder",
+    "why": "我明天上课 is an equally natural way to say 'I have class tomorrow', so 上 fits the blank."
+  },
+  "tatoeba:659658": {
+    "verdict": "keep"
+  },
+  "tatoeba:677657": {
+    "verdict": "keep"
+  },
+  "tatoeba:677779": {
+    "verdict": "off-usage",
+    "why": "This is a clipped 'where are you from' with no owned thing, and the usage explanation does not fit."
+  },
+  "tatoeba:717195": {
+    "verdict": "off-usage",
+    "why": "This is 住在 again, not Subj + 在 + Place, and it embeds 没人知道."
+  },
+  "tatoeba:733154": {
+    "verdict": "keep"
+  },
+  "tatoeba:1121811": {
+    "verdict": "off-usage",
+    "why": "Same 住在 pattern, not 'Subj + 在 + Place'."
+  },
+  "tatoeba:1187419": {
+    "verdict": "off-usage",
+    "why": "住在 pattern again, inside an embedded question."
+  },
+  "tatoeba:1416248": {
+    "verdict": "reorder",
+    "why": "Tiles can also make 我们这个学期有两次考试, which has the same meaning and would be marked wrong."
+  },
+  "tatoeba:1636171": {
+    "verdict": "broken",
+    "why": "干 here is gān ('to concern'), but the pinyin says 'gàn', so dictation and the fix-style answer are wrong (cf. https://en"
+  },
+  "tatoeba:1659801": {
+    "verdict": "reorder",
+    "why": "Tiles split '名学 | 生', a non-word."
+  },
+  "tatoeba:1785990": {
+    "verdict": "off-usage",
+    "why": "在 is a preposition before a verb ('wait at'), not the main verb 'be at'."
+  },
+  "tatoeba:1888742": {
+    "verdict": "off-usage",
+    "why": "Same 住在 pattern, and nearly the same sentence as 你住在哪儿."
+  },
+  "tatoeba:2298454": {
+    "verdict": "keep"
+  },
+  "tatoeba:3378107": {
+    "verdict": "keep"
+  },
+  "tatoeba:3378109": {
+    "verdict": "off-usage",
+    "why": "Near-repeat: Nearly the same as 我们班有三十名学生 (tatoeba:1659801)."
+  },
+  "tatoeba:3378193": {
+    "verdict": "keep"
+  },
+  "tatoeba:3378249": {
+    "verdict": "off-usage",
+    "why": "在 + place before a verb ('work in China') is a coverb, not 'to be at'; the pattern is untaught."
+  },
+  "tatoeba:4761839": {
+    "verdict": "off-usage",
+    "why": "Family noun with 的; 给...打电话 is untaught."
+  },
+  "tatoeba:4761851": {
+    "verdict": "off-usage",
+    "why": "The lesson says to drop 的 with family (我妈妈), yet this row makes 的 mandatory on 妈妈."
+  },
+  "tatoeba:7768199": {
+    "verdict": "off-usage",
+    "why": "This is 住在 again, and it nearly repeats 他住在这里吗 (row 74)."
+  },
+  "tatoeba:7772409": {
+    "verdict": "keep"
+  },
+  "tatoeba:8806670": {
+    "verdict": "english",
+    "why": "'Brothers' drops 'older', while the lesson glosses 哥哥 as 'older brother(s)'."
+  },
+  "tatoeba:8924835": {
+    "verdict": "off-usage",
+    "why": "Same 住在 pattern and a near-repeat of 你住在哪儿; tiles can also make 去年你住在哪儿."
+  },
+  "tatoeba:8976061": {
+    "verdict": "keep"
+  },
+  "tatoeba:9409442": {
+    "verdict": "keep"
+  },
+  "tatoeba:9415416": {
+    "verdict": "off-usage",
+    "why": "Near-repeat: Same content as 书桌上有几本书 (books on the desk), just as a question."
+  },
+  "tatoeba:9419135": {
+    "verdict": "off-usage",
+    "why": "Past A1: 叫 + person + verb ('ask us to leave') is a causative pattern past A1, and the learner met 叫 as 'be called' in l"
+  },
+  "tatoeba:9489491": {
+    "verdict": "keep"
+  },
+  "tatoeba:10260768": {
+    "verdict": "off-usage",
+    "why": "This is 住在 again, not the taught pattern."
+  },
+  "tatoeba:11321735": {
+    "verdict": "off-usage",
+    "why": "Same adjective + 的 'the best ones' pattern, with nothing owned."
+  },
+  "tatoeba:12422342": {
+    "verdict": "off-usage",
+    "why": "Same 住在 pattern, not 'Subj + 在 + Place'."
+  },
+  "tatoeba:12686118": {
+    "verdict": "keep"
+  },
+  "tatoeba:13252756": {
+    "verdict": "off-usage",
+    "why": "住在 pattern, not Subj. + 在 + Place."
+  },
+  "tatoeba:332715": {
+    "verdict": "off-usage",
+    "why": "The lesson says family terms usually drop 的 (我妈妈), so this item teaches the opposite of the lesson's own rule."
+  },
+  "tatoeba:332838": {
+    "verdict": "off-usage",
+    "why": "Past A1: 对他 coverb + abstract 影响 is HSK 3 material, and en is present perfect."
+  },
+  "tatoeba:333508": {
+    "verdict": "broken",
+    "why": "很多 does not take a measure word, so 很多所大学 is unnatural; 很多大学 would be correct and the tiles teach 很 | 多 | 所."
+  },
+  "tatoeba:333604": {
+    "verdict": "off-usage",
+    "why": "ASCII full stop in a Chinese sentence."
+  },
+  "tatoeba:335530": {
+    "verdict": "keep"
+  },
+  "tatoeba:346465": {
+    "verdict": "english",
+    "why": "'There goes our bus' turns 车 into a bus (the next row has 车 as 'car') and adds an idiom the Chinese lacks."
+  },
+  "tatoeba:406687": {
+    "verdict": "keep"
+  },
+  "tatoeba:407226": {
+    "verdict": "off-usage",
+    "why": "Near-repeat: Same as 我没有狗 (tatoeba:7772409) with one noun swapped."
+  },
+  "tatoeba:426400": {
+    "verdict": "off-usage",
+    "why": "Near-repeat: Nearly the same as 天上没有云 (row 21)."
+  },
+  "tatoeba:437448": {
+    "verdict": "reorder",
+    "why": "Two sentences, 8 tiles and a duplicate 啊: the sentence boundary is hidden, so a swapped order is also grammatical."
+  },
+  "tatoeba:461680": {
+    "verdict": "off-usage",
+    "why": "Past A1: 出了点事 is an idiom (出事 + 了 + 点) that the single-character tiles 出|了|点|事 expect the learner to know."
+  },
+  "tatoeba:462053": {
+    "verdict": "reorder",
+    "why": "为什么 and 今天 can swap: 今天为什么火车站没有出租车 is also correct."
+  },
+  "tatoeba:763464": {
+    "verdict": "keep"
+  },
+  "tatoeba:775568": {
+    "verdict": "off-usage",
+    "why": "Past A1: It uses 着, a pivot 有…等着我 and a long clause, all well past A1, and 有 here is closer to 'there was'."
+  },
+  "tatoeba:789581": {
+    "verdict": "keep"
+  },
+  "tatoeba:791582": {
+    "verdict": "broken",
+    "why": "Eggs take 个/颗, not 只, so 一只蛋 is unnatural; this is an inference from my own knowledge and I did not verify it against a "
+  },
+  "tatoeba:1064600": {
+    "verdict": "off-usage",
+    "why": "Past A1: This is a 有...会 pivot with 不到, plus the tiles split 法语 as '说法 | 语'."
+  },
+  "tatoeba:1176664": {
+    "verdict": "keep"
+  },
+  "tatoeba:1264904": {
+    "verdict": "keep"
+  },
+  "tatoeba:1327882": {
+    "verdict": "off-usage",
+    "why": "The tile '这不' is not a word and splits 这 | 不是, so someone who knows 不是 can't see the unit."
+  },
+  "tatoeba:1946792": {
+    "verdict": "off-usage",
+    "why": "Past A1: 对...怎么看 is past A1, and the tiles also allow 对我的车她怎么看."
+  },
+  "tatoeba:2028032": {
+    "verdict": "off-usage",
+    "why": "The tiles show '这不' as one tile, and 关 plus the idiom are past A1."
+  },
+  "tatoeba:2317119": {
+    "verdict": "off-usage",
+    "why": "Near-repeat: Third sentence of 有很多X要做 (see tatoeba:332760, tatoeba:472590)."
+  },
+  "tatoeba:2575655": {
+    "verdict": "off-usage",
+    "why": "A relative clause + 的 (past A1) with no owner or thing owned, and 'not to his liking' is a stiff paraphrase."
+  },
+  "tatoeba:2629578": {
+    "verdict": "off-usage",
+    "why": "Near-repeat: Third 我没有 + animal sentence; 'I don't have two cats' is also pragmatically odd."
+  },
+  "tatoeba:3378267": {
+    "verdict": "keep"
+  },
+  "tatoeba:3467921": {
+    "verdict": "keep"
+  },
+  "tatoeba:3467922": {
+    "verdict": "keep"
+  },
+  "tatoeba:3586053": {
+    "verdict": "keep"
+  },
+  "tatoeba:3671528": {
+    "verdict": "english",
+    "why": "'There weren't any cats' drops 以前 and 过 ('never before'), and 没有过 is not taught."
+  },
+  "tatoeba:3671543": {
+    "verdict": "keep"
+  },
+  "tatoeba:4297298": {
+    "verdict": "off-usage",
+    "why": "Near-repeat: Third 'none of my/your business' sentence (with tatoeba:1636171, tatoeba:7774787), and en 'I don't care' is"
+  },
+  "tatoeba:4952846": {
+    "verdict": "off-usage",
+    "why": "Past A1: A bare relative clause with 该 and 您, well past A1."
+  },
+  "tatoeba:5321374": {
+    "verdict": "off-usage",
+    "why": "Near-repeat: A third copy of 他有二十个孩子 with 它 swapped in, which also reads oddly."
+  },
+  "tatoeba:5701333": {
+    "verdict": "keep"
+  },
+  "tatoeba:5983642": {
+    "verdict": "reorder",
+    "why": "以前这里有个商店 is also correct; 这里 and 以前 can swap."
+  },
+  "tatoeba:8463574": {
+    "verdict": "keep"
+  },
+  "tatoeba:8577718": {
+    "verdict": "keep"
+  },
+  "tatoeba:8577719": {
+    "verdict": "keep"
+  },
+  "tatoeba:8715008": {
+    "verdict": "keep"
+  },
+  "tatoeba:8936655": {
+    "verdict": "reorder",
+    "why": "Two sentences share one tile set, so the sentence order can be swapped and still read as correct."
+  },
+  "tatoeba:10007048": {
+    "verdict": "keep"
+  },
+  "tatoeba:10961139": {
+    "verdict": "reorder",
+    "why": "The tiles 不是 | 这不 | 是 are a confusing split of the same words, and the comma is not a tile."
+  },
+  "tatoeba:14042763": {
+    "verdict": "off-usage",
+    "why": "This is a 的-clause meaning 'what I want to say', not ownership. It is also hard (正是 plus a relative clause) and the Engl"
+  },
+  "claude:444f9b580fd2": {
+    "verdict": "keep"
+  },
+  "claude:48b34f208cb5": {
+    "verdict": "keep"
+  },
+  "claude:9c63a0899095": {
+    "verdict": "keep"
+  },
+  "claude:ad00a06cbf26": {
+    "verdict": "keep"
+  },
+  "claude:1a1837bfab7a": {
+    "verdict": "keep"
+  }
+}

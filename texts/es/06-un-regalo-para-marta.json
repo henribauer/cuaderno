@@ -1,0 +1,118 @@
+{
+  "id": "06-un-regalo-para-marta",
+  "title": "Un regalo para Marta",
+  "topic": "friends",
+  "level": "A2",
+  "kind": "dialogue",
+  "minutes": 2,
+  "names": [
+    "Jonas",
+    "Marta",
+    "Berlín",
+    "Sevilla"
+  ],
+  "lines": [
+    {
+      "speaker": "Lucía",
+      "es": "Jonas, el viernes es el cumpleaños de Marta y todavía no tengo regalo.",
+      "en": "Jonas, Marta's birthday is on Friday and I still don't have a present."
+    },
+    {
+      "speaker": "Jonas",
+      "es": "Yo tampoco. ¿Qué le gusta?",
+      "en": "Neither do I. What does she like?"
+    },
+    {
+      "speaker": "Lucía",
+      "es": "Le encanta leer y también le gusta mucho la música.",
+      "en": "She loves reading and she also really likes music."
+    },
+    {
+      "speaker": "Jonas",
+      "es": "Le podemos comprar un libro. Hay una tienda de libros muy buena cerca de mi casa.",
+      "en": "We could buy her a book. There's a really good bookshop near my place."
+    },
+    {
+      "speaker": "Lucía",
+      "es": "Sí, pero el año pasado le regalaron muchos libros.",
+      "en": "Yes, but last year people gave her lots of books."
+    },
+    {
+      "speaker": "Jonas",
+      "es": "Entonces, ¿unas entradas para un concierto?",
+      "en": "Then how about tickets for a concert?"
+    },
+    {
+      "speaker": "Lucía",
+      "es": "¡Buena idea! Su grupo favorito toca en Berlín el mes que viene.",
+      "en": "Good idea! Her favourite band is playing in Berlin next month."
+    },
+    {
+      "speaker": "Jonas",
+      "es": "Perfecto. Esta noche miro las entradas en internet.",
+      "en": "Perfect. Tonight I'll look for the tickets online."
+    },
+    {
+      "speaker": "Lucía",
+      "es": "Y para la cena sorpresa, ¿qué cocinamos?",
+      "en": "And for the surprise dinner, what shall we cook?"
+    },
+    {
+      "speaker": "Jonas",
+      "es": "Tú sabes hacer paella, ¿no?",
+      "en": "You know how to make paella, don't you?"
+    },
+    {
+      "speaker": "Lucía",
+      "es": "Claro, soy de Sevilla. Pero tú me ayudas.",
+      "en": "Of course, I'm from Seville. But you're helping me."
+    },
+    {
+      "speaker": "Jonas",
+      "es": "Vale. Y también compramos un pastel de chocolate.",
+      "en": "OK. And we'll also buy a chocolate cake."
+    }
+  ],
+  "glosses": {
+    "concierto": "concert",
+    "paella": "paella (a Spanish rice dish)"
+  },
+  "questions": [
+    {
+      "q": "¿Qué le gusta a Marta?",
+      "options": [
+        "leer y la música",
+        "el fútbol",
+        "cocinar"
+      ],
+      "answer": 0,
+      "line": 2
+    },
+    {
+      "q": "¿Por qué no le compran un libro?",
+      "options": [
+        "porque es muy caro",
+        "porque ya le regalaron muchos",
+        "porque no le gusta leer"
+      ],
+      "answer": 1,
+      "line": 4
+    },
+    {
+      "q": "¿Qué va a mirar Jonas esta noche?",
+      "options": [
+        "las entradas",
+        "el tiempo",
+        "un libro"
+      ],
+      "answer": 0,
+      "line": 7
+    }
+  ],
+  "scenario": {
+    "label": "A present for Marta",
+    "scene": "you and Lucía are planning a surprise birthday dinner for her flatmate Marta",
+    "goal": "agree on a present and on who cooks what",
+    "register": "casual"
+  }
+}

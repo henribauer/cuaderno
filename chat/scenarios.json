@@ -1,0 +1,408 @@
+[
+  {
+    "id": "meetup",
+    "label": "Meeting a friend",
+    "scene": "a casual meetup: you have just sat down together at a café",
+    "goal": "find out what the other person does at weekends and suggest a plan",
+    "register": "casual"
+  },
+  {
+    "id": "work",
+    "label": "First day at work",
+    "scene": "a first day at a new job: you meet a colleague in the office kitchen",
+    "goal": "find out what the team works on and agree on a time to talk again",
+    "register": "polite"
+  },
+  {
+    "id": "shop",
+    "label": "In a shop",
+    "scene": "a small shop: the learner is looking for a present for a friend",
+    "goal": "find out who the present is for, suggest two things and agree on one",
+    "register": "polite"
+  },
+  {
+    "id": "study",
+    "label": "Study break",
+    "scene": "a study break: two students in the café of the university library",
+    "goal": "find out which exam the other person has next and plan to study together",
+    "register": "casual"
+  },
+  {
+    "id": "es-16-past",
+    "label": "A holiday as a kid",
+    "scene": "a chat with a friend about growing up: you tell them about a holiday you took as a kid",
+    "goal": "say what those holidays were usually like, then what happened on one particular day",
+    "register": "casual",
+    "lang": "es",
+    "lesson": "16-preterite-vs-imperfect"
+  },
+  {
+    "id": "es-1-weekend-plans",
+    "label": "Plans for Saturday",
+    "scene": "a chat with a friend about meeting up on Saturday evening",
+    "goal": "find out where and when to meet and who is coming, then say what you did today to get ready",
+    "register": "casual",
+    "lang": "es",
+    "lesson": "01-pronunciation-stress-accents"
+  },
+  {
+    "id": "es-2-packing-list",
+    "label": "Packing for a holiday",
+    "scene": "a chat with your flatmate the night before a week's holiday, going through what to pack",
+    "goal": "say what you each need to take, how many of each and what they are like, and who brings what",
+    "register": "casual",
+    "lang": "es",
+    "lesson": "02-nouns-gender-plural"
+  },
+  {
+    "id": "es-3-new-neighbour",
+    "label": "Meeting the new neighbour",
+    "scene": "a chat on the stairs with your new neighbour, Mrs Ruiz, who has lived in the building for years",
+    "goal": "ask which days the bins go out, say where you're from and what you do, and what you like most here",
+    "register": "polite",
+    "lang": "es",
+    "lesson": "03-articles-el-un-lo"
+  },
+  {
+    "id": "es-4-flea-market",
+    "label": "At a flea market",
+    "scene": "you're chatting with a stallholder at a flea market, with things in your hands and others farther off",
+    "goal": "point out what you like, both near and far, say which of two things you prefer and ask what an odd object is",
+    "register": "casual",
+    "lang": "es",
+    "lesson": "04-demonstratives-este-ese-aquel"
+  },
+  {
+    "id": "es-5-lost-property",
+    "label": "At the lost property desk",
+    "scene": "a clerk at a train station's lost property desk; you're looking for a bag you left on a train",
+    "goal": "describe your bag and what's in it, then say which of the bags they show you is yours",
+    "register": "polite",
+    "lang": "es",
+    "lesson": "05-possessives-mi-mio"
+  },
+  {
+    "id": "es-6-flat-viewing",
+    "label": "Viewing a flat",
+    "scene": "you're viewing a flat to rent and chatting with the owner as they show you round",
+    "goal": "say what you like and dislike about each room, its colours and the neighbours, and what you'd change",
+    "register": "polite",
+    "lang": "es",
+    "lesson": "06-adjectives"
+  },
+  {
+    "id": "es-7-new-flatmate",
+    "label": "Showing a new flatmate round",
+    "scene": "a chat with your new flatmate on their first day, as you show them round the flat",
+    "goal": "say where things are, what no longer works or isn't fixed yet, and how to handle the fussy door and boiler",
+    "register": "casual",
+    "lang": "es",
+    "lesson": "07-adverbs"
+  },
+  {
+    "id": "es-8-new-neighbours",
+    "label": "Meeting the new neighbours",
+    "scene": "a chat on the stairs with the elderly couple who just moved in downstairs, whom you don't know yet",
+    "goal": "offer a hand with the boxes, ask what they need and invite them for dinner at your place on Saturday",
+    "register": "polite",
+    "lang": "es",
+    "lesson": "08-personal-pronouns"
+  },
+  {
+    "id": "es-9-moving-day",
+    "label": "Moving day with a flatmate",
+    "scene": "a flatmate helping you carry boxes and sort things out in your new flat",
+    "goal": "tell them where to put things, say what you've already given to whom, and offer to lend them something",
+    "register": "casual",
+    "lang": "es",
+    "lesson": "09-pronoun-position-order-se-lo-leismo"
+  },
+  {
+    "id": "es-10-dinner-plans",
+    "label": "Planning a dinner party",
+    "scene": "a chat with your flatmate the day before you host a dinner for friends",
+    "goal": "find out if anyone else is coming, say what you still need, and check there is enough for everyone",
+    "register": "casual",
+    "lang": "es",
+    "lesson": "10-indefinites-algo-alguien-todo"
+  },
+  {
+    "id": "es-11-new-flatmate",
+    "label": "Meeting a new flatmate",
+    "scene": "a chat with your new flatmate on moving-in day, getting to know each other and the house routines",
+    "goal": "say where you're from, what you do every day, what you want and can't live without, then ask them the same",
+    "register": "casual",
+    "lang": "es",
+    "lesson": "11-present-tense-forms"
+  },
+  {
+    "id": "es-12-mountain-weekend",
+    "label": "A weekend in the mountains",
+    "scene": "a chat with your flatmate about a weekend you spent at a friend's house in the mountains",
+    "goal": "tell what you did and saw there, and what you and your friends used to do at that house as kids",
+    "register": "casual",
+    "lang": "es",
+    "lesson": "12-preterite-imperfect-forms"
+  },
+  {
+    "id": "es-13-weekend-trip",
+    "label": "Planning a weekend trip",
+    "scene": "a chat with a friend about a weekend trip you are planning together with two other friends",
+    "goal": "say what you will each do, see and pack, and what the others promised they would bring",
+    "register": "casual",
+    "lang": "es",
+    "lesson": "13-future-conditional-non-finite-forms"
+  },
+  {
+    "id": "es-17-catching-up",
+    "label": "Catching up this week",
+    "scene": "a phone call with a friend you haven't spoken to in days, about how your week has gone",
+    "goal": "tell what you've done this week and what's still pending, and guess why a mutual friend hasn't answered",
+    "register": "casual",
+    "lang": "es",
+    "lesson": "17-perfect-tenses-uses"
+  },
+  {
+    "id": "es-18-catching-up",
+    "label": "Catching up with a friend",
+    "scene": "a phone call with an old school friend you haven't spoken to for a long time",
+    "goal": "say how long since you last met, how long you've lived where you are, and what you're doing right now",
+    "register": "casual",
+    "lang": "es",
+    "lesson": "18-progressive-time-expressions-hace-desde-llevar"
+  },
+  {
+    "id": "es-19-dinner-plans",
+    "label": "Where shall we eat?",
+    "scene": "a friend visiting you for the weekend, and you're deciding together where to have dinner",
+    "goal": "tell them what you love and can't stand, what you feel like eating tonight, and ask what they prefer",
+    "register": "casual",
+    "lang": "es",
+    "lesson": "19-verbs-like-gustar"
+  },
+  {
+    "id": "es-20-dinner-prep",
+    "label": "Dinner at our flat",
+    "scene": "your flatmate is hosting a dinner tonight and you are helping them get ready before the guests arrive",
+    "goal": "say what you want them to do before the guests arrive, and what you hope the evening will be like",
+    "register": "casual",
+    "lang": "es",
+    "lesson": "20-subjunctive-forms"
+  },
+  {
+    "id": "es-21-flat-hunting",
+    "label": "Looking for a flat",
+    "scene": "a chat with a friend about finding a new flat in the city",
+    "goal": "say what you're looking for in a flat and a flatmate, what you want your friend to do, and what you doubt",
+    "register": "casual",
+    "lang": "es",
+    "lesson": "21-subjunctive-in-que-clauses"
+  },
+  {
+    "id": "es-22-surprise-party",
+    "label": "Planning a surprise party",
+    "scene": "a chat with a friend about a surprise party for a mutual friend's birthday",
+    "goal": "agree what each of you will do so nobody finds out, and what you'll do when the guest arrives",
+    "register": "casual",
+    "lang": "es",
+    "lesson": "22-subjunctive-after-conjunctions-in-main-clauses"
+  },
+  {
+    "id": "es-23-surprise-party",
+    "label": "Planning a surprise party",
+    "scene": "a chat with a friend about a surprise birthday party you are organising for a mutual friend",
+    "goal": "say what you want each guest to do, then what you asked them to do when you first told them",
+    "register": "casual",
+    "lang": "es",
+    "lesson": "23-sequence-of-tenses-the-ra-form"
+  },
+  {
+    "id": "es-24-what-if",
+    "label": "Daydreaming with a friend",
+    "scene": "a chat with a friend over coffee, daydreaming about big prizes and roads not taken",
+    "goal": "say what you'd do with a big prize, then how your life would be different if you'd chosen another path",
+    "register": "casual",
+    "lang": "es",
+    "lesson": "24-conditional-sentences-si"
+  },
+  {
+    "id": "es-25-rushed-morning",
+    "label": "A rushed morning",
+    "scene": "a chat with your flatmate about a morning when you overslept and everything went wrong",
+    "goal": "tell them how you got ready in a hurry, and what slipped, broke or got forgotten on the way out",
+    "register": "casual",
+    "lang": "es",
+    "lesson": "25-reflexive-verbs"
+  },
+  {
+    "id": "es-26-new-town",
+    "label": "Tips for a new town",
+    "scene": "a chat with a friend who is about to move to your city and wants to know how things work there",
+    "goal": "explain what is sold and done where, how people there live, and what happened when your bag was stolen",
+    "register": "casual",
+    "lang": "es",
+    "lesson": "26-passive-impersonal-se"
+  },
+  {
+    "id": "es-27-house-rules",
+    "label": "House rules with a flatmate",
+    "scene": "a chat with your new flatmate on moving-in day about how the flat will work",
+    "goal": "agree who has to do what, what's needed to live in the building, and what you each can't do",
+    "register": "casual",
+    "lang": "es",
+    "lesson": "27-modal-verbs-deber-tener-que-poder"
+  },
+  {
+    "id": "es-28-new-habits",
+    "label": "Habits I want to change",
+    "scene": "a chat with a friend over coffee about the habits you are trying to change this year",
+    "goal": "say what you have decided to do, what you want to stop doing, and what you dream of doing one day",
+    "register": "casual",
+    "lang": "es",
+    "lesson": "28-infinitive-constructions"
+  },
+  {
+    "id": "es-29-race-training",
+    "label": "Training for a race",
+    "scene": "a chat with a friend who runs, about the race you are training for",
+    "goal": "say how long you've been training, how you're slowly improving, and how you kept going when it got hard",
+    "register": "casual",
+    "lang": "es",
+    "lesson": "29-the-gerund-ando-iendo"
+  },
+  {
+    "id": "es-30-flat-sitting",
+    "label": "Looking after my flat",
+    "scene": "a friend is flat-sitting for you this weekend and you give the last instructions before you leave",
+    "goal": "tell them what to do each day and what not to touch, then suggest something for you both once you're back",
+    "register": "casual",
+    "lang": "es",
+    "lesson": "30-commands-imperative"
+  },
+  {
+    "id": "es-31-new-flatmate",
+    "label": "Meeting the new flatmate",
+    "scene": "a chat with your new flatmate while you both unpack boxes on moving-in day",
+    "goal": "say who you are, where you come from and what you do, then where things are and how you feel today",
+    "register": "casual",
+    "lang": "es",
+    "lesson": "31-ser-vs-estar"
+  },
+  {
+    "id": "es-32-weekend-visit",
+    "label": "Visiting a friend's city",
+    "scene": "a chat with a friend who lives in another city, about your visit there next weekend",
+    "goal": "say how and when you will get there, where to meet, and which of their friends you would like to meet",
+    "register": "casual",
+    "lang": "es",
+    "lesson": "32-prepositions-personal-a"
+  },
+  {
+    "id": "es-33-weekend-away",
+    "label": "Planning a weekend away",
+    "scene": "a chat with a friend who is helping you pack for a weekend at your cousin's house on the coast",
+    "goal": "say where you're heading, which way you go, how long you stay, who your gift is for and what you paid",
+    "register": "casual",
+    "lang": "es",
+    "lesson": "33-por-vs-para"
+  },
+  {
+    "id": "es-34-hotel-booking",
+    "label": "Booking a hotel by phone",
+    "scene": "you phone a small hotel in Seville to book a room, and the receptionist answers",
+    "goal": "give your dates, how many nights and people, then ask the price and what time check-in is",
+    "register": "polite",
+    "lang": "es",
+    "lesson": "34-numbers"
+  },
+  {
+    "id": "es-35-empty-fridge",
+    "label": "Nothing in the fridge",
+    "scene": "a chat with your flatmate about why there is nothing to eat at home tonight",
+    "goal": "say nobody has been shopping, you never cook on Mondays, and you don't want pizza again either",
+    "register": "casual",
+    "lang": "es",
+    "lesson": "35-negation"
+  },
+  {
+    "id": "es-36-flat-hunting",
+    "label": "Looking for a flat",
+    "scene": "a chat with a friend who is helping you find a flat, about the place and the area you want",
+    "goal": "describe the flat and neighbours you are after, the street you'd like to live on, and what bothers you now",
+    "register": "casual",
+    "lang": "es",
+    "lesson": "36-relative-clauses-que-quien-el-que"
+  },
+  {
+    "id": "es-37-two-flats",
+    "label": "Choosing between two flats",
+    "scene": "a chat with a flatmate about two flats you have just visited, and which one to rent",
+    "goal": "explain how the two flats differ in price, size and distance, and which is the best of all you saw",
+    "register": "casual",
+    "lang": "es",
+    "lesson": "37-comparisons-superlatives"
+  },
+  {
+    "id": "es-38-new-flatmate",
+    "label": "Meeting a new flatmate",
+    "scene": "a chat with your new flatmate on their first evening in the flat, getting to know each other",
+    "goal": "ask where they are from, why they moved and who they came with, and react to what they tell you",
+    "register": "casual",
+    "lang": "es",
+    "lesson": "38-questions-exclamations"
+  },
+  {
+    "id": "es-39-flat-party",
+    "label": "Last night's flat party",
+    "scene": "a chat with a friend who missed your flat party last night",
+    "goal": "tell them who turned up, who brought what, and which jobs you have already done since",
+    "register": "casual",
+    "lang": "es",
+    "lesson": "39-word-order"
+  },
+  {
+    "id": "es-40-moving-in",
+    "label": "Helping a friend move in",
+    "scene": "a friend has just moved into a flat and you help unpack the kitchen boxes",
+    "goal": "ask where the tin opener and the corkscrew are, and joke about the tiny kitchen and the huge fridge",
+    "register": "casual",
+    "lang": "es",
+    "lesson": "40-word-formation-diminutives-affixes"
+  },
+  {
+    "id": "es-41-bogota-visit",
+    "label": "Visiting friends in Bogotá",
+    "scene": "a call with two friends who moved to Bogotá last month, about the trip you are planning to visit them",
+    "goal": "ask what they've done there so far and what they need, then say how you'll get around and what you'll bring",
+    "register": "casual",
+    "lang": "es",
+    "lesson": "41-latin-american-vs-peninsular-spanish"
+  },
+  {
+    "id": "es-14-phone-catchup",
+    "label": "Catching up with a friend",
+    "scene": "a phone call with a friend you haven't spoken to for a while: you swap news and say what you're up to",
+    "goal": "tell them what you've done since you last spoke, and what you were in the middle of when they rang",
+    "register": "casual",
+    "lang": "es",
+    "lesson": "14-compound-progressive-tenses"
+  },
+  {
+    "id": "es-15-late-friend",
+    "label": "A friend who is late",
+    "scene": "a flatmate at a café, talking about a friend who is late and isn't answering the phone",
+    "goal": "guess where the friend is and what delayed them, say what they promised, and ask whether to call again",
+    "register": "casual",
+    "lang": "es",
+    "lesson": "15-present-future-conditional-uses"
+  },
+  {
+    "id": "zh-4-family-photos",
+    "label": "Family photos",
+    "scene": "a friend looking at family photos on your phone at a café",
+    "goal": "say who is in your family and where they are now, say whose photo or phone is whose, and ask what family your friend has",
+    "register": "casual",
+    "lang": "zh",
+    "lesson": "04-possession-existence"
+  }
+]

@@ -1,0 +1,10 @@
+de 100
+hablo 30
+hablas 20
+habló 10
+fue 40
+la 60
+el 5
+serpiente 1
+casa 4
+casas 2

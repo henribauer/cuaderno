@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml"><link rel="icon" href="/icons/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"><link rel="manifest" href="/manifest.webmanifest" crossorigin="use-credentials"><meta name="theme-color" content="#FF7A00"><meta name="apple-mobile-web-app-title" content="Cuaderno">
+<title>Settings</title>
+<link rel="stylesheet" href="/fonts.css"><link rel="stylesheet" href="/tokens.css"><link rel="stylesheet" href="/base.css"><link rel="stylesheet" href="/account.css">
+<script type="module" src="/auth.js"></script>
+<script type="module" src="/settings.js"></script>
+</head>
+<body>
+<div class="page">
+  <header class="top"><h1 class="brand">Settings</h1><nav aria-label="Sections"><a href="/">Today</a><a href="/lessons.html">Lessons</a><a href="/university.html">University</a><a href="/stories.html">Stories</a><a href="/exams.html">Exams</a><a href="/chars.html">Characters</a><a href="/chat.html">Chat</a><a href="/words.html">Words</a></nav></header>
+  <main class="account">
+    <h2 id="study">Daily goal</h2>
+    <p>A small goal you meet every day builds the habit; the streak then counts days that meet it. Your due reviews never stop at the goal.</p>
+    <form id="goal" novalidate>
+      <fieldset class="choices">
+        <legend>Answers a day</legend>
+        <label><input type="radio" name="answers" value="" checked> No goal (one answer keeps the streak)</label>
+        <label><input type="radio" name="answers" value="10"> 10 answers, about 5 minutes</label>
+        <label><input type="radio" name="answers" value="20"> 20 answers, about 10 minutes</label>
+        <label><input type="radio" name="answers" value="40"> 40 answers, about 20 minutes</label>
+      </fieldset>
+      <div class="field"><label for="cue">I'll practise after…</label><input id="cue" name="cue" type="text" maxlength="54" autocomplete="off" placeholder="my morning coffee"></div>
+      <div class="actions"><button class="btn btn--small" type="submit"><span class="btn__face">Save goal</span></button></div>
+      <p class="status" role="status" aria-live="polite"></p>
+    </form>
+    <h3 class="sub">Reminder</h3>
+    <p class="muted">Adds one repeating event to your phone's calendar, which reminds you at that time each day. Save your goal first and the event carries your cue. Delete the event to stop it.</p>
+    <div class="actions reminder"><div class="field"><label for="remind-at">Time</label><input id="remind-at" type="time" value="19:00" required></div><a class="btn btn--small" id="remind" href="/api/goal/reminder.ics?time=19:00" download><span class="btn__face">Add to my calendar</span></a></div>
+
+    <h2>Account</h2>
+    <p>Signed in as <strong id="who">…</strong></p>
+    <div class="actions"><button class="btn btn--small" id="signout" type="button"><span class="btn__face">Sign out</span></button><a class="flag" href="/api/export" download>Download my data</a><a class="flag" href="/?tour=1">Take Bob's tour again</a></div>
+
+    <h2>API keys</h2>
+    <p>Everything works without keys: reviews, lessons, reading and saved audio. An <strong>Anthropic</strong> key adds Chat, the checks of sentences you write and word meanings. An <strong>ElevenLabs</strong> key adds new natural voices; without one, the browser reads new sentences aloud.</p>
+    <p class="muted">Keys are stored encrypted and never shown again. Make a separate key with a monthly spend limit for this site. At most 200 AI calls a day are made with your key.</p>
+    <div class="keys">
+    <form class="keyrow" data-provider="anthropic" novalidate>
+      <h3>Anthropic</h3>
+      <p class="muted">Saved: <span class="saved">none</span></p>
+      <div class="field"><label for="key-anthropic">New key</label><input id="key-anthropic" name="key" type="password" autocomplete="off" spellcheck="false" placeholder="sk-ant-…"></div>
+      <div class="actions"><button class="btn btn--small" type="submit"><span class="btn__face">Check and save</span></button><button class="flag remove" type="button" hidden>Remove key</button></div>
+      <p class="status" role="status" aria-live="polite"></p>
+    </form>
+    <form class="keyrow" data-provider="elevenlabs" novalidate>
+      <h3>ElevenLabs</h3>
+      <p class="muted">Saved: <span class="saved">none</span></p>
+      <div class="field"><label for="key-elevenlabs">New key</label><input id="key-elevenlabs" name="key" type="password" autocomplete="off" spellcheck="false"></div>
+      <div class="actions"><button class="btn btn--small" type="submit"><span class="btn__face">Check and save</span></button><button class="flag remove" type="button" hidden>Remove key</button></div>
+      <p class="status" role="status" aria-live="polite"></p>
+    </form>
+    </div>
+
+    <h2>Password</h2>
+    <form id="password" novalidate>
+      <div class="field"><label for="new-password">New password</label><input id="new-password" name="password" type="password" autocomplete="new-password" minlength="10"></div>
+      <div class="actions"><button class="btn btn--small" type="submit"><span class="btn__face">Change password</span></button></div>
+      <p class="status" role="status" aria-live="polite"></p>
+    </form>
+
+    <h2>Your data</h2>
+    <p>This site keeps your email, your cards and your study history in the EU (Supabase, Frankfurt), and your keys encrypted. Nothing is shared with anyone else or used for anything but your practice. <a href="/sources.html">Sources and credits</a>.</p>
+    <form id="delete" novalidate hidden>
+      <div class="field"><label for="confirm">To delete your account and all its data, type your email</label><input id="confirm" name="confirm" type="email" autocomplete="off"></div>
+      <div class="actions"><button class="btn btn--small" type="submit"><span class="btn__face">Delete my account</span></button></div>
+      <p class="status" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+</div>
+</body>
+</html>

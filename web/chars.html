@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml"><link rel="icon" href="/icons/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"><link rel="manifest" href="/manifest.webmanifest" crossorigin="use-credentials"><meta name="theme-color" content="#FF7A00"><meta name="apple-mobile-web-app-title" content="Cuaderno">
+<title>Characters · 中文</title>
+<link rel="stylesheet" href="/fonts.css"><link rel="stylesheet" href="/tokens.css"><link rel="stylesheet" href="/base.css"><link rel="stylesheet" href="/review.css"><link rel="stylesheet" href="/chars.css">
+<script type="module" src="/auth.js"></script>
+<script type="module" src="/chars.js"></script>
+</head>
+<body>
+<div class="page">
+  <header class="top"><h1 class="brand">Characters</h1><nav aria-label="Sections"><a href="/">Today</a><a href="/lessons.html">Lessons</a><a href="/university.html">University</a><a href="/stories.html">Stories</a><a href="/exams.html">Exams</a><a href="/chars.html" aria-current="page">Characters</a><a href="/chat.html">Chat</a><a href="/words.html">Words</a></nav></header>
+  <main>
+    <section class="overview" id="overview" aria-label="Characters overview" hidden>
+      <p class="overview__count" id="count"></p>
+      <p><a class="btn btn--primary" href="/chars.html?review=1" id="start"><span class="btn__face">Start review</span></a></p>
+      <p class="overview__cover" id="cover" hidden></p>
+      <div class="overview__next" id="next-box" hidden>
+        <h2 class="overview__h" id="next-head">Next up</h2>
+        <ul class="next" id="next"></ul>
+      </div>
+      <ul class="legend" id="legend" aria-label="Legend">
+        <li><span class="swatch swatch--not-started" aria-hidden="true"></span>Not started</li>
+        <li><span class="swatch swatch--learning" aria-hidden="true"></span>Learning</li>
+        <li><span class="swatch swatch--holding" aria-hidden="true"></span>Holding (21 days or more)</li>
+      </ul>
+      <p><button class="btn btn--small" type="button" id="view"><span class="btn__face">Table view</span></button></p>
+      <div id="grid" class="grid" role="group" aria-label="All characters, in learning order"></div>
+      <div id="table-wrap" hidden></div>
+      <dialog class="panel" id="panel" aria-labelledby="panel-title" aria-describedby="panel-list">
+        <h2 class="panel__glyph" id="panel-title" lang="zh"></h2>
+        <dl class="panel__list" id="panel-list"></dl>
+        <button class="btn btn--small" type="button" id="panel-close"><span class="btn__face">Close</span></button>
+      </dialog>
+    </section>
+    <section class="review" id="review" aria-label="Character review" hidden>
+      <div class="review__bar">
+        <p class="progress" id="progress"></p>
+        <a class="btn btn--small" href="/chars.html" id="back" aria-keyshortcuts="Escape"><span class="btn__face">Back to overview <kbd aria-hidden="true">Esc</kbd></span></a>
+      </div>
+      <form class="card" id="card" autocomplete="off">
+        <p class="kind" id="kind" hidden>Part · meaning only</p>
+        <p class="glyph" id="glyph" lang="zh" role="img"></p>
+        <p class="note" id="note" hidden>New character. Get the meaning and the pinyin right and you skip the lesson.</p>
+        <label class="prompt" for="answer" id="prompt">Meaning, in English</label>
+        <input class="answer" id="answer" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false" lang="en">
+        <div role="status"><p class="verdict" id="verdict" hidden></p></div>
+        <section class="lesson" id="lesson" aria-labelledby="lesson-title" hidden>
+          <h2 id="lesson-title"></h2>
+          <p id="lesson-meaning"></p>
+          <p class="lesson__label" id="parts-label">Parts</p>
+          <ul class="parts" id="lesson-parts" aria-labelledby="parts-label"></ul>
+          <p id="lesson-origin"></p>
+        </section>
+        <div class="actions">
+          <div class="actions__row">
+            <button class="btn btn--primary" id="submit" aria-keyshortcuts="Enter" aria-describedby="verdict"><span class="btn__face"><span id="submit-label">Check</span> <kbd aria-hidden="true">Enter</kbd></span></button>
+            <button class="btn btn--small" type="button" id="story-toggle" aria-keyshortcuts="S" aria-expanded="false" aria-controls="story" hidden><span class="btn__face">Story <kbd aria-hidden="true">S</kbd></span></button>
+          </div>
+        </div>
+        <section class="story" id="story" aria-label="Story" hidden>
+          <p class="story__text" id="story-text" aria-live="polite"></p>
+          <div class="story__edit" id="story-edit" hidden>
+            <label class="prompt" for="story-input">Your story</label>
+            <textarea id="story-input" rows="4" maxlength="500" aria-describedby="story-hint"></textarea>
+            <p class="story__hint" id="story-hint">Leave it empty to bring back the written story, if there is one.</p>
+            <div role="status"><p class="story__hint" id="story-error" hidden></p></div>
+            <div class="actions__row">
+              <button class="btn btn--small" type="button" id="story-save"><span class="btn__face">Save story</span></button>
+              <button class="flag" type="button" id="story-cancel">Cancel</button>
+            </div>
+          </div>
+          <button class="flag" type="button" id="story-write">Edit story</button>
+        </section>
+      </form>
+    </section>
+    <section class="done" id="done" hidden>
+      <h2 id="done-title"></h2>
+      <p id="done-note"></p>
+      <a class="btn btn--primary" href="/" id="done-back"><span class="btn__face">Back to today <kbd aria-hidden="true">Enter</kbd></span></a>
+      <a class="btn" href="/read.html" id="pile" aria-keyshortcuts="R" hidden><span class="btn__face"><span id="pile-label"></span> <kbd aria-hidden="true">R</kbd></span></a>
+    </section>
+  </main>
+</div>
+</body>
+</html>
